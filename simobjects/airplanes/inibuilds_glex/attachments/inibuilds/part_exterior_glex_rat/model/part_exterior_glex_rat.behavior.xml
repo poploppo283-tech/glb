@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="25">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_RAT" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_NOSE_RAT" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_BAYS_RAT" OwnerID="0">
+      <Components Count="12"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_RAT_OPEN" OwnerID="4">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_BAY_BAY_VIS" Node="EXT_RAT_BAY" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_RAT_BAY_VIS" Node="DECALS_RIVET_RAT" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_WING_L_RAT_DOOR_BAY_VIS" Node="SKEL_EXT_WING_L_RAT_DOOR" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_RAT_ACTUATOR_PISTON_01_BAY_VIS" Node="SKEL_EXT_RAT_ACTUATOR_PISTON_01" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_RAT_ACTUATOR_PISTON_02_BAY_VIS" Node="SKEL_EXT_RAT_ACTUATOR_PISTON_02" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_001_BAY_VIS" Node="EXT_RAT_WIRES_001" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_002_BAY_VIS" Node="EXT_RAT_WIRES_002" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_003_BAY_VIS" Node="EXT_RAT_WIRES_003" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_004_BAY_VIS" Node="EXT_RAT_WIRES_004" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_005_BAY_VIS" Node="EXT_RAT_WIRES_005" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_RAT_WIRES_006_BAY_VIS" Node="EXT_RAT_WIRES_006" OwnerID="4">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXTERIOR_RAT">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="17">
+      <Components Count="6"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_DOOR_AUTO" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_DEPLOY" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_SPIN" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_BLADE_01_VIS" Node="SKEL_EXT_RAT_BLADE_01" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_BLADE_02_VIS" Node="SKEL_EXT_RAT_BLADE_02" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RAT_BLADE_BLUR_VIS" Node="EXT_RAT_BLADE_BLUR" UpdateFrequencyPreset="Asobo_FrequentWhenSmall" OwnerID="18">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Animations Count="3">
+    <Animation OwnerID="3" Name="DOOR_NOSE_RAT" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="200">
+        <Code StringID="7464528754301688787"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="20" Name="RAT_DEPLOY" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="200.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="9529549365841264345"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="21" Name="RAT_SPIN" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="200.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="14164279600142581496"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="14">
+    <Visibility OwnerID="6">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="7">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="8">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="9">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="10">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="7627760263499741469"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="1977801082004778119"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="1977801082004778119"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="24">
+      <Parameter>
+        <Code StringID="13652269918790235179"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="3">
+    <Update OwnerID="5" StringID="6588825836407389847" Frequency="30.000000"/>
+    <Update OwnerID="19" StringID="17329011528050539629" Frequency="10.000000"/>
+    <Update OwnerID="21" StringID="13698144924851900414" Frequency="60.000000"/>
+  </UpdateCodes>
+  <Strings Count="9">
+    <7627760263499741469>(E:SIMULATION TIME, seconds) (L:INI_BAY_RAT_UNTIL, seconds) &lt;</7627760263499741469>
+    <13652269918790235179>(L:INI_RAT_BLUR_ACTIVE, Bool)</13652269918790235179>
+    <17329011528050539629>(L:RAT_POSITION, Number) 0 &gt; if{ (L:1:Anim_EXT_NOSE_RAT_Position, Number) 1 &lt; if{ 1 (&gt;L:1:Anim_EXT_NOSE_RAT_Position, Number) 1 (&gt;L:INI_RAT_DOOR_BY_RAT, Number) } } els{ (L:INI_RAT_DOOR_BY_RAT, Number) 0 &gt; if{ 0 (&gt;L:1:Anim_EXT_NOSE_RAT_Position, Number) 0 (&gt;L:INI_RAT_DOOR_BY_RAT, Number) } }</17329011528050539629>
+    <1977801082004778119>(L:INI_RAT_BLUR_ACTIVE, Bool) !</1977801082004778119>
+    <6588825836407389847>(L:1:Anim_EXT_NOSE_RAT_Position) 0 &gt; (L:RAT_POSITION, Number) 0 &gt; or if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_RAT_UNTIL, seconds) }</6588825836407389847>
+    <7464528754301688787>(L:1:Anim_EXT_NOSE_RAT_Position) 100 * 0 max 100 min</7464528754301688787>
+    <9529549365841264345>(L:RAT_POSITION, Number) 20 - 100 20 - / 200 * 0 max 200 min</9529549365841264345>
+    <14164279600142581496>(L:INI_RAT_SPIN_FRAME, Number)</14164279600142581496>
+    <13698144924851900414>(O:RAT_CUSTOM_INITIALIZED, Bool) ! if{ (L:INI_RAT_SPIN_FRAME, Number) 0 &gt;= (L:INI_RAT_SPIN_FRAME, Number) 200 &lt; and ! if{ 0 (&gt;L:INI_RAT_SPIN_FRAME, Number) } 0 (&gt;L:INI_RAT_BLUR_ACTIVE, Bool) 0 (&gt;O:RAT_SPIN_CLOCK_READY, Bool) 1 (&gt;O:RAT_CUSTOM_INITIALIZED, Bool) } (E:SIMULATION TIME, second) (&gt;O:RAT_SPIN_NOW, second) (L:RAT_POSITION, Number) 50 - 50 / 0 max 1 min (A:AIRSPEED TRUE, knots) 155 / 0 max 1 min * (&gt;L:INI_RAT_SPIN_FACTOR, Number) (L:INI_RAT_SPIN_FACTOR, Number) 3 * (&gt;L:INI_RAT_SPIN_RPS, Number) (O:RAT_SPIN_CLOCK_READY, Bool) if{ (O:RAT_SPIN_NOW, second) (O:RAT_SPIN_LAST_TIME, second) - (&gt;O:RAT_SPIN_DT, second) (O:RAT_SPIN_DT, second) 0 &gt;= (O:RAT_SPIN_DT, second) 0.25 &lt;= and if{ (L:INI_RAT_SPIN_FRAME, Number) (L:INI_RAT_SPIN_RPS, Number) 200 * (O:RAT_SPIN_DT, second) * + d 200 / flr 200 * - (&gt;L:INI_RAT_SPIN_FRAME, Number) } } (O:RAT_SPIN_NOW, second) (&gt;O:RAT_SPIN_LAST_TIME, second) 1 (&gt;O:RAT_SPIN_CLOCK_READY, Bool) (L:RAT_POSITION, Number) 99.9 &gt;= if{ (L:INI_RAT_BLUR_ACTIVE, Bool) if{ (L:INI_RAT_SPIN_FACTOR, Number) 0.16 &lt; if{ 0 (&gt;L:INI_RAT_BLUR_ACTIVE, Bool) } } els{ (L:INI_RAT_SPIN_FACTOR, Number) 0.20 &gt;= if{ 1 (&gt;L:INI_RAT_BLUR_ACTIVE, Bool) } } } els{ 0 (&gt;L:INI_RAT_BLUR_ACTIVE, Bool) }</13698144924851900414>
+  </Strings>
+</ModelBehaviors>

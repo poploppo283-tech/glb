@@ -1,0 +1,305 @@
+@font-face {
+  font-family: "CabinBoot-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/ClashGrotesk-Regular.ttf") format("truetype");
+  -coherent-font-sdf: on;
+}
+@font-face {
+  font-family: "CabinBoot-Medium";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/ClashGrotesk-Medium.ttf") format("truetype");
+  -coherent-font-sdf: on;
+}
+@font-face {
+  font-family: "CabinBoot-Semibold";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/ClashGrotesk-Semibold.ttf") format("truetype");
+  -coherent-font-sdf: on;
+}
+@font-face {
+  font-family: "CabinBootDisplay-Bold";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/ClashDisplay-Bold.ttf") format("truetype");
+  -coherent-font-sdf: on;
+}
+ini-g6000-cabin,
+ini-g6000-ife {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#Mainframe,
+#Electricity {
+  width: 100%;
+  height: 100%;
+}
+
+.cab-boot {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.cab-boot *,
+.cab-boot *::before,
+.cab-boot *::after {
+  box-sizing: border-box;
+}
+
+.cab-boot-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cab-boot-panel {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "CabinBoot-Medium", "Jost", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.25;
+  text-align: center;
+}
+.cab-boot-panel__splash {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #2c2e31;
+  background-image: radial-gradient(ellipse at 50% 42%, #3a3d41, rgba(58, 61, 65, 0) 70%);
+  text-shadow: 1px 1px 0 #111214, -1px 0 0 #111214;
+}
+.cab-boot-panel__logo {
+  width: 380px;
+  height: 78px;
+  margin: 0 0 64px;
+}
+.cab-boot-panel__copyright {
+  margin: 0 0 46px;
+  font-family: "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 17px;
+}
+.cab-boot-panel__notices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.cab-boot-panel__notices p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  opacity: 0.92;
+}
+.cab-boot-panel__badges {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 470px;
+  margin-bottom: 40px;
+}
+.cab-boot-panel__badge {
+  display: flex;
+  align-items: center;
+  text-shadow: none;
+}
+.cab-boot-panel__badge--network {
+  position: relative;
+  flex-direction: column;
+  padding: 1px 6px 2px;
+  border: 1px solid #c9ccd0;
+  background: #f2f3f4;
+  color: #2f6fb3;
+  line-height: 1;
+}
+.cab-boot-panel__badge--network small {
+  color: #3b3e42;
+  font-size: 8px;
+}
+.cab-boot-panel__badge--network b {
+  font-family: "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+.cab-boot-panel__badge--media {
+  flex-direction: row;
+  color: #ffffff;
+}
+.cab-boot-panel__badge--media b {
+  font-family: "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: normal;
+}
+.cab-boot-panel__bars {
+  width: 14px;
+  height: 16px;
+  margin-right: 5px;
+  background-image: linear-gradient(#ffffff, #ffffff), linear-gradient(#ffffff, #ffffff), linear-gradient(#ffffff, #ffffff);
+  background-repeat: no-repeat;
+  background-size: 3px 7px, 3px 11px, 3px 16px;
+  background-position: 0 100%, 5px 100%, 10px 100%;
+}
+.cab-boot-panel__system {
+  margin: 0 0 56px;
+  font-family: "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 18px;
+}
+.cab-boot-panel__progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cab-boot-panel__track {
+  position: relative;
+  width: 280px;
+  height: 4px;
+  margin-bottom: 10px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+.cab-boot-panel__bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  background: #ffffff;
+}
+.cab-boot-panel__percent {
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  opacity: 0.9;
+}
+.cab-boot-panel--ife .cab-boot-panel__splash {
+  font-size: 17px;
+}
+
+.cab-boot-pax {
+  display: flex;
+  flex-direction: column;
+  transform-origin: 0 0;
+  background-color: #141517;
+  background-image: radial-gradient(ellipse at 85% 15%, #292b2e, rgba(41, 43, 46, 0) 58%);
+  color: #f5f5f6;
+  font-family: "CabinBoot-Regular", "Jost", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  font-kerning: none;
+  font-variant-ligatures: none;
+}
+.cab-boot-pax__status {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 40px;
+  padding: 0 26px;
+  background: #1a1b1d;
+  font-family: "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 15px;
+}
+.cab-boot-pax__date {
+  margin-left: 10px;
+  font-family: "CabinBoot-Regular", "Jost", Arial, sans-serif;
+  opacity: 0.7;
+}
+.cab-boot-pax__right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.cab-boot-pax__right > * + * {
+  margin-left: 8px;
+}
+.cab-boot-pax__battery {
+  position: relative;
+  width: 25px;
+  height: 12px;
+  margin-right: 3px;
+  border: 1px solid #aaaaaa;
+  border-radius: 3px;
+}
+.cab-boot-pax__battery::before {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  bottom: 1px;
+  left: 1px;
+  border-radius: 1px;
+  background: #f5f5f6;
+}
+.cab-boot-pax__battery::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  right: -4px;
+  width: 2px;
+  height: 4px;
+  border-radius: 1px;
+  background: #aaaaaa;
+}
+.cab-boot-pax__lock {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.cab-boot-pax__lock h1 {
+  margin: 0;
+  font-family: "CabinBootDisplay-Bold", "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-weight: normal;
+  font-size: 32px;
+  line-height: 1.12;
+  letter-spacing: -1px;
+}
+.cab-boot-pax__lock p {
+  margin: 10px 0 0;
+  color: #bac2c7;
+  font-size: 17px;
+}
+.cab-boot-pax__brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 38px;
+}
+.cab-boot-pax__cog {
+  width: 32px;
+  height: 32px;
+  margin-right: 11px;
+}
+.cab-boot-pax__word {
+  font-family: "CabinBootDisplay-Bold", "CabinBoot-Semibold", "Jost", Arial, sans-serif;
+  font-size: 29px;
+  letter-spacing: -1px;
+}
+.cab-boot-pax__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #2a2e33;
+  color: #c9ced4;
+}
+.cab-boot-pax__icon .cab-boot-icon {
+  width: 30px;
+  height: 30px;
+}

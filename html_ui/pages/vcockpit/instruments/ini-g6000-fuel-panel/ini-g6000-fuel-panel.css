@@ -1,0 +1,46 @@
+html,
+body,
+#MainFrame,
+#Mainframe,
+#Electricity {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+
+.fuel-panel-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.fuel-panel-bg {
+  fill: #080705;
+}
+
+.fuel-panel-dots-unlit {
+  fill: #241a04;
+}
+
+.fuel-panel-dots-lit {
+  fill: #ffd018;
+}
+
+.fuel-panel-element-left, .fuel-panel-element-right {
+  position: absolute;
+  left: 0.1%;
+  width: 99.8%;
+  height: 46%;
+}
+.fuel-panel-element-left {
+  top: 1.9%;
+}
+.fuel-panel-element-right {
+  top: 52.1%;
+}
+
+#Electricity[state=off] {
+  display: none;
+}

@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="50">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="8"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_HANDLING_WING_R" OwnerID="0">
+      <Components Count="7"/>
+      <Animations Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_FLEX" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_1_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_2_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_3_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_4_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_5_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_SPOILER_6_HYD" OwnerID="2">
+      <Animations Count="1"/>
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_LANDING_WING_R" OwnerID="0">
+      <Components Count="2"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="LIGHT_LDG_R_STEADY_VIS" Node="LIGHT_LDG_R" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="LIGHT_LDG_R_PULSE_VIS" Node="LIGHT_LDG_R_PULSE" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_INTERACTIONS_WING_R" OwnerID="0">
+      <Components Count="2"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WING_R_AILERON" Node="WING_R_AILERON" OwnerID="13">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <WING_R_AILERON/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_WING_R_REFUEL" Node="EXT_WING_R_REFUEL" OwnerID="13">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <WING_R_FUEL_CAP/>
+      </PartIDs>
+    </Component>
+    <Component ID="REGULAR_DIRT" OwnerID="0">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_WING_R" Node="INSECTS_WING_R" OwnerID="16">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_WING_R_SLATS" Node="INSECTS_WING_R_SLATS" OwnerID="16">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_WING_R_TIP_LIGHT_GLASS" Node="EXT_WING_R_TIP_LIGHT_GLASS" OwnerID="16">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_DIRT" OwnerID="0">
+      <Components Count="5"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_R" Node="REGULAR_WING_R" OwnerID="20">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_R_FLAP" Node="REGULAR_WING_R_FLAP" OwnerID="20">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_R_GEAR_DOOR" Node="REGULAR_WING_R_GEAR_DOOR" OwnerID="20">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_SPLASH_WING_R_FLAP" Node="RUNWAY_SPLASH_WING_R_FLAP" OwnerID="20">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_WING_R_FLAP" Node="RUNWAY_WING_R_FLAP" OwnerID="20">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ICE_WING_R" OwnerID="0">
+      <Components Count="15"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_043_VIS" Node="GLEX_EXT_ICE_043" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_044_VIS" Node="GLEX_EXT_ICE_044" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_045_VIS" Node="GLEX_EXT_ICE_045" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_046_VIS" Node="GLEX_EXT_ICE_046" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_047_VIS" Node="GLEX_EXT_ICE_047" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_048_VIS" Node="GLEX_EXT_ICE_048" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_049_VIS" Node="GLEX_EXT_ICE_049" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_050_VIS" Node="GLEX_EXT_ICE_050" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_051_VIS" Node="GLEX_EXT_ICE_051" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_052_VIS" Node="GLEX_EXT_ICE_052" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_053_VIS" Node="GLEX_EXT_ICE_053" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_054_VIS" Node="GLEX_EXT_ICE_054" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_055_VIS" Node="GLEX_EXT_ICE_055" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_056_VIS" Node="GLEX_EXT_ICE_056" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_057_VIS" Node="GLEX_EXT_ICE_057" OwnerID="26">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SNOW_WING_R" OwnerID="0">
+      <Components Count="7"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_007_VIS" Node="GLEX_EXT_SNOW_007" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_008_VIS" Node="GLEX_EXT_SNOW_008" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_009_VIS" Node="GLEX_EXT_SNOW_009" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_010_VIS" Node="GLEX_EXT_SNOW_010" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_016_VIS" Node="GLEX_EXT_SNOW_016" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_017_VIS" Node="GLEX_EXT_SNOW_017" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_018_VIS" Node="GLEX_EXT_SNOW_018" OwnerID="42">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="2">
+    <MouseRect OwnerID="14" HighlightNodeId="WING_R_AILERON" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="5570603248775374928"/>
+          <IMDrag StringID="3100626427376049217"/>
+        </IMCodeInstances>
+        <DragData DragMode="Trajectory" DragAnimName="WING_R_AILERON" DragAxis="Y" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Grab</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <WearAndTearElements>
+            <WearAndTearElement>AILERONS_RIGHT</WearAndTearElement>
+          </WearAndTearElements>
+          <TTTitle>COCKPIT.TOOLTIPSV3.TITLE.RIGHT_AILERON</TTTitle>
+          <TooltipEntries>
+            <TooltipEntry>UNKNOWN_EXT_WING_R_AILERON</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="15" Lock="False" HighlightNodeId="EXT_WING_R_REFUEL" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="14779518536752381739"/>
+          <IMDrag StringID="15189408870258096704"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="12923111775126616151"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_WING_R_FUEL_CAP</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="12">
+    <Animation OwnerID="2" Name="WING_R_AILERON" Guid="{DEA34200-A280-5677-40F9-5D1E80A9094A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="11482463181610699699"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="WING_R_FLAPS" Guid="{52C18800-4000-9974-0087-6C57008A5876}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="9686957494769504582"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="WING_R_SLATS" Guid="{02BB2B9C-6A80-75F1-00DC-6DD500E7B959}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="14157299532918168805"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="3" Name="WING_R_WINGFLEX" Guid="{D6718100-7700-9FED-8000-CD7500C1145A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="3345386185817797930"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="4" Name="WING_R_SPOILER_1" Guid="{ABED9100-1800-E6E9-004B-2EC680490A37}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="10320629253669741527"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="WING_R_SPOILER_2" Guid="{29311680-5900-9AF3-00F3-D9B90080E2E0}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="174115691758437213"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="6" Name="WING_R_SPOILER_3" Guid="{14DFA300-D980-3CD6-007C-FF8500A4963B}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="16403831894018518021"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="7" Name="WING_R_SPOILER_4" Guid="{81133A00-8500-EE4E-2072-D310C0D7EB29}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="16934399798251067402"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="8" Name="WING_R_SPOILER_5" Guid="{3F42DB00-A200-F5A9-00EE-CF4DA09FC613}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="17810088298254043661"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="9" Name="WING_R_SPOILER_6" Guid="{98D6F100-AD00-A898-802A-014700775F26}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="300">
+        <Code StringID="7530216690608365942"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="10" Name="GEAR_2" Guid="{E2D40200-5C80-306B-005E-4F6400A9F8A4}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="16803812074649720392"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="13" Name="WING_R_FUEL_CAP" Guid="{557E1180-F600-ABDA-40FF-ED3F8045AE72}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="2640286408217039158"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="32">
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="16735369029070221449"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="15186584374458267352"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="21">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="24">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="25">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="27">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="28">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="29">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="30">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="31">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="32">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="33">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="34">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="35">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="36">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="37">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="38">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="39">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="40">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="41">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="43">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="44">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="45">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="46">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="47">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="48">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="49">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="6">
+    <Update OwnerID="4" StringID="16102921552995446582" Frequency="60.000000"/>
+    <Update OwnerID="5" StringID="5483840125771213247" Frequency="60.000000"/>
+    <Update OwnerID="6" StringID="7587239692388810581" Frequency="60.000000"/>
+    <Update OwnerID="7" StringID="9559340104338975818" Frequency="60.000000"/>
+    <Update OwnerID="8" StringID="9273667600743318003" Frequency="60.000000"/>
+    <Update OwnerID="9" StringID="6662610614229131099" Frequency="60.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="2">
+      <InputEvent OwnerID="14" ID="UNKNOWN_EXT_WING_R_AILERON">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.CHECK</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN+Y_AXIS</Interaction>
+          <Icon>MOVE_AXIS_Y</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>Y_AXIS</InteractionLockable>
+          <IconLockable>MOVE_AXIS_Y</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="3325190831057306272"/>
+          <WatchVars>
+            <Simvar ID="YOKE X POSITION LINEAR"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="2807705780541939871"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="12067273010839910092"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="6116622536730135629"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="15" ID="COMMON_EXT_WING_R_FUEL_CAP">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="3629718678864284968"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="35">
+    <16403831894018518021>(L:INI_WING_R_SPOILER_3_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 0.7 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 0.7 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</16403831894018518021>
+    <16934399798251067402>(L:INI_WING_R_SPOILER_4_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 2.6 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 2.6 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</16934399798251067402>
+    <17810088298254043661>(L:INI_WING_R_SPOILER_5_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 4.0 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 4.0 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</17810088298254043661>
+    <3629718678864284968>p0 if{ (L:1:Anim_EXT_WING_R_FUEL_CAP_Position) ! (&gt;L:1:Anim_EXT_WING_R_FUEL_CAP_Position) }</3629718678864284968>
+    <3345386185817797930>(A:WING FLEX PCT:2, percent) s0 0 &gt; if{ l0 6 / } els{ l0 2 / } 50 + 0 max 100 min</3345386185817797930>
+    <14779518536752381739>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Dec) g1 } :1</14779518536752381739>
+    <10992749366997106479>p0</10992749366997106479>
+    <2640286408217039158>(L:1:Anim_EXT_WING_R_FUEL_CAP_Position) 100 *</2640286408217039158>
+    <16102921552995446582>(L:INI_WING_R_SPOILER_1_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_1_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_3_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_1, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_1_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 0 &gt; if{ l13 l14 5 * - 0 max } els{ l13 l14 0.2 * + 0 min } (&gt;L:INI_WING_R_SPOILER_1_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_1_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_1_HYD_TIME, Number)</16102921552995446582>
+    <15189408870258096704>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WING_R_FUEL_CAP_Dec) g0 } :0</15189408870258096704>
+    <559538425760887104>(A:RUNWAY DIRT PCT, Percent over 100)</559538425760887104>
+    <3100626427376049217>(M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Inc) g2 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Dec) g2 } (M:Event) 'LeftDrag' scmi 0 == if{ (M:DragPercent) (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Set) g2 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) g2 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g2 } :2</3100626427376049217>
+    <9686957494769504582>(L:INI_FLAPS_RIGHT_PERCENT_DELAYED, percent)</9686957494769504582>
+    <16803812074649720392>(A:GEAR ANIMATION POSITION:2, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } }</16803812074649720392>
+    <9559340104338975818>(L:INI_WING_R_SPOILER_4_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_4_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_2_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_4, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_4_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 0 &gt; if{ l13 l14 5 * - 0 max } els{ l13 l14 0.2 * + 0 min } (&gt;L:INI_WING_R_SPOILER_4_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_4_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_4_HYD_TIME, Number)</9559340104338975818>
+    <6116622536730135629>p0 200.000000 * -100 + -100 max 100 min (&gt;A:YOKE X POSITION, percent) (O:XMLVAR_MinReached) (A:YOKE X POSITION LINEAR, percent) &gt; if{ (A:YOKE X POSITION LINEAR, percent) (&gt;O:XMLVAR_MinReached) } (O:XMLVAR_MaxReached) (A:YOKE X POSITION LINEAR, percent) &lt; if{ (A:YOKE X POSITION LINEAR, percent) (&gt;O:XMLVAR_MaxReached) } (O:XMLVAR_MaxReached) (O:XMLVAR_MinReached) - 190.000000 / 1 min d (&gt;A:WEAR AND TEAR CHECK PROGRESSION:10, percent over 100) p</6116622536730135629>
+    <5570603248775374928>(M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Inc) g3 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Dec) g3 } (M:Event) 'LeftDrag' scmi 0 == if{ (M:DragPercent) (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Set) g3 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) g3 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g3 } :3</5570603248775374928>
+    <7587239692388810581>(L:INI_WING_R_SPOILER_3_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_3_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_1_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_3, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_3_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 6 &gt; if{ l13 l14 5 * - 6 max } els{ l13 l14 0.2 * + 6 min } (&gt;L:INI_WING_R_SPOILER_3_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_3_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_3_HYD_TIME, Number)</7587239692388810581>
+    <12923111775126616151>'FUEL CAP R'</12923111775126616151>
+    <6662610614229131099>(L:INI_WING_R_SPOILER_6_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_6_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_1_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_6, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_6_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 0 &gt; if{ l13 l14 5 * - 0 max } els{ l13 l14 0.2 * + 0 min } (&gt;L:INI_WING_R_SPOILER_6_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_6_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_6_HYD_TIME, Number)</6662610614229131099>
+    <16659176456089494876>(L:SNOW_HEAVY_VISIBILITY)</16659176456089494876>
+    <174115691758437213>(L:INI_WING_R_SPOILER_2_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 1.1 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 1.1 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</174115691758437213>
+    <7530216690608365942>(L:INI_WING_R_SPOILER_6_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 5.5 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 5.5 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</7530216690608365942>
+    <16735369029070221449>(A:CIRCUIT SWITCH ON:'WING_LANDING_LIGHTS_2_PULSE'_n, Bool) !</16735369029070221449>
+    <2807705780541939871>(A:YOKE X POSITION LINEAR, percent) p0 1 * + -100 - 200.000000 / (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Set)</2807705780541939871>
+    <3325190831057306272>(A:YOKE X POSITION LINEAR, percent) -100 max 100 min</3325190831057306272>
+    <11482463181610699699>100 (A:AILERON RIGHT DEFLECTION PCT, percent) - 2 /</11482463181610699699>
+    <1290888660468069306>(L:SNOW_VISIBILITY)</1290888660468069306>
+    <5483840125771213247>(L:INI_WING_R_SPOILER_2_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_2_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_1_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_2, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_2_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 0 &gt; if{ l13 l14 5 * - 0 max } els{ l13 l14 0.2 * + 0 min } (&gt;L:INI_WING_R_SPOILER_2_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_2_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_2_HYD_TIME, Number)</5483840125771213247>
+    <12067273010839910092>(A:YOKE X POSITION LINEAR, percent) p0 1 * - -100 - 200.000000 / (&gt;B:UNKNOWN_EXT_WING_R_AILERON_Set)</12067273010839910092>
+    <15476619070729609933>(A:REGULAR DIRT PCT, Percent over 100)</15476619070729609933>
+    <10320629253669741527>(L:INI_WING_R_SPOILER_1_HYD_POS, Number) sp0 (A:SIM ON GROUND, bool) ! l0 4 &gt; and if{ (E:ABSOLUTE TIME, seconds) 1.1 + 11.0 * sin (E:ABSOLUTE TIME, seconds) 1.1 2.1 + * 17.5 * cos 0.4 * + (A:AIRSPEED TRUE, knots) 90 max 300 min 90 - 210 / 0.35 + * l0 100 / * 0.3 * } els{ 0 } sp1 l0 l1 + 0 max 100 min</10320629253669741527>
+    <15186584374458267352>(A:CIRCUIT SWITCH ON:'WING_LANDING_LIGHTS_2_PULSE'_n, Bool)</15186584374458267352>
+    <14157299532918168805>(L:INI_SLATS_RIGHT_PERCENT_DELAYED, percent)</14157299532918168805>
+    <9273667600743318003>(L:INI_WING_R_SPOILER_5_HYD_POS, Number) sp13 (E:ABSOLUTE TIME, seconds) (L:INI_WING_R_SPOILER_5_HYD_TIME, Number) - 0 max 1 min sp14 (A:HYDRAULIC ACTUATOR PRESSURE:'SYSTEM_2_CHECKER'_n, psi) 1800 &gt; if{ (L:WING_R_SPOILER_5, Number) 0 max 100 min l13 - l14 0.08 / 1 min * l13 + (&gt;L:INI_WING_R_SPOILER_5_HYD_POS, Number) } els{ (A:SIM ON GROUND, bool) if{ l13 0 &gt; if{ l13 l14 5 * - 0 max } els{ l13 l14 0.2 * + 0 min } (&gt;L:INI_WING_R_SPOILER_5_HYD_POS, Number) } els{ 0 (&gt;L:INI_WING_R_SPOILER_5_HYD_POS, Number) } } (E:ABSOLUTE TIME, seconds) (&gt;L:INI_WING_R_SPOILER_5_HYD_TIME, Number)</9273667600743318003>
+  </Strings>
+</ModelBehaviors>

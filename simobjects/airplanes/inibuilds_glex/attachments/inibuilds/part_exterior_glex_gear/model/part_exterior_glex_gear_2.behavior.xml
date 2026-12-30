@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="23">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_LANDING_GEAR_2" OwnerID="0">
+      <Components Count="8"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="MLG_R_DOORS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_GPU_STATE" OwnerID="2">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_GPU" Node="SKEL_GPU" OwnerID="2">
+      <Components Count="6"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ITW_7400_GSE_L_SIDE_PANEL" Node="ITW_7400_GSE_L_SIDE_PANEL" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_GPU_PANEL_DC/>
+      </PartIDs>
+    </Component>
+    <Component ID="ITW_7400_GSE_R_SIDE_PANEL" Node="ITW_7400_GSE_R_SIDE_PANEL" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_GPU_PANEL_AC/>
+      </PartIDs>
+    </Component>
+    <Component ID="GPU_CABLE_1_PLUGGED" Node="GSE_CABLE_1_PLUGGED" OwnerID="5">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GPU_CABLE_1_UNPLUGGED" Node="GSE_CABLE_1_UNPLUGGED" OwnerID="5">
+      <Components Count="1"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ITW_7400_GSE_CABLE_28V" Node="ITW_7400_GSE_CABLE_28V" OwnerID="9">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_GPU_DC_STOWED/>
+      </PartIDs>
+    </Component>
+    <Component ID="GPU_CABLE_2_PLUGGED" Node="GSE_CABLE_2_PLUGGED" OwnerID="5">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GPU_CABLE_2_UNPLUGGED" Node="GSE_CABLE_2_UNPLUGGED" OwnerID="5">
+      <Components Count="1"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ITW_7400_GSE_CABLE_400V" Node="ITW_7400_GSE_CABLE_400V" OwnerID="12">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_GPU_AC_STOWED/>
+      </PartIDs>
+    </Component>
+    <Component ID="GPU_CABLE_1_PLUG" Node="ITW_7400_GSE_CABLE_28V_PLUG" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GPU_CABLE_2_PLUG" Node="ITW_7400_GSE_CABLE_400V_PLUG" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_CHOCK_R" Node="GSE_CHOCK_R" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_GROUND_TILT_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_SOUND_LVARS" OwnerID="2">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_INTERACTIONS_GEAR_2" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_CHOCK_R" Node="GSE_CHOCK_R" OwnerID="19">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_CHOCK_R/>
+      </PartIDs>
+    </Component>
+    <Component ID="RUNWAY_DIRT" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_GEAR_2_WING_DOOR" Node="REGULAR_GEAR_2_WING_DOOR" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="5">
+    <MouseRect OwnerID="6" Lock="False" HighlightNodeId="ITW_7400_GSE_L_SIDE_PANEL" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="2727848403825601175"/>
+          <IMDrag StringID="17585843692874289635"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="10159226756658606853"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_GPU_PANEL_DC</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="7" Lock="False" HighlightNodeId="ITW_7400_GSE_R_SIDE_PANEL" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="11009022267249044184"/>
+          <IMDrag StringID="5265221908400066988"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="37227974341790349"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_GPU_PANEL_AC</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="10" Lock="False" HighlightNodeId="ITW_7400_GSE_CABLE_28V" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="10948179177391936603"/>
+          <IMDrag StringID="16307212032089692567"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="16137079863143615444"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_GPU_DC_STOWED</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="13" Lock="False" HighlightNodeId="ITW_7400_GSE_CABLE_400V" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="17988702754516061193"/>
+          <IMDrag StringID="10089701290556621253"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="6019901954419257948"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_GPU_AC_STOWED</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="20" Lock="False" HighlightNodeId="GSE_CHOCK_R" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="14271371536825101288"/>
+          <IMDrag StringID="17116908230493461184"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="11251911218267721924"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_CHOCK_R</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="8">
+    <Animation OwnerID="2" Name="GEAR_2" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="16803812074649720392"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="3" Name="GEAR_2_DOOR" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="10.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="20">
+        <Code StringID="7182991988715553169"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="GEAR_2_TIRES" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="15546397736376672884"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="GSE_GPU_PANEL_DC" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="17722596112544611491"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="GSE_GPU_PANEL_AC" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="49663066940345359"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="9" Name="GSE_GPU_DC_STOWED" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="6956650065145593166"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="12" Name="GSE_GPU_AC_STOWED" Guid="{3431DB00-E600-5CE9-0099-5E6650BD3001}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="17028690803407591231"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="17" Name="GEAR_2_GROUND" Guid="{196388E0-3D00-3AC8-00D0-0B2B80E09578}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="5529677578030366929"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="9">
+    <Visibility OwnerID="5">
+      <Parameter>
+        <Code StringID="12845794658663782330"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="8">
+      <Parameter>
+        <Code StringID="2007721634791032673"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="9">
+      <Parameter>
+        <Code StringID="4624941543939757091"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="12147730143477664006"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="10900412882354446344"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="2007721634791032673"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="12147730143477664006"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="4706339022524872366"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="2">
+    <Update OwnerID="4" StringID="9457337939204886274" Frequency="10.000000"/>
+    <Update OwnerID="18" StringID="8260369826757170901" Frequency="1.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="5">
+      <InputEvent OwnerID="6" ID="COMMON_EXT_GPU_PANEL_DC">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="7243187934196720737"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="7" ID="COMMON_EXT_GPU_PANEL_AC">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="2470704383852103346"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="10" ID="COMMON_EXT_GPU_DC_STOWED">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="10564518853675243524"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="13" ID="COMMON_EXT_GPU_AC_STOWED">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="16639244261773856422"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="20" ID="COMMON_EXT_CHOCK_R">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="8057478004262700125"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="38">
+    <9457337939204886274>(L:INI_GSE_GPU_AC_PLUG, number) sp0 (L:EFB_GPU_AC_AVAILABLE, number) 0 &gt; sp1 l0 (L:INI_GSE_GPU_AC_PLUG_LAST, number) != if{ l0 (&gt;L:EFB_GPU_AC_AVAILABLE, number) l0 (&gt;L:INI_GSE_GPU_AC_EFB_LAST, number) l0 (&gt;L:INI_GSE_GPU_AC_PLUG_LAST, number) l0 if{ 1 (&gt;L:1:Anim_EXT_AC_POWER_Position) 1 (&gt;L:INI_GSE_GPU_AC_PANEL, number) } } els{ l1 (L:INI_GSE_GPU_AC_EFB_LAST, number) != if{ l1 (&gt;L:INI_GSE_GPU_AC_PLUG, number) l1 (&gt;L:INI_GSE_GPU_AC_PLUG_LAST, number) l1 (&gt;L:INI_GSE_GPU_AC_EFB_LAST, number) l1 (&gt;L:1:Anim_EXT_AC_POWER_Position) l1 (&gt;L:INI_GSE_GPU_AC_PANEL, number) l1 if{ 1 (&gt;L:INI_GSE_GPU_CART, number) } els{ (L:EFB_GPU_DC_AVAILABLE, number) 0 &gt; ! if{ 0 (&gt;L:INI_GSE_GPU_CART, number) } } } } (A:SIM ON GROUND, Bool) (L:INI_GSE_GPU_AC_PLUG, number) and (L:1:Anim_EXT_AC_POWER_Position) 0.5 &lt; and if{ 1 (&gt;L:1:Anim_EXT_AC_POWER_Position) } (L:INI_GSE_GPU_AC_PLUG, number) (L:INI_GSE_GPU_AC_PANEL, number) 0.5 &lt; and if{ 1 (&gt;L:INI_GSE_GPU_AC_PANEL, number) } (L:INI_GSE_GPU_DC_PLUG, number) sp0 (L:EFB_GPU_DC_AVAILABLE, number) 0 &gt; sp1 l0 (L:INI_GSE_GPU_DC_PLUG_LAST, number) != if{ l0 (&gt;L:EFB_GPU_DC_AVAILABLE, number) l0 (&gt;L:INI_GSE_GPU_DC_EFB_LAST, number) l0 (&gt;L:INI_GSE_GPU_DC_PLUG_LAST, number) l0 if{ 1 (&gt;L:1:Anim_EXT_DC_POWER_Position) 1 (&gt;L:INI_GSE_GPU_DC_PANEL, number) } } els{ l1 (L:INI_GSE_GPU_DC_EFB_LAST, number) != if{ l1 (&gt;L:INI_GSE_GPU_DC_PLUG, number) l1 (&gt;L:INI_GSE_GPU_DC_PLUG_LAST, number) l1 (&gt;L:INI_GSE_GPU_DC_EFB_LAST, number) l1 (&gt;L:1:Anim_EXT_DC_POWER_Position) l1 (&gt;L:INI_GSE_GPU_DC_PANEL, number) l1 if{ 1 (&gt;L:INI_GSE_GPU_CART, number) } els{ (L:EFB_GPU_AC_AVAILABLE, number) 0 &gt; ! if{ 0 (&gt;L:INI_GSE_GPU_CART, number) } } } } (A:SIM ON GROUND, Bool) (L:INI_GSE_GPU_DC_PLUG, number) and (L:1:Anim_EXT_DC_POWER_Position) 0.5 &lt; and if{ 1 (&gt;L:1:Anim_EXT_DC_POWER_Position) } (L:INI_GSE_GPU_DC_PLUG, number) (L:INI_GSE_GPU_DC_PANEL, number) 0.5 &lt; and if{ 1 (&gt;L:INI_GSE_GPU_DC_PANEL, number) }</9457337939204886274>
+    <10564518853675243524>p0 if{ (L:INI_GSE_GPU_DC_PLUG) ! (&gt;L:INI_GSE_GPU_DC_PLUG) }</10564518853675243524>
+    <10159226756658606853>'GPU 28V DC PANEL'</10159226756658606853>
+    <12147730143477664006>(L:INI_GSE_GPU_CART, number) (L:INI_GSE_GPU_AC_PLUG, number) and</12147730143477664006>
+    <10900412882354446344>(L:INI_GSE_GPU_CART, number) (L:INI_GSE_GPU_AC_PLUG, number) ! and</10900412882354446344>
+    <17988702754516061193>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Dec) g1 } :1</17988702754516061193>
+    <49663066940345359>(L:INI_GSE_GPU_AC_PANEL) 100 *</49663066940345359>
+    <4624941543939757091>(L:INI_GSE_GPU_CART, number) (L:INI_GSE_GPU_DC_PLUG, number) ! and</4624941543939757091>
+    <10992749366997106479>p0</10992749366997106479>
+    <17028690803407591231>(L:INI_GSE_GPU_AC_PLUG) 100 *</17028690803407591231>
+    <559538425760887104>(A:RUNWAY DIRT PCT, Percent over 100)</559538425760887104>
+    <16803812074649720392>(A:GEAR ANIMATION POSITION:2, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } }</16803812074649720392>
+    <6956650065145593166>(L:INI_GSE_GPU_DC_PLUG) 100 *</6956650065145593166>
+    <10948179177391936603>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Dec) g1 } :1</10948179177391936603>
+    <6019901954419257948>'GPU 115V AC CABLE'</6019901954419257948>
+    <8057478004262700125>p0 if{ (A:COVER ON:0, Bool) ! 0 (&gt;K:2:COVER_SET) }</8057478004262700125>
+    <2007721634791032673>(L:INI_GSE_GPU_CART, number) (L:INI_GSE_GPU_DC_PLUG, number) and</2007721634791032673>
+    <7243187934196720737>p0 if{ (L:INI_GSE_GPU_DC_PANEL) ! (&gt;L:INI_GSE_GPU_DC_PANEL) }</7243187934196720737>
+    <15546397736376672884>(A:WHEEL ROTATION ANGLE:2, Degrees) dnor 360 / 100 *</15546397736376672884>
+    <37227974341790349>'GPU 115V AC PANEL'</37227974341790349>
+    <7182991988715553169>(A:GEAR ANIMATION POSITION:2, percent) 2 * 0 max 100 min sp0 l0 100 l0 - min 15 / 10 * 0 max 10 min (L:INI_GEAR_MAIN_DOORS_RELEASED, Number) 10 * max</7182991988715553169>
+    <2727848403825601175>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Dec) g1 } :1</2727848403825601175>
+    <16307212032089692567>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_DC_STOWED_Dec) g0 } :0</16307212032089692567>
+    <17722596112544611491>(L:INI_GSE_GPU_DC_PANEL) 100 *</17722596112544611491>
+    <16639244261773856422>p0 if{ (L:INI_GSE_GPU_AC_PLUG) ! (&gt;L:INI_GSE_GPU_AC_PLUG) }</16639244261773856422>
+    <5265221908400066988>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Dec) g0 } :0</5265221908400066988>
+    <4706339022524872366>(A:COVER ON:0, bool)</4706339022524872366>
+    <2470704383852103346>p0 if{ (L:INI_GSE_GPU_AC_PANEL) ! (&gt;L:INI_GSE_GPU_AC_PANEL) }</2470704383852103346>
+    <12845794658663782330>(L:INI_GSE_GPU_CART, number)</12845794658663782330>
+    <17116908230493461184>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_CHOCK_R_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Dec) g0 } :0</17116908230493461184>
+    <11251911218267721924>'WHEEL CHOCKS'</11251911218267721924>
+    <10089701290556621253>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_AC_STOWED_Dec) g0 } :0</10089701290556621253>
+    <5529677578030366929>(A:GEAR ANIMATION POSITION:2, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } } 50 - 2 * 0 max 100 min 100 + (A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min 15 - 70 / 100 * 0 max 100 min sp0 100 l0 - 90 / 1 min 0 max 35 * (A:CONTACT POINT COMPRESSION:0, percent) 0.86 * max 0 max 100 min - 2 / 0 max 100 min</5529677578030366929>
+    <16137079863143615444>'GPU 28V DC CABLE'</16137079863143615444>
+    <8260369826757170901>(A:COVER ON:0, bool) (&gt;L:INI_GSE_CHOCKS) (A:COVER ON:1, bool) (&gt;L:INI_GSE_ENGINE_COVERS) (A:COVER ON:2, bool) (&gt;L:INI_GSE_PITOT_COVERS) (A:COVER GENERIC ON:0, bool) (&gt;L:INI_GSE_STEP_LADDER) (L:INI_GSE_GPU_CART, number) (&gt;L:INI_GSE_GPU) (L:EFB_GPU_AC_AVAILABLE, number) 0 &gt; (A:ELECTRICAL RELAY CONNECTION ON:'ext_pwr_ac_to_ext_pwr_ac_bus_relay'_n, bool) and (L:EFB_GPU_DC_AVAILABLE, number) 0 &gt; (A:ELECTRICAL RELAY CONNECTION ON:'ext_pwr_to_ext_pwr_bus_relay'_n, bool) and or (&gt;L:INI_GSE_GPU_CONNECTED)</8260369826757170901>
+    <11009022267249044184>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_AC_Dec) g1 } :1</11009022267249044184>
+    <17585843692874289635>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_GPU_PANEL_DC_Dec) g0 } :0</17585843692874289635>
+    <14271371536825101288>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_CHOCK_R_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_R_Dec) g1 } :1</14271371536825101288>
+  </Strings>
+</ModelBehaviors>

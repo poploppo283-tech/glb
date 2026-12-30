@@ -1,0 +1,356 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_CTP_Push">
+		<DefaultTemplateParameters>
+			<NODE_ID/>
+			<CTP_ID>1</CTP_ID>
+			<KEY/>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="G6000_INI_PUSH_HELD">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<H_EVENT>Global_CTP_#CTP_ID#_#KEY#</H_EVENT>
+			<HOLD_SIMVAR>L:#NODE_ID#</HOLD_SIMVAR>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_CTP_#KEY#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_CTP_#KEY#.ACTION</TT_DESCRIPTION>
+			<LEFT_SINGLE_CODE>
+				1 (&gt;L:#NODE_ID#)
+				(&gt;H:Global_CTP_#CTP_ID#_#KEY#)
+				(&gt;H:#NODE_ID#)
+			</LEFT_SINGLE_CODE>
+			<LEFT_LEAVE_CODE>0 (&gt;L:#NODE_ID#)</LEFT_LEAVE_CODE>
+		</UseTemplate>
+		<Condition Check="NO_SEQ1">
+			<False>
+				<UseTemplate Name="G6000_CTP_LEGEND">
+					<NODE_ID>#NODE_ID#_SEQ1</NODE_ID>
+				</UseTemplate>
+			</False>
+		</Condition>
+	</Template>
+	<Template Name="G6000_CTP_LEGEND">
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:XMLVAR_LTS_Test) if{ 10 } els{ (L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 * }</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_CTP_Key">
+		<DefaultTemplateParameters>
+			<CTP_ID>1</CTP_ID>
+			<KEY>LSK_1</KEY>
+			<NODE_ID>BUTTON_CTP_#KEY#_#CTP_ID#</NODE_ID>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="G6000_CTP_Push">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>#KEY#</KEY>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_CTP_Knob_Infinite">
+		<DefaultTemplateParameters>
+			<NODE_ID/>
+			<CTP_ID>1</CTP_ID>
+			<KEY/>
+			<STEP>1</STEP>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>#NODE_ID#</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_CTP_#KEY#.ACTION</TT_DESCRIPTION>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Infinite">
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<CLOCKWISE_CODE>
+					(L:#NODE_ID#) #STEP# + (&gt;L:#NODE_ID#)
+					(&gt;H:Global_CTP_#CTP_ID#_#KEY#_INC)
+					(&gt;H:#NODE_ID#_INC)
+				</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>
+					(L:#NODE_ID#) #STEP# - (&gt;L:#NODE_ID#)
+					(&gt;H:Global_CTP_#CTP_ID#_#KEY#_DEC)
+					(&gt;H:#NODE_ID#_DEC)
+				</ANTICLOCKWISE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_CTP_#KEY#.TITLE</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_CTP_Knob_Brt">
+		<DefaultTemplateParameters>
+			<CTP_ID>1</CTP_ID>
+			<BRT_POT>17</BRT_POT>
+			<NODE_ID>ROTARY_CTP_BRT_#CTP_ID#</NODE_ID>
+			<STEP>5</STEP>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>#NODE_ID#</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_CTP_BRT.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>(A:LIGHT POTENTIOMETER:#BRT_POT#, Percent) sp0 l0 0.5 &lt; if{ (R:1:GLOBAL.TOOLTIPS.ACTION.OFF) } els{ l0 &apos;%.0f%%&apos; @sprintf }</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<ANIM_CODE>(A:LIGHT POTENTIOMETER:#BRT_POT#, Percent)</ANIM_CODE>
+				<CLOCKWISE_CODE>
+					(A:LIGHT POTENTIOMETER:#BRT_POT#, Percent)
+					#STEP# +
+					100 min
+					#BRT_POT# (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+					(&gt;H:Global_CTP_#CTP_ID#_BRT_INC)
+					(&gt;H:#NODE_ID#_INC)
+				</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>
+					(A:LIGHT POTENTIOMETER:#BRT_POT#, Percent)
+					#STEP# -
+					0 max
+					#BRT_POT# (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+					(&gt;H:Global_CTP_#CTP_ID#_BRT_DEC)
+					(&gt;H:#NODE_ID#_DEC)
+				</ANTICLOCKWISE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_CTP_BRT.TITLE</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+				<WWISE_EVENT>radio_small_knob</WWISE_EVENT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_CTP_Baro_Knob">
+		<DefaultTemplateParameters>
+			<CTP_ID>1</CTP_ID>
+			<NODE_ID>ROTARY_CTP_BARO_SMALL_#CTP_ID#</NODE_ID>
+			<PUSH_NODE_ID>PUSH_CTP_BARO_#CTP_ID#</PUSH_NODE_ID>
+		</DefaultTemplateParameters>
+		<Parameters Type="Default">
+			<KNOB_ID>Global_CTP_#CTP_ID#_Baro</KNOB_ID>
+			<BTN_ID_EXTERNAL>Global_CTP_#CTP_ID#_Baro_STD</BTN_ID_EXTERNAL>
+			<SET_STATE_EXTERNAL>
+				p0 0 &gt; if{
+					(L:#NODE_ID#) 1 + (&gt;L:#NODE_ID#)
+					(&gt;H:Global_CTP_#CTP_ID#_BARO_SMALL_INC)
+					(&gt;H:#NODE_ID#_INC)
+				} els{
+					(L:#NODE_ID#) 1 - (&gt;L:#NODE_ID#)
+					(&gt;H:Global_CTP_#CTP_ID#_BARO_SMALL_DEC)
+					(&gt;H:#NODE_ID#_DEC)
+				}
+			</SET_STATE_EXTERNAL>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>#NODE_ID#</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_SMALL.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>
+					(L:XMLVAR_Baro#CTP_ID#_ForcedToSTD, bool) if{ &apos;STD&apos; quit }
+					(L:ROTARY_CTP_BARO_BIG_#CTP_ID#) 1 == if{
+						(A:KOHLSMAN SETTING MB:#CTP_ID#, millibars) &apos;%.0f hPa&apos; @sprintf quit
+					}
+					(A:KOHLSMAN SETTING HG:#CTP_ID#, inHg) &apos;%.2f inHg&apos; @sprintf
+				</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>#PUSH_NODE_ID#</TT_IE_ID>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.PUSH_CTP_BARO.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>&apos;SET&apos;</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_AUTOPILOT_Push_Event_Only_Template">
+				<BTN_ID>#BTN_ID_EXTERNAL#</BTN_ID>
+				<EVENT_TYPE>PUSH</EVENT_TYPE>
+				<SET_STATE_EXTERNAL>
+					(&gt;H:Global_CTP_#CTP_ID#_BARO_PUSH)
+					(&gt;H:#PUSH_NODE_ID#)
+				</SET_STATE_EXTERNAL>
+				<TT_DESCRIPTION_ID>GLOBAL.TOOLTIPS.PUSH_CTP_BARO.ACTION</TT_DESCRIPTION_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_AUTOPILOT_Knob_Template">
+				<PART_ID>#NODE_ID#</PART_ID>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<ANIM_NAME_KNOB>#NODE_ID#</ANIM_NAME_KNOB>
+				<ANIM_NAME_PUSH>#PUSH_NODE_ID#</ANIM_NAME_PUSH>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_SMALL.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION_ID>GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_SMALL.ACTION</TT_DESCRIPTION_ID>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+				<TOOLTIP_ENTRY_1>INSTRUMENT_#PUSH_NODE_ID#_TT</TOOLTIP_ENTRY_1>
+				<COUNT>35</COUNT>
+				<THRESHOLD_X_INPUT>0.05</THRESHOLD_X_INPUT>
+				<THRESHOLD_X_MOUSE>0.005</THRESHOLD_X_MOUSE>
+				<WWISE_EVENT>ap_inner_knob</WWISE_EVENT>
+				<OVERRIDE_PUSH_ANIM_CODE>(O:_PushAnimVar) 0 &gt; if{ 100 (&gt;O:_IniPushAnim) } els{ (O:_IniPushAnim) 12 - 0 max (&gt;O:_IniPushAnim) } (O:_IniPushAnim)</OVERRIDE_PUSH_ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<UseTemplate Name="G6000_CTP_LEGEND">
+			<NODE_ID>#PUSH_NODE_ID#_SEQ1</NODE_ID>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_CTP_Unit">
+		<DefaultTemplateParameters>
+			<CTP_ID>1</CTP_ID>
+			<BRT_POT>17</BRT_POT>
+			<NODE_12>BUTTON_CTP_12_#CTP_ID#</NODE_12>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>LSK_1</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>LSK_2</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>LSK_3</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>LSK_4</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>RSK_1</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>RSK_2</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>RSK_3</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>TUNE</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>IDENT</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Push">
+			<NODE_ID>#NODE_12#</NODE_ID>
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>12</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>SRC_FMS</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>SRC_NAV</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>PFD_FULL</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>PFD_MAP</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>RNG_PLUS</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Key">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>RNG_MINUS</KEY>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Knob_Infinite">
+			<NODE_ID>ROTARY_CTP_TUNE_BIG_#CTP_ID#</NODE_ID>
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>TUNE_BIG</KEY>
+			<COUNT>35</COUNT>
+			<THRESHOLD_MOUSE>0.005</THRESHOLD_MOUSE>
+			<WWISE_EVENT>ap_outter_knob</WWISE_EVENT>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Knob_Infinite">
+			<NODE_ID>ROTARY_CTP_TUNE_SMALL_#CTP_ID#</NODE_ID>
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<KEY>TUNE_SMALL</KEY>
+			<COUNT>35</COUNT>
+			<THRESHOLD_MOUSE>0.005</THRESHOLD_MOUSE>
+			<WWISE_EVENT>ap_inner_knob</WWISE_EVENT>
+		</UseTemplate>
+		<UseTemplate Name="G6000_X_STATES_KNOB">
+			<NODE_ID>ROTARY_CTP_BARO_BIG_#CTP_ID#</NODE_ID>
+			<NUM_STATES>2</NUM_STATES>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_BIG.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_BIG.ACTION</TT_DESCRIPTION>
+			<TT_VALUE>
+				(L:ROTARY_CTP_BARO_BIG_#CTP_ID#) sp0
+				l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_BIG.ACTION.0) quit }
+				l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.ROTARY_CTP_BARO_BIG.ACTION.1) quit }
+			</TT_VALUE>
+			<WWISE_EVENT_1>ap_outter_knob</WWISE_EVENT_1>
+			<WWISE_EVENT_2>ap_outter_knob</WWISE_EVENT_2>
+		</UseTemplate>
+		<UseTemplate Name="ASOBO_GT_Update">
+			<FREQUENCY>5</FREQUENCY>
+			<UPDATE_CODE>
+				(L:ROTARY_CTP_BARO_BIG_#CTP_ID#) (L:ROTARY_CTP_BARO_BIG_#CTP_ID#_PREV) !=
+				if{
+					(L:ROTARY_CTP_BARO_BIG_#CTP_ID#) (&gt;L:ROTARY_CTP_BARO_BIG_#CTP_ID#_PREV)
+					(L:ROTARY_CTP_BARO_BIG_#CTP_ID#) 0 ==
+						if{ (&gt;H:Global_CTP_#CTP_ID#_BARO_INHG) }
+						els{ (&gt;H:Global_CTP_#CTP_ID#_BARO_HPA) }
+					(&gt;H:ROTARY_CTP_BARO_BIG_#CTP_ID#)
+				}
+			</UPDATE_CODE>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Baro_Knob">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+		</UseTemplate>
+		<UseTemplate Name="G6000_CTP_Knob_Brt">
+			<CTP_ID>#CTP_ID#</CTP_ID>
+			<BRT_POT>#BRT_POT#</BRT_POT>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_CTP">
+		<Component ID="CTP_PANEL">
+			<UseTemplate Name="G6000_CTP_Unit">
+				<CTP_ID>1</CTP_ID>
+				<BRT_POT>17</BRT_POT>
+				<NODE_12>BUTTON_CTP_12_1</NODE_12>
+				<WWISE_EVENT_1>ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ap_plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CTP_Unit">
+				<CTP_ID>2</CTP_ID>
+				<BRT_POT>18</BRT_POT>
+				<NODE_12>BUTTON_CTP_12_3</NODE_12>
+				<WWISE_EVENT_1>ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ap_plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CTP_Push">
+				<NODE_ID>BUTTON_CTP_LSK_2_10</NODE_ID>
+				<CTP_ID>1</CTP_ID>
+				<KEY>LSK_2_10</KEY>
+				<NO_SEQ1/>
+				<WWISE_EVENT_1>ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ap_plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CTP_Push">
+				<NODE_ID>BUTTON_CTP_LSK_3_10</NODE_ID>
+				<CTP_ID>1</CTP_ID>
+				<KEY>LSK_3_10</KEY>
+				<NO_SEQ1/>
+				<WWISE_EVENT_1>ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ap_plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

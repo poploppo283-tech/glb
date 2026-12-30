@@ -1,0 +1,34 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_TAIL">
+		<Action Name="UNKNOWN_EXT_TAIL_RUDDER_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_TAIL_RUDDER_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_TAIL_RUDDER_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="UNKNOWN_EXT_TAIL_RUDDER_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_TAIL_RUDDER_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_TAIL_RUDDER_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="UNKNOWN_EXT_TAIL_RUDDER_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>AXIS</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_TAIL_RUDDER_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_TAIL_RUDDER_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

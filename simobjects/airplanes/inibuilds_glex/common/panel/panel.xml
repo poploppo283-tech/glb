@@ -1,0 +1,100 @@
+<PlaneHTMLConfig>
+	
+	<Instrument>
+		<Name>INI_G6000_CTP_1</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'ctp_1'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_CTP_2</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'ctp_2'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_DU_1</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'left_du'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_DU_2</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'center_du'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_DU_3</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'right_du'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_DU_4</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'lower_du'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_CLOCK_1</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'clock_1'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_CLOCK_2</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'clock_2'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_FCP</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'fcp'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_MKP_1</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'mkp_1'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_MKP_2</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'mkp_2'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_HUD</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'l_hud'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<Instrument>
+		<Name>INI_G6000_FUEL_PANEL</Name>
+		<Electric>
+			<Simvar name="CIRCUIT ON:'r_d_panel_ext'_n" unit="Boolean"/>
+		</Electric>
+	</Instrument>
+	
+	<!-- Annunciations -->
+	<Annunciations>
+	</Annunciations>
+	<!-- Alerts -->
+	<VoicesAlerts>
+	</VoicesAlerts>
+</PlaneHTMLConfig>

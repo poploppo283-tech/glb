@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="134">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_PANELS" OwnerID="0">
+      <Components Count="30"/>
+      <Animations Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_01" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_01" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_01/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_02" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_02" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_02/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_03" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_03" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_03/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_04" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_04" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_04/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_05" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_05" OwnerID="2">
+      <Animations Count="1"/>
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_05/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_SWITCH_06" Node="EXT_PANELS_FAIRING_ACCESS_SWITCH_06" OwnerID="2">
+      <Animations Count="1"/>
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_06/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_KNOB" Node="EXT_PANELS_FAIRING_ACCESS_KNOB" OwnerID="2">
+      <Animations Count="1"/>
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_FAIRING_ACCESS_SWITCH_07/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_NUB" Node="EXT_PANELS_WATER_NUB" OwnerID="2">
+      <Animations Count="1"/>
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_WATER_NUB/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_BUTTON_01" Node="EXT_PANELS_WATER_BUTTON_01" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <EXT_PANELS_WATER_BUTTON_01/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_PANELS_OXY_GAUGE_ANIMATION" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_EMISSIVES" OwnerID="2">
+      <Components Count="20"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_01_EMISSIVE" Node="EXT_PANELS_WATER_LIGHT_01" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_02_EMISSIVE" Node="EXT_PANELS_WATER_LIGHT_02" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_03_EMISSIVE" Node="EXT_PANELS_WATER_LIGHT_03" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_04_EMISSIVE" Node="EXT_PANELS_WATER_LIGHT_04" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_05_EMISSIVE" Node="EXT_PANELS_WATER_LIGHT_05" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_04_SEQ1_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_04_SEQ1" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_04_SEQ2_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_04_SEQ2" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_05_SEQ1_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_05_SEQ1" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_06_SEQ1_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_06_SEQ1" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_07_SEQ1_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_07_SEQ1" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_07_SEQ2_EMISSIVE" Node="EXT_PANELS_AC_POWER_BUTTON_07_SEQ2" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_OPENING_LIGHT_01_EMISSIVE" Node="EXT_PANELS_DOOR_OPENING_LIGHT_01" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AFT_SERVICE_EMISSIVE" Node="EXT_PANELS_AFT_SERVICE" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_EMISSIVE" Node="EXT_PANELS_WATER" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_EMISSIVE" Node="EXT_PANELS_FAIRING_ACCESS" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_COMM_EMISSIVE" Node="EXT_PANELS_COMM" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_OXY_EMISSIVE" Node="EXT_PANELS_OXY" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="AC_PANEL_INTERIOR_EMISSIVE" Node="AC_PANEL_INTERIOR" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_COMM_A_EMISSIVE" Node="DECALS_PANEL_COMM_A" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_FAIRING_ACCESS_A_EMISSIVE" Node="DECALS_PANEL_FAIRING_ACCESS_A" OwnerID="13">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_AFT_SERVICE" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_AFT_SERVICE_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_AFT_SERVICE_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_AC_POWER" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_OXY_PRESS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_OXY_PRESS_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_OXY_PRESS_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_COMM" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_COMM_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_COMM_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_WATER" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_WATER_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_WATER_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_BELLY_FAIRING_ACCESS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_BELLY_FAIRING_ACCESS_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_BELLY_FAIRING_ACCESS_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_BELLY_FAIRING_ACCESS_LATCH_3" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_PAX_DOOR_OPENING" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_PAX_DOOR_OPENING_LATCH" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_BAYS_PANELS" OwnerID="0">
+      <Components Count="80"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_AC_POWER_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_DC_POWER_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_AFT_SERVICE_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_FAIRING_ACCESS_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_COMM_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_DOOR_OPENING_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_OXY_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_WATER_OPEN" OwnerID="53">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DOOR_AC_POWER_BAY_VIS" Node="SKEL_DOOR_AC_POWER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_WING_BELLY_DOOR_AC_POWER_ACTUATOR_BASE_BAY_VIS" Node="SKEL_EXT_WING_BELLY_DOOR_AC_POWER_ACTUATOR_BASE" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BAY_VIS" Node="EXT_PANELS_AC_POWER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AC_POWER_A_BAY_VIS" Node="DECALS_PANEL_AC_POWER_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AC_POWER_N_BAY_VIS" Node="DECALS_PANEL_AC_POWER_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_01_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_02_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_02" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_03_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_03" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_04_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_04" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_05_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_05" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_06_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_06" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AC_POWER_BUTTON_07_BAY_VIS" Node="EXT_PANELS_AC_POWER_BUTTON_07" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_AC_POWER_SWITCH_05_BAY_VIS" Node="SKEL_EXT_PANELS_AC_POWER_SWITCH_05" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_AC_POWER_SWITCH_06_BAY_VIS" Node="SKEL_EXT_PANELS_AC_POWER_SWITCH_06" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_AC_POWER_SWITCH_07_BAY_VIS" Node="SKEL_EXT_PANELS_AC_POWER_SWITCH_07" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="AC_PANEL_INTERIOR_BAY_VIS" Node="AC_PANEL_INTERIOR" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_AFT_SERVICE_ACTUATOR_BASE_BAY_VIS" Node="SKEL_EXT_PANELS_AFT_SERVICE_ACTUATOR_BASE" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AFT_SERVICE_INNER_BAY_VIS" Node="EXT_PANELS_AFT_SERVICE_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AFT_SERVICE_DOOR_A_BAY_VIS" Node="DECALS_PANEL_AFT_SERVICE_DOOR_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AFT_SERVICE_DOOR_N_BAY_VIS" Node="DECALS_PANEL_AFT_SERVICE_DOOR_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_AFT_SERVICE_BAY_VIS" Node="EXT_PANELS_AFT_SERVICE" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_AFT_SERVICE_BAY_VIS" Node="DECALS_RIVET_AFT_SERVICE" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AFT_SERVICE_A_BAY_VIS" Node="DECALS_PANEL_AFT_SERVICE_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AFT_SERVICE_N_BAY_VIS" Node="DECALS_PANEL_AFT_SERVICE_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_ACCUATOR_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_ACCUATOR" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_INNER_BAY_VIS" Node="EXT_PANELS_FAIRING_ACCESS_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_FAIRING_ACCESS_DOOR_A_BAY_VIS" Node="DECALS_PANEL_FAIRING_ACCESS_DOOR_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_FAIRING_ACCESS_DOOR_N_BAY_VIS" Node="DECALS_PANEL_FAIRING_ACCESS_DOOR_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_FAIRING_ACCESS_BAY_VIS" Node="EXT_PANELS_FAIRING_ACCESS" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_FAIRING_ACCESS_A_BAY_VIS" Node="DECALS_PANEL_FAIRING_ACCESS_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_FAIRING_ACCESS_N_BAY_VIS" Node="DECALS_PANEL_FAIRING_ACCESS_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_01_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_02_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_02" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_03_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_03" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_04_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_04" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_05_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_05" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_06_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_06" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_FAIRING_ACCESS_07_BAY_VIS" Node="SKEL_EXT_PANELS_FAIRING_ACCESS_07" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_COMM_INNER_BAY_VIS" Node="EXT_PANELS_DOOR_COMM_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_COMM_BAY_VIS" Node="EXT_PANELS_COMM" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_COMM_A_BAY_VIS" Node="DECALS_PANEL_COMM_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_COMM_N_BAY_VIS" Node="DECALS_PANEL_COMM_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_COMM_SWITCH_01_BAY_VIS" Node="SKEL_EXT_PANELS_COMM_SWITCH_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_COMM_SWTICH_02_BAY_VIS" Node="SKEL_EXT_PANELS_COMM_SWTICH_02" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_COMM_BUTTON_01_BAY_VIS" Node="EXT_PANELS_COMM_BUTTON_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_OPENING_INNER_BAY_VIS" Node="EXT_PANELS_DOOR_OPENING_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_OPENING_BAY_VIS" Node="EXT_PANELS_DOOR_OPENING" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_DOOR_OPENING_A_BAY_VIS" Node="DECALS_PANEL_DOOR_OPENING_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_DOOR_OPENING_N_BAY_VIS" Node="DECALS_PANEL_DOOR_OPENING_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_01_BAY_VIS" Node="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_02_BAY_VIS" Node="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_02" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_03_BAY_VIS" Node="SKEL_EXT_PANELS_DOOR_OPENING_SWITCH_03" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_OPENING_LIGHT_01_BAY_VIS" Node="EXT_PANELS_DOOR_OPENING_LIGHT_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_DOOR_OXY_PRESS_INNER_BAY_VIS" Node="EXT_PANELS_DOOR_OXY_PRESS_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_OXY_BAY_VIS" Node="EXT_PANELS_OXY" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_OXY_A_BAY_VIS" Node="DECALS_PANEL_OXY_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_OXY_N_BAY_VIS" Node="DECALS_PANEL_OXY_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_OXY_SWITCH_01_BAY_VIS" Node="SKEL_EXT_PANELS_OXY_SWITCH_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_OXY_BUTTON_01_BAY_VIS" Node="EXT_PANELS_OXY_BUTTON_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_INNER_BAY_VIS" Node="EXT_PANELS_WATER_INNER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_WATER_DOOR_A_BAY_VIS" Node="DECALS_PANEL_WATER_DOOR_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_WATER_DOOR_N_BAY_VIS" Node="DECALS_PANEL_WATER_DOOR_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_BAY_VIS" Node="EXT_PANELS_WATER" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_WATER_A_BAY_VIS" Node="DECALS_PANEL_WATER_A" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_WATER_N_BAY_VIS" Node="DECALS_PANEL_WATER_N" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_PANELS_WATER_NUB_BAY_VIS" Node="SKEL_EXT_PANELS_WATER_NUB" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_BUTTON_01_BAY_VIS" Node="EXT_PANELS_WATER_BUTTON_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_01_BAY_VIS" Node="EXT_PANELS_WATER_LIGHT_01" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_02_BAY_VIS" Node="EXT_PANELS_WATER_LIGHT_02" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_03_BAY_VIS" Node="EXT_PANELS_WATER_LIGHT_03" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_04_BAY_VIS" Node="EXT_PANELS_WATER_LIGHT_04" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_PANELS_WATER_LIGHT_05_BAY_VIS" Node="EXT_PANELS_WATER_LIGHT_05" OwnerID="53">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="9">
+    <MouseRect OwnerID="3" Lock="False" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_01" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="15518719056080334954"/>
+          <IMDrag StringID="9912918325176193098"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="6076532205465898094"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_01</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="4" Lock="False" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_02" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="4571116897775698244"/>
+          <IMDrag StringID="7035621975907262820"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="16693632770097634278"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_02</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="5" Lock="False" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_03" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="12020595546164116527"/>
+          <IMDrag StringID="17878702860629679119"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="5237291528609826031"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_03</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="6" Lock="False" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_04" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="12536794050591102347"/>
+          <IMDrag StringID="17525742232594822571"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="14025455853275300453"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_04</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="7" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_05" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="2407875462271590942"/>
+          <IMDrag StringID="4121001420048887589"/>
+        </IMCodeInstances>
+        <DragData DragAxis="Y" DragUseAnimLag="True" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <CursorCenter>Hand</CursorCenter>
+          <CursorUp>UpArrow</CursorUp>
+          <CursorDown>DownArrow</CursorDown>
+          <Cursor>Dynamic</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftSingle+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="7899673984791944556"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_05</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="8" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_SWITCH_06" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="2915925789697922421"/>
+          <IMDrag StringID="6524548740659405518"/>
+        </IMCodeInstances>
+        <DragData DragAxis="Y" DragUseAnimLag="True" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <CursorCenter>Hand</CursorCenter>
+          <CursorUp>UpArrow</CursorUp>
+          <CursorDown>DownArrow</CursorDown>
+          <Cursor>Dynamic</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftSingle+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="16023483070297557732"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_06</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="9" HighlightNodeId="EXT_PANELS_FAIRING_ACCESS_KNOB" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="13597143571438600461"/>
+          <IMDrag StringID="13301495455962542008"/>
+        </IMCodeInstances>
+        <DragData DragAxis="X" DragUseAnimLag="True" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <CursorCenter>Hand</CursorCenter>
+          <CursorLeft>TurnLeft</CursorLeft>
+          <CursorRight>TurnRight</CursorRight>
+          <Cursor>Dynamic</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftSingle+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="15516143129143822127"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_FAIRING_ACCESS_SWITCH_07</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="10" HighlightNodeId="EXT_PANELS_WATER_NUB" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="5790335143534224314"/>
+          <IMDrag StringID="14066273830734822261"/>
+        </IMCodeInstances>
+        <DragData DragAxis="X" DragUseAnimLag="True" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <CursorCenter>Hand</CursorCenter>
+          <CursorLeft>TurnLeft</CursorLeft>
+          <CursorRight>TurnRight</CursorRight>
+          <Cursor>Dynamic</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftSingle+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="1351586485857495662"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_WATER_NUB</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="11" Lock="False" HighlightNodeId="EXT_PANELS_WATER_BUTTON_01" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="14660494495397228085"/>
+          <IMDrag StringID="12108801443656480423"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="5434694877769552912"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_WATER_BUTTON_01</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="28">
+    <Animation OwnerID="2" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_01" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="17469103426870722523"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_02" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="2424608864802022345"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_03" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="8006494471864637383"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_04" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="14178319889773669758"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="7" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_05" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="12960277208496016955"/>
+      </Parameter>
+      <AnimationTriggers>
+        <EventTrigger Count="2">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05"/>
+        </EventTrigger>
+        <EventTrigger Count="2" Direction="Forward">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_FORWARD"/>
+        </EventTrigger>
+        <EventTrigger Count="2" Direction="Backward">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_BACKWARD"/>
+        </EventTrigger>
+      </AnimationTriggers>
+    </Animation>
+    <Animation OwnerID="8" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_06" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="17714791561005241873"/>
+      </Parameter>
+      <AnimationTriggers>
+        <EventTrigger Count="2">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06"/>
+        </EventTrigger>
+        <EventTrigger Count="2" Direction="Forward">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_FORWARD"/>
+        </EventTrigger>
+        <EventTrigger Count="2" Direction="Backward">
+          <SoundEvent WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_BACKWARD"/>
+        </EventTrigger>
+      </AnimationTriggers>
+    </Animation>
+    <Animation OwnerID="9" Name="EXT_PANELS_FAIRING_ACCESS_SWITCH_07" Guid="{3431DB00-E600-5CE9-0099-5E6650BD3001}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="205504137925478176"/>
+      </Parameter>
+      <AnimationTriggers>
+        <EventTrigger Count="4">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07"/>
+        </EventTrigger>
+        <EventTrigger Count="4" Direction="Forward">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_FORWARD"/>
+        </EventTrigger>
+        <EventTrigger Count="4" Direction="Backward">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_BACKWARD"/>
+        </EventTrigger>
+      </AnimationTriggers>
+    </Animation>
+    <Animation OwnerID="10" Name="EXT_PANELS_WATER_NUB" Guid="{196388E0-3D00-3AC8-00D0-0B2B80E09578}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="7837061977328356318"/>
+      </Parameter>
+      <AnimationTriggers>
+        <EventTrigger Count="3">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_WATER_NUB"/>
+        </EventTrigger>
+        <EventTrigger Count="3" Direction="Forward">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_WATER_NUB_FORWARD"/>
+        </EventTrigger>
+        <EventTrigger Count="3" Direction="Backward">
+          <SoundEvent WwiseEvent="KNOB_COMMON_EXT_WATER_NUB_BACKWARD"/>
+        </EventTrigger>
+      </AnimationTriggers>
+    </Animation>
+    <Animation OwnerID="12" Name="EXT_PANELS_OXY_GAUGE" Guid="{2A3E9A80-7400-8147-008A-4A9800358482}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="15804744221729437970"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="34" Name="DOOR_AFT_SERVICE" Guid="{55C4A580-0E00-D2C9-80F9-FB6E00188D36}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="4468686173479802011"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="35" Name="DOOR_AFT_SERVICE_LATCH_1" Guid="{07FE2888-C800-E411-000D-36DD80BC591B}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="4468686173479802011"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="36" Name="DOOR_AFT_SERVICE_LATCH_2" Guid="{CAD5F600-A400-BB10-80A6-D97B80CB4453}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="4468686173479802011"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="37" Name="DOOR_AC_POWER" Guid="{B297EB00-B400-21B1-8088-F44D006219F0}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="7394643697228776812"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="38" Name="DOOR_OXY_PRESS" Guid="{9BA4EE00-8E00-7173-00ED-CBC480A84D54}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="13260673987397736194"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="39" Name="DOOR_OXY_PRESS_LATCH_1" Guid="{4E756280-CF00-BD6C-00A3-96F300171A71}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="13260673987397736194"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="40" Name="DOOR_OXY_PRESS_LATCH_2" Guid="{79340D00-4800-C049-2055-0F1400581259}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="13260673987397736194"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="41" Name="DOOR_COMM" Guid="{CC82DB00-7A80-46BA-009A-83DE0062C19B}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="12675561874954561057"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="42" Name="DOOR_COMM_LATCH_1" Guid="{26114AC0-44C0-3B07-0005-2AFA8023FF40}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="12675561874954561057"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="43" Name="DOOR_COMM_LATCH_2" Guid="{0EC41500-37CC-005E-007E-85A5A0486A06}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="12675561874954561057"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="44" Name="DOOR_WATER" Guid="{2E5C5C40-BD80-5589-C033-541C0058D5BA}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="8216910619760865042"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="45" Name="DOOR_WATER_LATCH_1" Guid="{8AC1D700-3800-913E-00DC-1073004EA663}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="8216910619760865042"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="46" Name="DOOR_WATER_LATCH_2" Guid="{FAD71400-A480-3C44-00D1-289F00C9C3C5}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="8216910619760865042"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="47" Name="DOOR_BELLY_FAIRING_ACCESS" Guid="{83695000-0AA0-1813-C823-D4070008AFCA}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="10507383483298916852"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="48" Name="DOOR_BELLY_FAIRING_ACCESS_LATCH_1" Guid="{C441EF00-9400-C9A4-0085-73D080A83040}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="10507383483298916852"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="49" Name="DOOR_BELLY_FAIRING_ACCESS_LATCH_2" Guid="{23DC4E40-AB60-0518-00AC-96C1004057AE}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="10507383483298916852"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="50" Name="DOOR_BELLY_FAIRING_ACCESS_LATCH_3" Guid="{524B0980-0C80-264A-4035-E52A0092EFFD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="10507383483298916852"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="51" Name="DOOR_PAX_DOOR_OPENING" Guid="{9C515800-75C0-3985-00CE-4AA7002997FF}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="5091315204791058214"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="52" Name="DOOR_PAX_DOOR_OPENING_LATCH" Guid="{31076040-7600-F778-00FB-67A58021CE77}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="5091315204791058214"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="72">
+    <Visibility OwnerID="62">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="63">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="64">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="65">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="66">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="67">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="68">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="69">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="70">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="71">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="72">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="73">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="74">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="75">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="76">
+      <Parameter>
+        <Code StringID="13019723117824530846"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="77">
+      <Parameter>
+        <Code StringID="4218675789907329948"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="78">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="79">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="80">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="81">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="82">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="83">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="84">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="85">
+      <Parameter>
+        <Code StringID="10457785952188707246"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="86">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="87">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="88">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="89">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="90">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="91">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="92">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="93">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="94">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="95">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="96">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="97">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="98">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="99">
+      <Parameter>
+        <Code StringID="8414627846019586488"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="100">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="101">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="102">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="103">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="104">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="105">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="106">
+      <Parameter>
+        <Code StringID="4391502965924857896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="107">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="108">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="109">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="110">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="111">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="112">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="113">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="114">
+      <Parameter>
+        <Code StringID="16325748083674099934"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="115">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="116">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="117">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="118">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="119">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="120">
+      <Parameter>
+        <Code StringID="6198607875824467391"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="121">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="122">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="123">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="124">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="125">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="126">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="127">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="128">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="129">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="130">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="131">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="132">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="133">
+      <Parameter>
+        <Code StringID="12200505531543232627"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <Materials Count="20">
+    <Material OwnerID="14">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="10779584643983589044"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="15">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="1806062519117611228"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="16">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="11761244846277298037"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="17">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="4823877507831319199"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="18">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="17931612553053457718"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="19">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="14380263455413482486"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="20">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="5411178547042651550"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="21">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="3407140255162694917"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="22">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="6111611583181428867"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="23">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="13549258923485517424"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="24">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="3494802519331694616"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="25">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="7038719526519869208"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="26">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="14883005361322012892"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="27">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="5981876265612632217"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="28">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="7654478552261099739"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="29">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="10198485292459722871"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="30">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="18366189690620370507"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="31">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="6205131249855084547"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="32">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="8672966558544065154"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+    <Material OwnerID="33">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="12316730530080765085"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+  </Materials>
+  <UpdateCodes Count="8">
+    <Update OwnerID="54" StringID="11699695707931874111" Frequency="30.000000"/>
+    <Update OwnerID="55" StringID="717114389217043174" Frequency="30.000000"/>
+    <Update OwnerID="56" StringID="4023907621561421019" Frequency="30.000000"/>
+    <Update OwnerID="57" StringID="9363712704682731403" Frequency="30.000000"/>
+    <Update OwnerID="58" StringID="10821890392442839457" Frequency="30.000000"/>
+    <Update OwnerID="59" StringID="6274904752923594640" Frequency="30.000000"/>
+    <Update OwnerID="60" StringID="2784181255024855908" Frequency="30.000000"/>
+    <Update OwnerID="61" StringID="12152950834178744024" Frequency="30.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="9">
+      <InputEvent OwnerID="3" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_01">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="9940221534478240551"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="4" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_02">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="17131211621015914226"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="5" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_03">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="1140979495390122032"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="6" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_04">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="2677209654291897688"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="7" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_05">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.POSITION_SET</TTDescription>
+          <TTValue StringID="13486285810924891744"/>
+          <Interaction>PRIMARY_DOWN+Y_AXIS</Interaction>
+          <Icon>MOVE_Y</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>Y_AXIS</InteractionLockable>
+          <IconLockable>MOVE_Y</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="10038516121881607584"/>
+          <Units>numbers</Units>
+          <Init StringID="9156998482578397163"/>
+          <WatchVars>
+            <Variable ID="ANIM_EXT_FAIRING_ACCESS_SWITCH_05_POSITION" Scope="L"/>
+            <Variable ID="XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_VALUE" Scope="O"/>
+            <Variable ID="XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_MOMENTARY_TICK" Scope="O"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="15827290905913315290"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="7377494896743364622"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="7237472824717729181"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="8" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_06">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.POSITION_SET</TTDescription>
+          <TTValue StringID="3569470826852163065"/>
+          <Interaction>PRIMARY_DOWN+Y_AXIS</Interaction>
+          <Icon>MOVE_Y</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>Y_AXIS</InteractionLockable>
+          <IconLockable>MOVE_Y</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="1289209898272394085"/>
+          <Units>numbers</Units>
+          <Init StringID="6342215165859469361"/>
+          <WatchVars>
+            <Variable ID="ANIM_EXT_FAIRING_ACCESS_SWITCH_06_POSITION" Scope="L"/>
+            <Variable ID="XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_VALUE" Scope="O"/>
+            <Variable ID="XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_MOMENTARY_TICK" Scope="O"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="11528182906863307130"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="2466742224743808686"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="6923224682931738239"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="9" ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.POSITION_SET</TTDescription>
+          <TTValue StringID="15039692212560456777"/>
+          <Interaction>PRIMARY_DOWN+X_AXIS</Interaction>
+          <Icon>ROTATE</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>X_AXIS</InteractionLockable>
+          <IconLockable>ROTATE</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="12696815004412529225"/>
+          <Units>numbers</Units>
+          <WatchVars>
+            <Variable ID="ANIM_EXT_FAIRING_ACCESS_SWITCH_07_POSITION" Scope="L"/>
+            <Variable ID="XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_VALUE" Scope="O"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="11802574062776535834"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="2165350911534578894"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="2091728459288454877"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="10" ID="COMMON_EXT_WATER_NUB">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.POSITION_SET</TTDescription>
+          <TTValue StringID="2710648665153918487"/>
+          <Interaction>PRIMARY_DOWN+X_AXIS</Interaction>
+          <Icon>ROTATE</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>X_AXIS</InteractionLockable>
+          <IconLockable>ROTATE</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="3713199879558487489"/>
+          <Units>numbers</Units>
+          <WatchVars>
+            <Variable ID="ANIM_EXT_WATER_NUB_POSITION" Scope="L"/>
+            <Variable ID="XMLVAR_COMMON_EXT_WATER_NUB_VALUE" Scope="O"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="10250751100216584788"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="2349494524754553124"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="16963283992940553830"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="11" ID="COMMON_EXT_WATER_BUTTON_01">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.BUTTON_PUSH</TTDescription>
+          <TTValue>COCKPIT.TOOLTIPSV3.STATE.NA</TTValue>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="16808485648699766638"/>
+          <Units>Boolean</Units>
+          <Init StringID="17307580417870205690"/>
+          <WatchVars>
+            <Variable ID="ANIM_EXT_WATER_BUTTON_01_POSITION" Scope="L"/>
+            <Variable ID="XMLVAR_COMMON_EXT_WATER_BUTTON_01_BUTTON_STATE" Scope="O"/>
+            <Variable ID="XMLVAR_COMMON_EXT_WATER_BUTTON_01_MOMENTARY_TICK" Scope="O"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="16229509922199304664"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="17955386921643865115"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="8328814284767755314"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings>
+      <Aliases Count="18">
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_0" Type="Set" InputEventID="4">
+          <Param>0</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_1" Type="Set" InputEventID="4">
+          <Param>1</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_2" Type="Set" InputEventID="4">
+          <Param>2</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_0" Type="Set" InputEventID="5">
+          <Param>0</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_1" Type="Set" InputEventID="5">
+          <Param>1</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_2" Type="Set" InputEventID="5">
+          <Param>2</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_0" Type="Set" InputEventID="6">
+          <Param>0</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_1" Type="Set" InputEventID="6">
+          <Param>1</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_2" Type="Set" InputEventID="6">
+          <Param>2</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_3" Type="Set" InputEventID="6">
+          <Param>3</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_4" Type="Set" InputEventID="6">
+          <Param>4</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_NUB_POSITION_0" Type="Set" InputEventID="7">
+          <Param>0</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_NUB_POSITION_1" Type="Set" InputEventID="7">
+          <Param>1</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_NUB_POSITION_2" Type="Set" InputEventID="7">
+          <Param>2</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_NUB_POSITION_3" Type="Set" InputEventID="7">
+          <Param>3</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_BUTTON_01_NEUTRAL" Type="Set" InputEventID="8">
+          <Param>0</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_BUTTON_01_PUSH" Type="Set" InputEventID="8">
+          <Param>1</Param>
+        </Binding>
+        <Binding ID="COMMON_EXT_WATER_BUTTON_01_TOGGLE" Type="Set" InputEventID="8">
+          <Param StringID="10177859882579355795"/>
+        </Binding>
+      </Aliases>
+    </Bindings>
+  </InputEvents>
+  <Strings Count="112">
+    <13260673987397736194>(L:1:Anim_EXT_OXY_PRESS_Position) 100 * 0 max 100 min</13260673987397736194>
+    <6205131249855084547>(L:1:Emissive_ac_panel_interior, Number) 0 max 1 min</6205131249855084547>
+    <3407140255162694917>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_05_SEQ1, Number) 0 max 1 min</3407140255162694917>
+    <13597143571438600461>(M:Event) 'LeftSingle' scmi 0 == if{ (M:RelativeX) 0 &gt; if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } els{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } g6 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeX) (&gt;O:_LastX) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g6 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g6 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } :6</13597143571438600461>
+    <7377494896743364622>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Value) p0 - (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Set)</7377494896743364622>
+    <17878702860629679119>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Dec) g0 } :0</17878702860629679119>
+    <5434694877769552912>'WATER QUANTITY LIGHT TEST'</5434694877769552912>
+    <17714791561005241873>(O:_Interaction_Is_Locked) (O:_Interaction_Last_Drag_Needs_Update) ! and if{ (O:_Interaction_Last_Drag_Percent) } els{ (O:_Interaction_Last_Drag_Needs_Update) if{ 0 (&gt;O:_Interaction_Last_Drag_Needs_Update) } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 0 == if{ 0.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 1 == if{ 50.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 == if{ 100.000000 g4 } :4 s0 (&gt;O:_Interaction_Last_Drag_Percent) l0 } s0 (&gt;O:_Interaction_Last_Drag_Percent) l0</17714791561005241873>
+    <15804744221729437970>(L:1:Anim_EXT_OXY_GAUGE_Position, Number) 0 max 1 min 100 *</15804744221729437970>
+    <8216910619760865042>(L:1:Anim_EXT_WATER_Position) 100 * 0 max 100 min</8216910619760865042>
+    <2710648665153918487>(B:COMMON_EXT_WATER_NUB, Number) 0 == if{ 'FLIGHT' g2 } (B:COMMON_EXT_WATER_NUB, Number) 1 == if{ 'FILL' g2 } (B:COMMON_EXT_WATER_NUB, Number) 2 == if{ 'LINE' g2 } (B:COMMON_EXT_WATER_NUB, Number) 3 == if{ 'PURGE' g2 } :2</2710648665153918487>
+    <3494802519331694616>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_07_SEQ2, Number) 0 max 1 min</3494802519331694616>
+    <7038719526519869208>(L:1:Emissive_EXT_PANELS_DOOR_OPENING_LIGHT_01, Number) 0 max 1 min</7038719526519869208>
+    <11802574062776535834>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Value) p0 + (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Set)</11802574062776535834>
+    <17955386921643865115>(O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State) p0 - (&gt;B:COMMON_EXT_WATER_BUTTON_01_Set)</17955386921643865115>
+    <2407875462271590942>(M:Event) 'LeftSingle' scmi 0 == if{ (M:RelativeY) 0 &gt; if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } els{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } g6 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeY) (&gt;O:_LastY) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g6 } (M:Event) 'Unlock' scmi 0 == if{ (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 == if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_1) } 0 (&gt;O:_Interaction_Is_Locked) g6 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } :6</2407875462271590942>
+    <205504137925478176>(O:_Interaction_Is_Locked) (O:_Interaction_Last_Drag_Needs_Update) ! and if{ (O:_Interaction_Last_Drag_Percent) } els{ (O:_Interaction_Last_Drag_Needs_Update) if{ 0 (&gt;O:_Interaction_Last_Drag_Needs_Update) } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 0 == if{ 0.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 1 == if{ 25.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 2 == if{ 50.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 3 == if{ 75.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 4 == if{ 100.000000 g4 } :4 s0 (&gt;O:_Interaction_Last_Drag_Percent) l0 } s0 (&gt;O:_Interaction_Last_Drag_Percent) l0</205504137925478176>
+    <12675561874954561057>(L:1:Anim_EXT_COMM_Position) 100 * 0 max 100 min</12675561874954561057>
+    <2349494524754553124>(O:XMLVAR_COMMON_EXT_WATER_NUB_Value) p0 - (&gt;B:COMMON_EXT_WATER_NUB_Set)</2349494524754553124>
+    <4121001420048887589>(M:Event) 'LeftDrag' scmi 0 == if{ 0 (&gt;O:_YAxisThresholdCount) (M:RelativeY) (O:_LastY) - sp0 0.01 0.01 0.005 3 (M:InputType) case (&gt;O:_InputThreshold) l0 abs (O:_InputThreshold) &gt; if{ l0 (O:_InputThreshold) / abs flr sign (&gt;O:_YAxisThresholdCount) l0 (O:_InputThreshold) % abs sp1 (M:RelativeY) l1 l0 sign * + (&gt;O:_LastY) l0 0 &gt; ! if{ -1 (O:_YAxisThresholdCount) * (&gt;O:_YAxisThresholdCount) } } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) (O:_YAxisThresholdCount) + 2 / 100 * 0 max 100 min sp0 (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 / 100 * sp1 (E:ABSOLUTE TIME, second) (O:_LastCheckTime) - 0.065 0.15 (M:InputType) 2 == ? &gt; if{ 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) } (E:ABSOLUTE TIME, second) (&gt;O:_LastCheckTime) (O:_ShouldCheckLimits) l0 l1 != and if{ 0 sp2 l0 near 0.000000 == if{ 0.000000 (&gt;O:_LimitsMax) 0.000000 (&gt;O:_LimitsMin) } l0 near 50.000000 == if{ 50.000000 (&gt;O:_LimitsMax) 50.000000 (&gt;O:_LimitsMin) } l0 near 100.000000 == if{ 100.000000 (&gt;O:_LimitsMax) 100.000000 (&gt;O:_LimitsMin) } l2 (&gt;O:_ShouldCheckLimits) } l0 (O:_LimitsMin) max (O:_LimitsMax) min (O:_YAxisThresholdCount) 0 != if{ s0 (&gt;O:_Interaction_Last_Drag_Percent) 0.000000 25.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_0) g3 } 25.000000 75.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_1) g3 } 75.000000 100.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_2) g3 } :3 } g5 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeY) (&gt;O:_LastY) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g5 } (M:Event) 'Unlock' scmi 0 == if{ (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 == if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_1) } 0 (&gt;O:_Interaction_Is_Locked) g5 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } :5</4121001420048887589>
+    <5091315204791058214>(L:1:Anim_EXT_PAX_DOOR_PANEL_Position) 100 * 0 max 100 min</5091315204791058214>
+    <9940221534478240551>p0 if{ (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_01_Position) ! (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_01_Position) }</9940221534478240551>
+    <4391502965924857896>(E:SIMULATION TIME, seconds) (L:INI_BAY_COMM_UNTIL, seconds) &lt;</4391502965924857896>
+    <12020595546164116527>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_03_Dec) g1 } :1</12020595546164116527>
+    <15516143129143822127>'FAIRING ACCESS SELECTOR'</15516143129143822127>
+    <10992749366997106479>p0</10992749366997106479>
+    <1140979495390122032>p0 if{ (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_03_Position) ! (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_03_Position) }</1140979495390122032>
+    <6342215165859469361>(O:_Interaction_Is_Locked) ! if{ (E:SIMULATION TIME, second) sp0 (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 == if{ l0 (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Pos_POSITION_2_Hold_Timeout) &gt; if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_1) } els{ 1 sp1 } } l1 if{ (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Momentary_Tick) } }</6342215165859469361>
+    <8328814284767755314>p0 0 max 1 min s0 (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State) != if{ l0 0 == if{ 0 (&gt;L:1:Anim_EXT_WATER_BUTTON_01_Position) g1 } l0 1 == if{ 1 (&gt;L:1:Anim_EXT_WATER_BUTTON_01_Position) g1 } } :1 (E:SIMULATION TIME, second) 0.15 + (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Pos_Push_Hold_Timeout) (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick)</8328814284767755314>
+    <14660494495397228085>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) (&gt;B:COMMON_EXT_WATER_BUTTON_01_Toggle) g3 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) (B:COMMON_EXT_WATER_BUTTON_01, Bool) 1 == if{ (E:SIMULATION TIME, second) (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Pos_Push_Hold_Timeout) &gt; if{ (&gt;B:COMMON_EXT_WATER_BUTTON_01_Neutral) } els{ (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) } } g3 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_BUTTON_01_Inc) g3 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_BUTTON_01_Dec) g3 } :3</14660494495397228085>
+    <17931612553053457718>(L:1:Emissive_EXT_PANELS_WATER_LIGHT_05, Number) 0 max 1 min</17931612553053457718>
+    <12960277208496016955>(O:_Interaction_Is_Locked) (O:_Interaction_Last_Drag_Needs_Update) ! and if{ (O:_Interaction_Last_Drag_Percent) } els{ (O:_Interaction_Last_Drag_Needs_Update) if{ 0 (&gt;O:_Interaction_Last_Drag_Needs_Update) } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 0 == if{ 0.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 1 == if{ 50.000000 g4 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 == if{ 100.000000 g4 } :4 s0 (&gt;O:_Interaction_Last_Drag_Percent) l0 } s0 (&gt;O:_Interaction_Last_Drag_Percent) l0</12960277208496016955>
+    <11699695707931874111>(L:1:Anim_EXT_AC_POWER_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_AC_POWER_UNTIL, seconds) }</11699695707931874111>
+    <4571116897775698244>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Dec) g1 } :1</4571116897775698244>
+    <15039692212560456777>(B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 0 == if{ '0' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 1 == if{ '1' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 2 == if{ '2' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 3 == if{ '3' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 4 == if{ '4' g2 } :2</15039692212560456777>
+    <12696815004412529225>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) 0 == if{ 0 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) 1 == if{ 1 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) 2 == if{ 2 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) 3 == if{ 3 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) 4 == if{ 4 sp0 g0 } :0 l0 (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Value) (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Value)</12696815004412529225>
+    <9912918325176193098>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Dec) g0 } :0</9912918325176193098>
+    <18366189690620370507>(L:1:Emissive_EXT_PANELS_OXY, Number) 0 max 1 min</18366189690620370507>
+    <10250751100216584788>(O:XMLVAR_COMMON_EXT_WATER_NUB_Value) p0 + (&gt;B:COMMON_EXT_WATER_NUB_Set)</10250751100216584788>
+    <2677209654291897688>p0 if{ (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_04_Position) ! (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_04_Position) }</2677209654291897688>
+    <13486285810924891744>(B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 0 == if{ '0' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 1 == if{ '1' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 == if{ '2' g2 } :2</13486285810924891744>
+    <7035621975907262820>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_02_Dec) g0 } :0</7035621975907262820>
+    <2784181255024855908>(L:1:Anim_EXT_OXY_PRESS_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_OXY_UNTIL, seconds) }</2784181255024855908>
+    <14025455853275300453>'FAIRING ACCESS SWITCH 4'</14025455853275300453>
+    <1289209898272394085>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) 0 == if{ 0 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) 1 == if{ 1 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) 2 == if{ 2 sp0 g0 } :0 l0 (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Value) (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Value)</1289209898272394085>
+    <16963283992940553830>p0 0 max 3 min s0 (O:XMLVAR_COMMON_EXT_WATER_NUB_Value) != if{ l0 0 == if{ 0 (&gt;L:1:Anim_EXT_WATER_NUB_Position) g1 } l0 1 == if{ 1 (&gt;L:1:Anim_EXT_WATER_NUB_Position) g1 } l0 2 == if{ 2 (&gt;L:1:Anim_EXT_WATER_NUB_Position) g1 } l0 3 == if{ 3 (&gt;L:1:Anim_EXT_WATER_NUB_Position) g1 } } :1</16963283992940553830>
+    <15518719056080334954>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_01_Dec) g1 } :1</15518719056080334954>
+    <7899673984791944556>'FAIRING ACCESS SWITCH 5'</7899673984791944556>
+    <7394643697228776812>(L:1:Anim_EXT_AC_POWER_Position) 100 * 0 max 100 min</7394643697228776812>
+    <6076532205465898094>'FAIRING ACCESS SWITCH 1'</6076532205465898094>
+    <1351586485857495662>'WATER SYSTEM MODE'</1351586485857495662>
+    <16808485648699766638>(L:1:Anim_EXT_WATER_BUTTON_01_Position) 0 == if{ 0 sp0 g0 } (L:1:Anim_EXT_WATER_BUTTON_01_Position) 1 == if{ 1 sp0 g0 } :0 l0 (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State) (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State)</16808485648699766638>
+    <13549258923485517424>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_07_SEQ1, Number) 0 max 1 min</13549258923485517424>
+    <12200505531543232627>(E:SIMULATION TIME, seconds) (L:INI_BAY_WATER_UNTIL, seconds) &lt;</12200505531543232627>
+    <2915925789697922421>(M:Event) 'LeftSingle' scmi 0 == if{ (M:RelativeY) 0 &gt; if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } els{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } g6 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeY) (&gt;O:_LastY) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g6 } (M:Event) 'Unlock' scmi 0 == if{ (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 == if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_1) } 0 (&gt;O:_Interaction_Is_Locked) g6 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } :6</2915925789697922421>
+    <14066273830734822261>(M:Event) 'LeftDrag' scmi 0 == if{ 0 (&gt;O:_XAxisThresholdCount) (M:RelativeX) (O:_LastX) - sp0 0.01 0.01 0.005 3 (M:InputType) case (&gt;O:_InputThreshold) l0 abs (O:_InputThreshold) &gt; if{ l0 (O:_InputThreshold) / abs flr sign (&gt;O:_XAxisThresholdCount) l0 (O:_InputThreshold) % abs sp1 (M:RelativeX) l1 l0 sign * + (&gt;O:_LastX) l0 0 &gt; ! if{ -1 (O:_XAxisThresholdCount) * (&gt;O:_XAxisThresholdCount) } } (B:COMMON_EXT_WATER_NUB, Number) (O:_XAxisThresholdCount) + 3 / 100 * 0 max 100 min sp0 (B:COMMON_EXT_WATER_NUB, Number) 3 / 100 * sp1 (E:ABSOLUTE TIME, second) (O:_LastCheckTime) - 0.065 0.15 (M:InputType) 2 == ? &gt; if{ 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) } (E:ABSOLUTE TIME, second) (&gt;O:_LastCheckTime) (O:_ShouldCheckLimits) l0 l1 != and if{ 0 sp2 l0 near 0 == if{ 0 (&gt;O:_LimitsMax) 0 (&gt;O:_LimitsMin) } l0 near 33.333333 == if{ 33.333333 (&gt;O:_LimitsMax) 33.333333 (&gt;O:_LimitsMin) } l0 near 66.666667 == if{ 66.666667 (&gt;O:_LimitsMax) 66.666667 (&gt;O:_LimitsMin) } l0 near 100 == if{ 100 (&gt;O:_LimitsMax) 100 (&gt;O:_LimitsMin) } l2 (&gt;O:_ShouldCheckLimits) } l0 (O:_LimitsMin) max (O:_LimitsMax) min (O:_XAxisThresholdCount) 0 != if{ s0 (&gt;O:_Interaction_Last_Drag_Percent) 0.000000 16.666667 l0 rng if{ (&gt;B:COMMON_EXT_WATER_NUB_POSITION_0) g3 } 16.666667 50.000000 l0 rng if{ (&gt;B:COMMON_EXT_WATER_NUB_POSITION_1) g3 } 50.000000 83.333334 l0 rng if{ (&gt;B:COMMON_EXT_WATER_NUB_POSITION_2) g3 } 83.333334 100.000000 l0 rng if{ (&gt;B:COMMON_EXT_WATER_NUB_POSITION_3) g3 } :3 } g5 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeX) (&gt;O:_LastX) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g5 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g5 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } :5</14066273830734822261>
+    <11761244846277298037>(L:1:Emissive_EXT_PANELS_WATER_LIGHT_03, Number) 0 max 1 min</11761244846277298037>
+    <10198485292459722871>(L:1:Emissive_EXT_PANELS_COMM, Number) 0 max 1 min</10198485292459722871>
+    <11528182906863307130>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Value) p0 + (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Set)</11528182906863307130>
+    <14178319889773669758>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_04_Position) 100 *</14178319889773669758>
+    <6923224682931738239>p0 0 max 2 min s0 (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Value) != if{ l0 0 == if{ 0 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) g1 } l0 1 == if{ 1 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) g1 } l0 2 == if{ 2 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position) g1 } } :1 l0 2 == if{ (E:SIMULATION TIME, second) 0 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Pos_POSITION_2_Hold_Timeout) (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Momentary_Tick) }</6923224682931738239>
+    <8672966558544065154>(L:1:Emissive_DECALS_PANEL_COMM_A, Number) 0 max 1 min</8672966558544065154>
+    <6111611583181428867>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_06_SEQ1, Number) 0 max 1 min</6111611583181428867>
+    <12536794050591102347>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Dec) g1 } :1</12536794050591102347>
+    <9363712704682731403>(L:1:Anim_EXT_BELLY_FAIRING_ACCESS_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_FAIRING_ACCESS_UNTIL, seconds) }</9363712704682731403>
+    <6274904752923594640>(L:1:Anim_EXT_PAX_DOOR_PANEL_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_DOOR_OPENING_UNTIL, seconds) }</6274904752923594640>
+    <10177859882579355795>(B:COMMON_EXT_WATER_BUTTON_01, Bool) !</10177859882579355795>
+    <5981876265612632217>(L:1:Emissive_EXT_PANELS_WATER, Number) 0 max 1 min</5981876265612632217>
+    <4468686173479802011>(L:1:Anim_EXT_AFT_SERVICE_Position) 100 * 0 max 100 min</4468686173479802011>
+    <4218675789907329948>(E:SIMULATION TIME, seconds) (L:INI_BAY_DC_POWER_UNTIL, seconds) &lt;</4218675789907329948>
+    <12316730530080765085>(L:1:Emissive_DECALS_PANEL_FAIRING_ACCESS_A, Number) 0 max 1 min</12316730530080765085>
+    <7237472824717729181>p0 0 max 2 min s0 (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Value) != if{ l0 0 == if{ 0 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) g1 } l0 1 == if{ 1 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) g1 } l0 2 == if{ 2 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) g1 } } :1 l0 2 == if{ (E:SIMULATION TIME, second) 0 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Pos_POSITION_2_Hold_Timeout) (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Momentary_Tick) }</7237472824717729181>
+    <13019723117824530846>(E:SIMULATION TIME, seconds) (L:INI_BAY_AC_POWER_UNTIL, seconds) &lt;</13019723117824530846>
+    <5411178547042651550>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_04_SEQ2, Number) 0 max 1 min</5411178547042651550>
+    <4823877507831319199>(L:1:Emissive_EXT_PANELS_WATER_LIGHT_04, Number) 0 max 1 min</4823877507831319199>
+    <10038516121881607584>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) 0 == if{ 0 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) 1 == if{ 1 sp0 g0 } (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position) 2 == if{ 2 sp0 g0 } :0 l0 (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Value) (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Value)</10038516121881607584>
+    <10821890392442839457>(L:1:Anim_EXT_COMM_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_COMM_UNTIL, seconds) }</10821890392442839457>
+    <12108801443656480423>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) (&gt;B:COMMON_EXT_WATER_BUTTON_01_Toggle) g2 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) (B:COMMON_EXT_WATER_BUTTON_01, Bool) 1 == if{ (E:SIMULATION TIME, second) (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Pos_Push_Hold_Timeout) &gt; if{ (&gt;B:COMMON_EXT_WATER_BUTTON_01_Neutral) } els{ (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) } } g2 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_BUTTON_01_Inc) g2 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_BUTTON_01_Dec) g2 } :2</12108801443656480423>
+    <17525742232594822571>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_04_Dec) g0 } :0</17525742232594822571>
+    <10457785952188707246>(E:SIMULATION TIME, seconds) (L:INI_BAY_AFT_SERVICE_UNTIL, seconds) &lt;</10457785952188707246>
+    <2466742224743808686>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Value) p0 - (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Set)</2466742224743808686>
+    <10779584643983589044>(L:1:Emissive_EXT_PANELS_WATER_LIGHT_01, Number) 0 max 1 min</10779584643983589044>
+    <13301495455962542008>(M:Event) 'LeftDrag' scmi 0 == if{ 0 (&gt;O:_XAxisThresholdCount) (M:RelativeX) (O:_LastX) - sp0 0.01 0.01 0.005 3 (M:InputType) case (&gt;O:_InputThreshold) l0 abs (O:_InputThreshold) &gt; if{ l0 (O:_InputThreshold) / abs flr sign (&gt;O:_XAxisThresholdCount) l0 (O:_InputThreshold) % abs sp1 (M:RelativeX) l1 l0 sign * + (&gt;O:_LastX) l0 0 &gt; ! if{ -1 (O:_XAxisThresholdCount) * (&gt;O:_XAxisThresholdCount) } } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) (O:_XAxisThresholdCount) + 4 / 100 * 0 max 100 min sp0 (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07, Number) 4 / 100 * sp1 (E:ABSOLUTE TIME, second) (O:_LastCheckTime) - 0.065 0.15 (M:InputType) 2 == ? &gt; if{ 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) } (E:ABSOLUTE TIME, second) (&gt;O:_LastCheckTime) (O:_ShouldCheckLimits) l0 l1 != and if{ 0 sp2 l0 near 0.000000 == if{ 0.000000 (&gt;O:_LimitsMax) 0.000000 (&gt;O:_LimitsMin) } l0 near 25.000000 == if{ 25.000000 (&gt;O:_LimitsMax) 25.000000 (&gt;O:_LimitsMin) } l0 near 50.000000 == if{ 50.000000 (&gt;O:_LimitsMax) 50.000000 (&gt;O:_LimitsMin) } l0 near 75.000000 == if{ 75.000000 (&gt;O:_LimitsMax) 75.000000 (&gt;O:_LimitsMin) } l0 near 100.000000 == if{ 100.000000 (&gt;O:_LimitsMax) 100.000000 (&gt;O:_LimitsMin) } l2 (&gt;O:_ShouldCheckLimits) } l0 (O:_LimitsMin) max (O:_LimitsMax) min (O:_XAxisThresholdCount) 0 != if{ s0 (&gt;O:_Interaction_Last_Drag_Percent) 0.000000 12.500000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_0) g3 } 12.500000 37.500000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_1) g3 } 37.500000 62.500000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_2) g3 } 62.500000 87.500000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_3) g3 } 87.500000 100.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_POSITION_4) g3 } :3 } g5 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeX) (&gt;O:_LastX) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g5 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g5 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } :5</13301495455962542008>
+    <8414627846019586488>(E:SIMULATION TIME, seconds) (L:INI_BAY_FAIRING_ACCESS_UNTIL, seconds) &lt;</8414627846019586488>
+    <5790335143534224314>(M:Event) 'LeftSingle' scmi 0 == if{ (M:RelativeX) 0 &gt; if{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } els{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) } g6 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeX) (&gt;O:_LastX) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g6 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g6 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_NUB_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g6 } :6</5790335143534224314>
+    <6198607875824467391>(E:SIMULATION TIME, seconds) (L:INI_BAY_OXY_UNTIL, seconds) &lt;</6198607875824467391>
+    <3713199879558487489>(L:1:Anim_EXT_WATER_NUB_Position) 0 == if{ 0 sp0 g0 } (L:1:Anim_EXT_WATER_NUB_Position) 1 == if{ 1 sp0 g0 } (L:1:Anim_EXT_WATER_NUB_Position) 2 == if{ 2 sp0 g0 } (L:1:Anim_EXT_WATER_NUB_Position) 3 == if{ 3 sp0 g0 } :0 l0 (&gt;O:XMLVAR_COMMON_EXT_WATER_NUB_Value) (O:XMLVAR_COMMON_EXT_WATER_NUB_Value)</3713199879558487489>
+    <8006494471864637383>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_03_Position) 100 *</8006494471864637383>
+    <2424608864802022345>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_02_Position) 100 *</2424608864802022345>
+    <6524548740659405518>(M:Event) 'LeftDrag' scmi 0 == if{ 0 (&gt;O:_YAxisThresholdCount) (M:RelativeY) (O:_LastY) - sp0 0.01 0.01 0.005 3 (M:InputType) case (&gt;O:_InputThreshold) l0 abs (O:_InputThreshold) &gt; if{ l0 (O:_InputThreshold) / abs flr sign (&gt;O:_YAxisThresholdCount) l0 (O:_InputThreshold) % abs sp1 (M:RelativeY) l1 l0 sign * + (&gt;O:_LastY) l0 0 &gt; ! if{ -1 (O:_YAxisThresholdCount) * (&gt;O:_YAxisThresholdCount) } } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) (O:_YAxisThresholdCount) + 2 / 100 * 0 max 100 min sp0 (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 / 100 * sp1 (E:ABSOLUTE TIME, second) (O:_LastCheckTime) - 0.065 0.15 (M:InputType) 2 == ? &gt; if{ 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) } (E:ABSOLUTE TIME, second) (&gt;O:_LastCheckTime) (O:_ShouldCheckLimits) l0 l1 != and if{ 0 sp2 l0 near 0.000000 == if{ 0.000000 (&gt;O:_LimitsMax) 0.000000 (&gt;O:_LimitsMin) } l0 near 50.000000 == if{ 50.000000 (&gt;O:_LimitsMax) 50.000000 (&gt;O:_LimitsMin) } l0 near 100.000000 == if{ 100.000000 (&gt;O:_LimitsMax) 100.000000 (&gt;O:_LimitsMin) } l2 (&gt;O:_ShouldCheckLimits) } l0 (O:_LimitsMin) max (O:_LimitsMax) min (O:_YAxisThresholdCount) 0 != if{ s0 (&gt;O:_Interaction_Last_Drag_Percent) 0.000000 25.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_0) g3 } 25.000000 75.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_1) g3 } 75.000000 100.000000 l0 rng if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_2) g3 } :3 } g5 } (M:Event) 'Lock' scmi 0 == if{ (M:RelativeY) (&gt;O:_LastY) 1 (&gt;O:_Interaction_Is_Locked) 0 (&gt;O:_LimitsMin) 100 (&gt;O:_LimitsMax) 1 (&gt;O:_ShouldCheckLimits) g5 } (M:Event) 'Unlock' scmi 0 == if{ (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 == if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_POSITION_1) } 0 (&gt;O:_Interaction_Is_Locked) g5 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Inc) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06_Dec) 1 (&gt;O:_Interaction_Last_Drag_Needs_Update) g5 } :5</6524548740659405518>
+    <2165350911534578894>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Value) p0 - (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Set)</2165350911534578894>
+    <12152950834178744024>(L:1:Anim_EXT_WATER_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_WATER_UNTIL, seconds) }</12152950834178744024>
+    <16229509922199304664>(O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State) p0 + (&gt;B:COMMON_EXT_WATER_BUTTON_01_Set)</16229509922199304664>
+    <15827290905913315290>(O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Value) p0 + (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Set)</15827290905913315290>
+    <17469103426870722523>(L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_01_Position) 100 *</17469103426870722523>
+    <7654478552261099739>(L:1:Emissive_EXT_PANELS_FAIRING_ACCESS, Number) 0 max 1 min</7654478552261099739>
+    <4023907621561421019>(L:1:Anim_EXT_AFT_SERVICE_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_AFT_SERVICE_UNTIL, seconds) }</4023907621561421019>
+    <1806062519117611228>(L:1:Emissive_EXT_PANELS_WATER_LIGHT_02, Number) 0 max 1 min</1806062519117611228>
+    <14883005361322012892>(L:1:Emissive_EXT_PANELS_AFT_SERVICE, Number) 0 max 1 min</14883005361322012892>
+    <2091728459288454877>p0 0 max 4 min s0 (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_Value) != if{ l0 0 == if{ 0 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) g1 } l0 1 == if{ 1 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) g1 } l0 2 == if{ 2 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) g1 } l0 3 == if{ 3 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) g1 } l0 4 == if{ 4 (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position) g1 } } :1</2091728459288454877>
+    <7837061977328356318>(O:_Interaction_Is_Locked) (O:_Interaction_Last_Drag_Needs_Update) ! and if{ (O:_Interaction_Last_Drag_Percent) } els{ (O:_Interaction_Last_Drag_Needs_Update) if{ 0 (&gt;O:_Interaction_Last_Drag_Needs_Update) } (B:COMMON_EXT_WATER_NUB, Number) 0 == if{ 0 g4 } (B:COMMON_EXT_WATER_NUB, Number) 1 == if{ 33.333333 g4 } (B:COMMON_EXT_WATER_NUB, Number) 2 == if{ 66.666667 g4 } (B:COMMON_EXT_WATER_NUB, Number) 3 == if{ 100 g4 } :4 s0 (&gt;O:_Interaction_Last_Drag_Percent) l0 } s0 (&gt;O:_Interaction_Last_Drag_Percent) l0</7837061977328356318>
+    <16325748083674099934>(E:SIMULATION TIME, seconds) (L:INI_BAY_DOOR_OPENING_UNTIL, seconds) &lt;</16325748083674099934>
+    <16023483070297557732>'FAIRING ACCESS SWITCH 6'</16023483070297557732>
+    <16693632770097634278>'FAIRING ACCESS SWITCH 2'</16693632770097634278>
+    <717114389217043174>(L:1:Anim_EXT_DC_POWER_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_DC_POWER_UNTIL, seconds) }</717114389217043174>
+    <9156998482578397163>(O:_Interaction_Is_Locked) ! if{ (E:SIMULATION TIME, second) sp0 (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05, Number) 2 == if{ l0 (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Pos_POSITION_2_Hold_Timeout) &gt; if{ (&gt;B:COMMON_EXT_FAIRING_ACCESS_SWITCH_05_POSITION_1) } els{ 1 sp1 } } l1 if{ (O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_Momentary_Tick) } }</9156998482578397163>
+    <5237291528609826031>'FAIRING ACCESS SWITCH 3'</5237291528609826031>
+    <17131211621015914226>p0 if{ (L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_02_Position) ! (&gt;L:1:Anim_EXT_FAIRING_ACCESS_SWITCH_02_Position) }</17131211621015914226>
+    <10507383483298916852>(L:1:Anim_EXT_BELLY_FAIRING_ACCESS_Position) 100 * 0 max 100 min</10507383483298916852>
+    <14380263455413482486>(L:1:Emissive_EXT_PANELS_AC_POWER_BUTTON_04_SEQ1, Number) 0 max 1 min</14380263455413482486>
+    <3569470826852163065>(B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 0 == if{ '0' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 1 == if{ '1' g2 } (B:COMMON_EXT_FAIRING_ACCESS_SWITCH_06, Number) 2 == if{ '2' g2 } :2</3569470826852163065>
+    <17307580417870205690>(L:1:Anim_EXT_WATER_BUTTON_01_Position) (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Button_State) (O:_Interaction_Is_Locked) ! if{ (B:COMMON_EXT_WATER_BUTTON_01, Bool) 1 == if{ (E:SIMULATION TIME, second) (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Pos_Push_Hold_Timeout) &gt; if{ (&gt;B:COMMON_EXT_WATER_BUTTON_01_Neutral) } els{ (O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) 1 + (&gt;O:XMLVAR_COMMON_EXT_WATER_BUTTON_01_Momentary_Tick) } } }</17307580417870205690>
+  </Strings>
+</ModelBehaviors>

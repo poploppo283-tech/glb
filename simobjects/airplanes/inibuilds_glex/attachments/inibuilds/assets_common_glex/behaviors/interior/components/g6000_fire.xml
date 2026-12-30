@@ -1,0 +1,176 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Template Name="G6000_FIRE_HANDLE_PULL">
+		<DefaultTemplateParameters>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<TURN_ANIM_NAME>#NODE_ID#_TURN</TURN_ANIM_NAME>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<PULLED_ANIM>50</PULLED_ANIM>
+			<ANIM_LAG>300</ANIM_LAG>
+			<PULL_DELTA>0.005</PULL_DELTA>
+			<TURN_DELTA>0.02</TURN_DELTA>
+			<PULL_DIR>-1</PULL_DIR>
+			<TURN_DIR>1</TURN_DIR>
+			<ZONE>L_ENG</ZONE>
+			<OVERRIDE_TIME>5</OVERRIDE_TIME>
+			<LOCKOUT_PIN>0</LOCKOUT_PIN>
+			<HITBOX_NODE>#NODE_ID#_decal</HITBOX_NODE>
+			<HITBOX_NODE_2>#NODE_ID#_SEQ2</HITBOX_NODE_2>
+			<LAMP_NODE>#NODE_ID#_SEQ2</LAMP_NODE>
+			<HANDLE_CLICK_OVERRIDE>0</HANDLE_CLICK_OVERRIDE>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#HITBOX_NODE#">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<ANIM_CODE>(L:INI_#NODE_ID#) #PULLED_ANIM# *</ANIM_CODE>
+				<ANIM_LAG>#ANIM_LAG#</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>#TURN_ANIM_NAME#</ANIM_NAME>
+				<ANIM_CODE>(L:INI_#NODE_ID#) 1 == if{ (L:INI_#NODE_ID#_TURN) 1 + 50 * } els{ 50 }</ANIM_CODE>
+				<ANIM_LAG>#ANIM_LAG#</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents">
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<WWISE_EVENT_1>handle_fire_lever_forward</WWISE_EVENT_1>
+				<NORMALIZED_TIME_1>0.05</NORMALIZED_TIME_1>
+				<DIRECTION_1>Forward</DIRECTION_1>
+				<WWISE_EVENT_2>handle_fire_lever_backward</WWISE_EVENT_2>
+				<NORMALIZED_TIME_2>0.45</NORMALIZED_TIME_2>
+				<DIRECTION_2>Backward</DIRECTION_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FIRE_HANDLE_GRAB"/>
+		</Component>
+		<Condition NotEmpty="HITBOX_NODE_2">
+			<Component ID="#NODE_ID#_GRAB2" Node="#HITBOX_NODE_2#">
+				<UseTemplate Name="G6000_FIRE_HANDLE_GRAB"/>
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<EMISSIVE_CODE>(L:INI_#NODE_ID#_LIT) (L:FIRE_#ZONE#) or (L:INI_FIRE_TEST) or</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+		</Condition>
+		<Condition Empty="HITBOX_NODE_2">
+			<Component ID="#NODE_ID#_LIT" Node="#LAMP_NODE#">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<EMISSIVE_CODE>(L:INI_#NODE_ID#_LIT) (L:FIRE_#ZONE#) or (L:INI_FIRE_TEST) or</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+		</Condition>
+	</Template>
+	<Template Name="G6000_FIRE_HANDLE_GRAB">
+		<UseTemplate Name="ASOBO_GT_MouseRect">
+			<CURSOR>Grab</CURSOR>
+			<HIGHLIGHT_NODE_ID>#NODE_ID#</HIGHLIGHT_NODE_ID>
+			<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+			<MouseFlags>LeftAll</MouseFlags>
+			<CALLBACKCODE>
+				(M:Event) &apos;LeftSingle&apos; scmi 0 == if{
+					(M:RelativeX) (&gt;O:_LastX) (M:RelativeY) (&gt;O:_LastY)
+					0 (&gt;O:_Stepped)
+					quit
+				}
+				(M:Event) &apos;LeftRelease&apos; scmi 0 == if{
+					#HANDLE_CLICK_OVERRIDE# (O:_Stepped) 0 == and (L:INI_#NODE_ID#) 0 == and if{
+						(E:SIMULATION TIME, second) #OVERRIDE_TIME# + (&gt;L:INI_#NODE_ID#_OVRD_UNTIL)
+					}
+					quit
+				}
+				(M:Event) &apos;LeftDrag&apos; scmi 0 == if{
+					(M:RelativeX) (O:_LastX) - #TURN_DIR# * sp0
+					(M:RelativeY) (O:_LastY) - #PULL_DIR# * sp1
+					l1 abs l0 abs &gt; if{
+						l1 abs #PULL_DELTA# &gt; if{
+							(M:RelativeX) (&gt;O:_LastX) (M:RelativeY) (&gt;O:_LastY)
+							1 (&gt;O:_Stepped)
+							l1 0 &gt; if{
+								(E:SIMULATION TIME, second) (L:INI_#NODE_ID#_OVRD_UNTIL) &lt; (L:FIRE_#ZONE#) or if{
+									1 (&gt;L:INI_#NODE_ID#)
+									0 (&gt;L:INI_#NODE_ID#_OVRD_UNTIL)
+								}
+							} els{
+								(L:INI_#NODE_ID#_TURN) 0 == if{ 0 (&gt;L:INI_#NODE_ID#) }
+							}
+						}
+					} els{
+						l0 abs #TURN_DELTA# &gt; if{
+							(M:RelativeX) (&gt;O:_LastX) (M:RelativeY) (&gt;O:_LastY)
+							1 (&gt;O:_Stepped)
+							(L:INI_#NODE_ID#) 1 == if{
+								(L:INI_#NODE_ID#_TURN) l0 0 &gt; if{ 1 } els{ -1 } + -1 max 1 min sp2
+								#LOCKOUT_PIN# (L:INI_#NODE_ID#_TURN) 0 != and l2 0 == and if{
+									(E:SIMULATION TIME, second) (L:INI_#NODE_ID#_PIN_UNTIL) &lt; if{
+										l2 (&gt;L:INI_#NODE_ID#_TURN)
+										0 (&gt;L:INI_#NODE_ID#_PIN_UNTIL)
+									}
+								} els{
+									l2 (&gt;L:INI_#NODE_ID#_TURN)
+								}
+							}
+						}
+					}
+				}
+			</CALLBACKCODE>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_FIRE_TIMED_RELEASE">
+		<DefaultTemplateParameters>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<WINDOW_VAR>#HANDLE_ID#_OVRD_UNTIL</WINDOW_VAR>
+			<RELEASE_TIME>5</RELEASE_TIME>
+			<ANIM_LAG>400</ANIM_LAG>
+			<WWISE_EVENT_1>generic_button_press</WWISE_EVENT_1>
+			<WWISE_EVENT_2>generic_button_release</WWISE_EVENT_2>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<ANIM_CODE>(E:SIMULATION TIME, second) (L:INI_#WINDOW_VAR#) &lt; 100 *</ANIM_CODE>
+				<ANIM_LAG>#ANIM_LAG#</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents">
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<WWISE_EVENT_1>#WWISE_EVENT_1#</WWISE_EVENT_1>
+				<WWISE_EVENT_2>#WWISE_EVENT_2#</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<LEFT_SINGLE_CODE>(E:SIMULATION TIME, second) #RELEASE_TIME# + (&gt;L:INI_#WINDOW_VAR#)</LEFT_SINGLE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_FIRE">
+		<UseTemplate Name="G6000_FIRE_HANDLE_PULL">
+			<NODE_ID>LEVER_FIRE_ENG_L</NODE_ID>
+			<ZONE>L_ENG</ZONE>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_TIMED_RELEASE">
+			<NODE_ID>OVERRIDE_BUTTON_L</NODE_ID>
+			<HANDLE_ID>LEVER_FIRE_ENG_L</HANDLE_ID>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_HANDLE_PULL">
+			<NODE_ID>LEVER_FIRE_ENG_R</NODE_ID>
+			<ZONE>R_ENG</ZONE>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_TIMED_RELEASE">
+			<NODE_ID>OVERRIDE_BUTTON_R</NODE_ID>
+			<HANDLE_ID>LEVER_FIRE_ENG_R</HANDLE_ID>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_HANDLE_PULL">
+			<NODE_ID>LEVER_FIRE_APU</NODE_ID>
+			<ZONE>APU</ZONE>
+			<HITBOX_NODE>LEVER_FIRE_ENG_APU_decal</HITBOX_NODE>
+			<LOCKOUT_PIN>1</LOCKOUT_PIN>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_TIMED_RELEASE">
+			<NODE_ID>OVERRIDE_BUTTON_APU</NODE_ID>
+			<HANDLE_ID>LEVER_FIRE_APU</HANDLE_ID>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FIRE_TIMED_RELEASE">
+			<NODE_ID>LOCKOUT_RELEASE_PIN_APU</NODE_ID>
+			<HANDLE_ID>LEVER_FIRE_APU</HANDLE_ID>
+			<WINDOW_VAR>LEVER_FIRE_APU_PIN_UNTIL</WINDOW_VAR>
+		</UseTemplate>
+	</Template>
+</ModelBehaviors>
+

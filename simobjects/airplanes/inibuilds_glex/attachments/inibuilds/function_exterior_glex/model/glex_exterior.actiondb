@@ -1,0 +1,34 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\Function_Exterior_glex">
+		<Action Name="PROCEDURE_GLEX_PAX_DOOR_MOTION_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_INC</TT_Name>
+			<TT_Description>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_INC_FUNC</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="PROCEDURE_GLEX_PAX_DOOR_MOTION_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_DEC</TT_Name>
+			<TT_Description>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_DEC_FUNC</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="PROCEDURE_GLEX_PAX_DOOR_MOTION_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_SET</TT_Name>
+			<TT_Description>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.PROCEDURE_GLEX_PAX_DOOR_MOTION_SET_FUNC</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

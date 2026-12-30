@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="Livery_wing_R_LOD00.gltf"/>
+		<LOD minSize="2" ModelFile="Livery_wing_R_LOD00.gltf"/>
+		<LOD minSize="3" ModelFile="Livery_wing_R_LOD00.gltf"/>
+		<LOD minSize="4" ModelFile="Livery_wing_R_LOD00.gltf"/>
+		<LOD minSize="5" ModelFile="Livery_wing_R_LOD00.gltf"/>
+		<LOD minSize="6" ModelFile="Livery_wing_R_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>
+

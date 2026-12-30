@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="35">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_AVIONICS_BAY" OwnerID="0">
+      <Components Count="18"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_DOOR_NOSE_AVIONICS_L" Node="SKEL_EXT_DOOR_NOSE_AVIONICS_L" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_NOSE_AVIONICS_L/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_1_01_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_1_01" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_1_02_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_1_02" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_1_03_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_1_03" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_2_01_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_2_01" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_2_02_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_2_02" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_L_LATCH_2_03_PART" Node="EXT_DOOR_NOSE_AVIONICS_L_LATCH_2_03" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_L_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="DOOR_NOSE_AVIONICS_L_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_NOSE_AVIONICS_L_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_DOOR_NOSE_AVIONICS_R" Node="SKEL_EXT_DOOR_NOSE_AVIONICS_R" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_NOSE_AVIONICS_R/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_1_01_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_1_01" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_1_02_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_1_02" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_1_03_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_1_03" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_2_01_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_2_01" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_2_02_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_2_02" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_AVIONICS_R_LATCH_2_03_PART" Node="EXT_DOOR_NOSE_AVIONICS_R_LATCH_2_03" OwnerID="2">
+      <PartIDs Count="1">
+        <EXT_AVIONICS_R_LATCHES/>
+      </PartIDs>
+    </Component>
+    <Component ID="DOOR_NOSE_AVIONICS_R_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_NOSE_AVIONICS_R_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_BAYS_AVIONICS_BAY" OwnerID="0">
+      <Components Count="13"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_AVBAY_FWD_OPEN" OwnerID="21">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_AVIONICS_BAY_BAY_VIS" Node="EXT_AVIONICS_BAY" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_AVIONICS_BAY_BAY_VIS" Node="DECALS_RIVET_AVIONICS_BAY" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS_BAY_A_BAY_VIS" Node="DECALS_PANEL_AVIONICS_BAY_A" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS__N_BAY_VIS" Node="DECALS_PANEL_AVIONICS__N" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_AVIONICS_BAY_DOOR_L_INT_BAY_VIS" Node="EXT_AVIONICS_BAY_DOOR_L_INT" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS_BAY_DOOR_L_INT_A_BAY_VIS" Node="DECALS_PANEL_AVIONICS_BAY_DOOR_L_INT_A" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS_BAY_DOOR_L_INT_N_BAY_VIS" Node="DECALS_PANEL_AVIONICS_BAY_DOOR_L_INT_N" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_AVIONICS_BAY_DOOR_R_INT_BAY_VIS" Node="EXT_AVIONICS_BAY_DOOR_R_INT" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS_BAY_DOOR_R_INT_A_BAY_VIS" Node="DECALS_PANEL_AVIONICS_BAY_DOOR_R_INT_A" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_AVIONICS_BAY_DOOR_R_INT_N_BAY_VIS" Node="DECALS_PANEL_AVIONICS_BAY_DOOR_R_INT_N" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_DOOR_NOSE_AVIONICS_L_ACCUATOR_BASE_BAY_VIS" Node="SKEL_EXT_DOOR_NOSE_AVIONICS_L_ACCUATOR_BASE" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_DOOR_NOSE_AVIONICS_R_ACCUATOR_BASE_BAY_VIS" Node="SKEL_EXT_DOOR_NOSE_AVIONICS_R_ACCUATOR_BASE" OwnerID="21">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="2">
+    <MouseRect OwnerID="3" Lock="False" HighlightPartId="EXT_AVIONICS_L_LATCHES" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="11428141787497544035"/>
+          <IMDrag StringID="12120614854645092802"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="13735413275071007983"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_AVIONICS_L</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="12" Lock="False" HighlightPartId="EXT_AVIONICS_R_LATCHES" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="5773075458698286549"/>
+          <IMDrag StringID="7400519320869780852"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="1129664372406236000"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_AVIONICS_R</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="6">
+    <Animation OwnerID="2" Name="DOOR_NOSE_AVIONICS_L" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="13090174347606205230"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="10" Name="DOOR_NOSE_AVIONICS_L_LATCH_1" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="10605339554708252675"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="11" Name="DOOR_NOSE_AVIONICS_L_LATCH_2" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="10605339554708252675"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="DOOR_NOSE_AVIONICS_R" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="164166828266671344"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="19" Name="DOOR_NOSE_AVIONICS_R_LATCH_1" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="251406618207800213"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="20" Name="DOOR_NOSE_AVIONICS_R_LATCH_2" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="251406618207800213"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="12">
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="24">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="25">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="26">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="27">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="28">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="29">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="30">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="31">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="32">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="33">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="34">
+      <Parameter>
+        <Code StringID="16071083998215412896"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="1">
+    <Update OwnerID="22" StringID="6945044748305723010" Frequency="30.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="2">
+      <InputEvent OwnerID="3" ID="COMMON_EXT_AVIONICS_L">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="12266278105126879354"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="12" ID="COMMON_EXT_AVIONICS_R">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="13869565337250411757"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="15">
+    <10605339554708252675>(L:1:Anim_EXT_AVIONICS_L_Position) 100 * 0 max 100 min</10605339554708252675>
+    <13090174347606205230>(L:1:Anim_EXT_AVIONICS_L_Position) 100 *</13090174347606205230>
+    <10992749366997106479>p0</10992749366997106479>
+    <1129664372406236000>'AVIONICS R'</1129664372406236000>
+    <11428141787497544035>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AVIONICS_L_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Dec) g1 } :1</11428141787497544035>
+    <7400519320869780852>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AVIONICS_R_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Dec) g0 } :0</7400519320869780852>
+    <12266278105126879354>p0 if{ (L:1:Anim_EXT_AVIONICS_L_Position) ! (&gt;L:1:Anim_EXT_AVIONICS_L_Position) }</12266278105126879354>
+    <6945044748305723010>(L:1:Anim_EXT_AVIONICS_L_Position) 0 &gt; (L:1:Anim_EXT_AVIONICS_R_Position) 0 &gt; or if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_AVBAY_FWD_UNTIL, seconds) }</6945044748305723010>
+    <251406618207800213>(L:1:Anim_EXT_AVIONICS_R_Position) 100 * 0 max 100 min</251406618207800213>
+    <16071083998215412896>(E:SIMULATION TIME, seconds) (L:INI_BAY_AVBAY_FWD_UNTIL, seconds) &lt;</16071083998215412896>
+    <12120614854645092802>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AVIONICS_L_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_L_Dec) g0 } :0</12120614854645092802>
+    <5773075458698286549>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AVIONICS_R_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AVIONICS_R_Dec) g1 } :1</5773075458698286549>
+    <13869565337250411757>p0 if{ (L:1:Anim_EXT_AVIONICS_R_Position) ! (&gt;L:1:Anim_EXT_AVIONICS_R_Position) }</13869565337250411757>
+    <13735413275071007983>'AVIONICS L'</13735413275071007983>
+    <164166828266671344>(L:1:Anim_EXT_AVIONICS_R_Position) 100 *</164166828266671344>
+  </Strings>
+</ModelBehaviors>

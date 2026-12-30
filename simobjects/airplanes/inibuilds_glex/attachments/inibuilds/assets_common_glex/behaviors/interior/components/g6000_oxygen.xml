@@ -1,0 +1,71 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_OXYGEN_SIDE">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+		</DefaultTemplateParameters>
+		<Component ID="OXY_TEST_#ID#">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_OXY_TEST_#ID#</NODE_ID>
+				<H_EVENT>BUTTON_OXY_TEST_#ID#</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_OXY_TEST_#ID#</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_OXY_TEST.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_OXY_TEST.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:BUTTON_OXY_TEST_#ID#) (&gt;H:BUTTON_OXY_TEST_#ID#)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:BUTTON_OXY_TEST_#ID#)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>oxy_test_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>oxy_test_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="OXY_MASK_TEST_#ID#">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_OXY_MASK_TEST_#ID#</NODE_ID>
+				<H_EVENT>BUTTON_OXY_MASK_TEST_#ID#</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_OXY_MASK_TEST_#ID#</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_OXY_MASK_TEST.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_OXY_MASK_TEST.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:BUTTON_OXY_MASK_TEST_#ID#) (&gt;H:BUTTON_OXY_MASK_TEST_#ID#)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:BUTTON_OXY_MASK_TEST_#ID#)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>oxy_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>oxy_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>OXY_#ID#_BLINKER</ANIM_NAME>
+				<ANIM_LENGTH>2</ANIM_LENGTH>
+				<ANIM_CODE>(L:BUTTON_OXY_TEST_#ID#)</ANIM_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_OXYGEN">
+		<UseTemplate Name="G6000_OXYGEN_SIDE">
+			<ID>1</ID>
+		</UseTemplate>
+		<UseTemplate Name="G6000_OXYGEN_SIDE">
+			<ID>2</ID>
+		</UseTemplate>
+		<Component ID="PAX_OXY_SEL">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_PAX_OXY_SEL</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TT_VALUE>
+					(L:KNOB_PAX_OXY_SEL) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PAX_OXY_SEL.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PAX_OXY_SEL.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PAX_OXY_SEL.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_PAX_OXY_SEL</H_EVENT>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

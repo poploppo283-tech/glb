@@ -1,0 +1,13 @@
+<VisualEffectLibrary Version="1.0.0">
+	<VisualEffect File="G6K_Engine_Contrail"/>
+	<VisualEffect File="G6K_Start_Smoke"/>
+	<VisualEffect File="G6K_APU_Heat"/>
+	<VisualEffect File="G6K_Oil_Breather"/>
+	<VisualEffect File="G6K_Wing_Vortex"/>
+	<VisualEffect File="G6K_Ground_Snow"/>
+	<VisualEffect File="G6K_Wing_Vapour"/>
+	<VisualEffect File="G6K_Ground_Dust"/>
+	<VisualEffect File="G6K_Engine_Exhaust_Heat"/>
+	<VisualEffect File="G6K_Engine_Reverse_Heat"/>
+</VisualEffectLibrary>
+

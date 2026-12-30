@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="20">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="6"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_ENGINE_2" OwnerID="0">
+      <Components Count="2"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_ENG_2_TURBINE_BLADES_VIS" Node="EXT_ENG_2_TURBINE_BLADES" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_ENG_2_TURBINE_BLADES_LOW_VIS" Node="EXT_ENG_2_TURBINE_BLADES_LOW" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_INTERACTIONS_ENGINE_2" OwnerID="0">
+      <Components Count="2"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_ENG_2_COWL_UPPER" Node="EXT_ENG_2_COWL_UPPER" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <ENGINE_2_COWL_UPPER/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_ENG_2_COWL_LOWER" Node="EXT_ENG_2_COWL_LOWER" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <ENGINE_2_COWL_LOWER/>
+      </PartIDs>
+    </Component>
+    <Component ID="REGULAR_DIRT" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_ENGINE_02" Node="INSECTS_ENGINE_02" OwnerID="8">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ICE_ENG_R" OwnerID="0">
+      <Components Count="6"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_008_VIS" Node="GLEX_EXT_ICE_008" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_010_VIS" Node="GLEX_EXT_ICE_010" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_013_VIS" Node="GLEX_EXT_ICE_013" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_014_VIS" Node="GLEX_EXT_ICE_014" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_016_VIS" Node="GLEX_EXT_ICE_016" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_010_FIX_VIS" Node="GLEX_EXT_ICE_010_FIX" OwnerID="10">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SNOW_ENG_R" OwnerID="0">
+      <Components Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SNOW_ENG_2_MOVED" OwnerID="17">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_001_VIS" Node="GLEX_EXT_SNOW_001" OwnerID="17">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="2">
+    <MouseRect OwnerID="6" Lock="False" HighlightNodeId="EXT_ENG_2_COWL_UPPER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="304626431522046880"/>
+          <IMDrag StringID="16380927655013839497"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="4506814611806660712"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_ENG_2_COWL_UPPER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="7" Lock="False" HighlightNodeId="EXT_ENG_2_COWL_LOWER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="9899624430780151802"/>
+          <IMDrag StringID="7929846297769805523"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="4506814611806660712"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_ENG_2_COWL_LOWER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="3">
+    <Animation OwnerID="2" Name="ENGINE_2_REVERSER" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="41">
+        <Code StringID="12207515357383521025"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="ENGINE_2_COWL_UPPER" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="10896569771857147560"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="ENGINE_2_COWL_LOWER" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="12738382741119955060"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="10">
+    <Visibility OwnerID="3">
+      <Parameter>
+        <Code StringID="1607741613792203101"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="4">
+      <Parameter>
+        <Code StringID="10641473401906461819"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="9">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="11176684289390950443"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="1">
+    <Update OwnerID="18" StringID="14125550883692788928" Frequency="10.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="2">
+      <InputEvent OwnerID="6" ID="COMMON_EXT_ENG_2_COWL_UPPER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="6073474471241097547"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="7" ID="COMMON_EXT_ENG_2_COWL_LOWER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="5674405866422309692"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="17">
+    <12207515357383521025>(A:TURB ENG REVERSE NOZZLE PERCENT:2, percent) 1 &gt; (L:HYD_PRESS_2) 1800 &gt;= and (A:GENERAL ENG COMBUSTION:2, bool) and (A:SIM ON GROUND, bool) and 100 *</12207515357383521025>
+    <11176684289390950443>(L:SNOW_HEAVY_VISIBILITY) (E:ABSOLUTE TIME, seconds) (L:INI_SNOW_ENG_2_MOVED_TIME, seconds) - 3 &gt; and</11176684289390950443>
+    <10992749366997106479>p0</10992749366997106479>
+    <5674405866422309692>p0 if{ (L:1:Anim_EXT_ENG_2_COWL_LOWER_Position) ! (&gt;L:1:Anim_EXT_ENG_2_COWL_LOWER_Position) }</5674405866422309692>
+    <6073474471241097547>p0 if{ (L:1:Anim_EXT_ENG_2_COWL_UPPER_Position) ! (&gt;L:1:Anim_EXT_ENG_2_COWL_UPPER_Position) }</6073474471241097547>
+    <1607741613792203101>(A:ENG N1 RPM:2, rpm) 2 &lt;</1607741613792203101>
+    <4506814611806660712>'ENGINE 2 COWL'</4506814611806660712>
+    <12738382741119955060>(L:1:Anim_EXT_ENG_2_COWL_LOWER_Position) 100 *</12738382741119955060>
+    <10641473401906461819>(A:ENG N1 RPM:2, rpm) 2 &gt;</10641473401906461819>
+    <16380927655013839497>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Dec) g0 } :0</16380927655013839497>
+    <304626431522046880>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_UPPER_Dec) g1 } :1</304626431522046880>
+    <10896569771857147560>(L:1:Anim_EXT_ENG_2_COWL_UPPER_Position) 100 *</10896569771857147560>
+    <1290888660468069306>(L:SNOW_VISIBILITY)</1290888660468069306>
+    <14125550883692788928>(L:1:Anim_EXT_ENG_2_COWL_UPPER_Position) 0 &gt; (L:1:Anim_EXT_ENG_2_COWL_LOWER_Position) 0 &gt; or (A:TURB ENG REVERSE NOZZLE PERCENT:2, percent) 0.5 &gt; or if{ (E:ABSOLUTE TIME, seconds) (&gt;L:INI_SNOW_ENG_2_MOVED_TIME, seconds) }</14125550883692788928>
+    <15476619070729609933>(A:REGULAR DIRT PCT, Percent over 100)</15476619070729609933>
+    <7929846297769805523>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Dec) g0 } :0</7929846297769805523>
+    <9899624430780151802>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_ENG_2_COWL_LOWER_Dec) g1 } :1</9899624430780151802>
+  </Strings>
+</ModelBehaviors>

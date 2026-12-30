@@ -1,0 +1,600 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\Common\Lighting.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_LX_DIMMER">
+		<DefaultTemplateParameters>
+			<NODE_ID/>
+			<POTENTIOMETER>6</POTENTIOMETER>
+			<COUNT>20</COUNT>
+			<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<IS_INFINITE>False</IS_INFINITE>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<COUNT>#COUNT#</COUNT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>@TT_Package.LIGHTING_KNOB_POTENTIOMETER_ACTION</TT_DESCRIPTION>
+				<TT_VALUE>(A:LIGHT POTENTIOMETER:#POTENTIOMETER#, Percent) &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<INC_PARAM_0>5 p0 *</INC_PARAM_0>
+				<INC_PARAM_0_IS_DYNAMIC>True</INC_PARAM_0_IS_DYNAMIC>
+				<DEC_PARAM_0>5 p0 *</DEC_PARAM_0>
+				<DEC_PARAM_0_IS_DYNAMIC>True</DEC_PARAM_0_IS_DYNAMIC>
+				<SET_STATE_EXTERNAL>100 min 0 max #POTENTIOMETER# (&gt;K:2:LIGHT_POTENTIOMETER_SET)</SET_STATE_EXTERNAL>
+				<GET_STATE_EXTERNAL>(A:LIGHT POTENTIOMETER:#POTENTIOMETER#, Percent)</GET_STATE_EXTERNAL>
+				<SIMVAR_TO_WATCH_0>LIGHT POTENTIOMETER:#POTENTIOMETER#</SIMVAR_TO_WATCH_0>
+				<WWISE_EVENT>#WWISE_EVENT#</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Condition Valid="PANEL_CIRCUIT">
+			<Component ID="#NODE_ID#_PANEL_CIRCUIT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>1</FREQUENCY>
+					<UPDATE_CODE>
+						(A:LIGHT POTENTIOMETER:#POTENTIOMETER#, Percent) 0 &gt;
+						if{ &apos;#PANEL_CIRCUIT#&apos;_n (&gt;K:PANEL_LIGHTS_ON) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+		</Condition>
+	</Template>
+	<Template Name="G6000_MAP_LIGHT_BEZEL">
+		<Component ID="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<IS_INFINITE>False</IS_INFINITE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>200</ANIM_LAG>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<COUNT>20</COUNT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.MAP_LIGHT_#MAP_LIGHT_ID#.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+				<TT_VALUE>(L:#BEZEL_VAR#, Number) 0 max 1 min 100 * &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<INC_PARAM_0>5 p0 *</INC_PARAM_0>
+				<INC_PARAM_0_IS_DYNAMIC>True</INC_PARAM_0_IS_DYNAMIC>
+				<DEC_PARAM_0>5 p0 *</DEC_PARAM_0>
+				<DEC_PARAM_0_IS_DYNAMIC>True</DEC_PARAM_0_IS_DYNAMIC>
+				<SET_STATE_EXTERNAL>100 min 0 max 100 / (&gt;L:#BEZEL_VAR#, Number)</SET_STATE_EXTERNAL>
+				<GET_STATE_EXTERNAL>(L:#BEZEL_VAR#, Number) 0 max 1 min 100 *</GET_STATE_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#BEZEL_VAR#</LOCAL_VAR_TO_WATCH_0>
+				<WWISE_EVENT>read_light_small_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_MAP_LIGHT">
+		<Component ID="MAP_LIGHT_#MAP_LIGHT_ID#_ASSEMBLY">
+			<Component ID="MAP_LIGHT_#MAP_LIGHT_ID#" Node="MAP_LIGHT_#MAP_LIGHT_ID#">
+				<UseTemplate Name="ASOBO_GT_Anim_Code">
+					<ANIM_NAME>MAP_LIGHT_#MAP_LIGHT_ID#_ROTATE</ANIM_NAME>
+					<ANIM_CODE>(L:MAP_LIGHT_#MAP_LIGHT_ID#_ROTATE, Number) 0 max 100 min</ANIM_CODE>
+					<ANIM_LENGTH>100</ANIM_LENGTH>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Anim_Code">
+					<ANIM_NAME>MAP_LIGHT_#MAP_LIGHT_ID#_DEPLOY</ANIM_NAME>
+					<ANIM_CODE>(L:MAP_LIGHT_#MAP_LIGHT_ID#_DEPLOY, Number) 0 max 100 min</ANIM_CODE>
+					<ANIM_LENGTH>100</ANIM_LENGTH>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents">
+					<ANIM_NAME>MAP_LIGHT_#MAP_LIGHT_ID#_DEPLOY</ANIM_NAME>
+					<WWISE_EVENT_1>map_light_#MAP_LIGHT_ID#_move</WWISE_EVENT_1>
+					<WWISE_EVENT_2>map_light_#MAP_LIGHT_ID#_move</WWISE_EVENT_2>
+				</UseTemplate>
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>MAP_LIGHT_#MAP_LIGHT_ID#_ORIENTATION</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.MAP_LIGHT.ACTION_DRAG</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_MouseRect">
+					<NODE_ID>MAP_LIGHT_#MAP_LIGHT_ID#</NODE_ID>
+					<PART_ID>MAP_LIGHT_#MAP_LIGHT_ID#</PART_ID>
+					<CURSOR>Grab</CURSOR>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.MAP_LIGHT_#MAP_LIGHT_ID#.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_MAP_LIGHT_#MAP_LIGHT_ID#_ORIENTATION_TT</TOOLTIP_ENTRY_0>
+					<MOUSEFLAGS_DEFAULT_IM>LeftAll</MOUSEFLAGS_DEFAULT_IM>
+					<MOUSEFLAGS_DRAG_IM>LeftAll+Lock+Unlock</MOUSEFLAGS_DRAG_IM>
+					<CALLBACKCODE>
+						(M:Event) &apos;LeftSingle&apos; scmi 0 == (M:Event) &apos;Lock&apos; scmi 0 == or if{
+							(L:MAP_LIGHT_#MAP_LIGHT_ID#_ROTATE, Number) (&gt;O:Map_Drag_StartX)
+							(L:MAP_LIGHT_#MAP_LIGHT_ID#_DEPLOY, Number) (&gt;O:Map_Drag_StartY)
+							(M:RelativeX) (&gt;O:Map_Mouse_StartX)
+							(M:RelativeY) (&gt;O:Map_Mouse_StartY)
+						}
+						(M:Event) &apos;LeftDrag&apos; scmi 0 == if{
+							(O:Map_Drag_StartX) (M:RelativeX) (O:Map_Mouse_StartX) - 400 * + 0 max 100 min (&gt;L:MAP_LIGHT_#MAP_LIGHT_ID#_ROTATE, Number)
+							(O:Map_Drag_StartY) (M:RelativeY) (O:Map_Mouse_StartY) - 400 * + 0 max 100 min (&gt;L:MAP_LIGHT_#MAP_LIGHT_ID#_DEPLOY, Number)
+						}
+					</CALLBACKCODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="G6000_MAP_LIGHT_BEZEL">
+				<NODE_ID>MAP_LIGHT_#MAP_LIGHT_ID#_DIM</NODE_ID>
+				<BEZEL_VAR>MAP_LIGHT_#MAP_LIGHT_ID#</BEZEL_VAR>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.MAP_LIGHT_DIM.ACTION</TT_DESCRIPTION>
+			</UseTemplate>
+			<UseTemplate Name="G6000_MAP_LIGHT_BEZEL">
+				<NODE_ID>MAP_LIGHT_#MAP_LIGHT_ID#_APT</NODE_ID>
+				<BEZEL_VAR>MAP_LIGHT_#MAP_LIGHT_ID#_APT</BEZEL_VAR>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.MAP_LIGHT_APT.ACTION</TT_DESCRIPTION>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>MAP_LIGHT_#MAP_LIGHT_ID#_BUTTON</NODE_ID>
+				<H_EVENT>MAP_LIGHT_#MAP_LIGHT_ID#_BUTTON</H_EVENT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.MAP_LIGHT_#MAP_LIGHT_ID#.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.MAP_LIGHT_MODE.ACTION</TT_DESCRIPTION>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.STATE.RED</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.STATE.WHITE</TT_STATE_OFF>
+				<WWISE_EVENT_1>map_light_#MAP_LIGHT_ID#_move</WWISE_EVENT_1>
+				<WWISE_EVENT_2>map_light_#MAP_LIGHT_ID#_move</WWISE_EVENT_2>
+			</UseTemplate>
+			<Component ID="MAP_LIGHT_#MAP_LIGHT_ID#_WHITE_OUTPUT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>10</FREQUENCY>
+					<UPDATE_CODE>
+						(L:MAP_LIGHT_#MAP_LIGHT_ID#, Number) 0 max 1 min 100 * (L:MAP_LIGHT_#MAP_LIGHT_ID#_BUTTON, Bool) ! * sp0
+						l0 (A:LIGHT POTENTIOMETER:#MAP_POTENTIOMETER#, Percent) - abs 0.01 &gt; if{ l0 #MAP_POTENTIOMETER# (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MAP_LIGHT_#MAP_LIGHT_ID#_RED_OUTPUT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>10</FREQUENCY>
+					<UPDATE_CODE>
+						(L:MAP_LIGHT_#MAP_LIGHT_ID#, Number) 0 max 1 min 100 * (L:MAP_LIGHT_#MAP_LIGHT_ID#_BUTTON, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:#MAP_RED_POTENTIOMETER#, Percent) - abs 0.01 &gt; if{ l0 #MAP_RED_POTENTIOMETER# (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+	</Template>
+	<Template Name="G6000_LIGHTING">
+		<DefaultTemplateParameters>
+			<INTEG_AUTO_DARK_THRESHOLD>0.3</INTEG_AUTO_DARK_THRESHOLD>
+			<INTEG_AUTO_MIN_BRT>0.3</INTEG_AUTO_MIN_BRT>
+		</DefaultTemplateParameters>
+		<Component ID="EXTERNAL_LIGHTS">
+			<UseTemplate Name="ASOBO_LIGHTING_Switch_Light_Navigation_Template">
+				<NODE_ID>TOGGLE_LX_NAV</NODE_ID>
+				<ANIM_NAME>TOGGLE_LX_NAV</ANIM_NAME>
+				<DONT_APPEND_ID>True</DONT_APPEND_ID>
+				<WWISE_EVENT_1>ext_light_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ext_light_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_LIGHTING_Switch_Light_Strobe_Template">
+				<NODE_ID>TOGGLE_LX_STROBE</NODE_ID>
+				<ANIM_NAME>TOGGLE_LX_STROBE</ANIM_NAME>
+				<DONT_APPEND_ID>True</DONT_APPEND_ID>
+				<WWISE_EVENT_1>ext_light_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ext_light_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_LIGHTING_Switch_Light_Wing_Template">
+				<NODE_ID>TOGGLE_LX_WINGINSP</NODE_ID>
+				<ANIM_NAME>TOGGLE_LX_WINGINSP</ANIM_NAME>
+				<DONT_APPEND_ID>True</DONT_APPEND_ID>
+				<WWISE_EVENT_1>ext_light_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ext_light_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_LIGHTING_Switch_Light_Logo_Template">
+				<NODE_ID>TOGGLE_LX_LOGO</NODE_ID>
+				<ANIM_NAME>TOGGLE_LX_LOGO</ANIM_NAME>
+				<DONT_APPEND_ID>True</DONT_APPEND_ID>
+				<WWISE_EVENT_1>ext_light_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ext_light_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_TAXI</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_TAXI) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.WINGTIP) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.OFF) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.ON) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_TAXI</H_EVENT>
+				<WWISE_EVENT>ext_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<Component ID="TAXI_WINGTIP_CIRCUITS">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>5</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_LX_TAXI) sp0
+						l0 2 == (L:TOGGLE_LX_L_WING) 2 == or (A:CIRCUIT SWITCH ON:&apos;TAXI_LIGHTS_1&apos;_n, Bool) != if{ &apos;TAXI_LIGHTS_1&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l0 2 == (L:TOGGLE_LX_R_WING) 2 == or (A:CIRCUIT SWITCH ON:&apos;TAXI_LIGHTS_2&apos;_n, Bool) != if{ &apos;TAXI_LIGHTS_2&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l0 0 == l0 2 == or (A:CIRCUIT SWITCH ON:&apos;WING_TIP_LTS&apos;_n, Bool) != if{ &apos;WING_TIP_LTS&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_NLG</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_NLG) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.PULSE) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.OFF) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.STEADY) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_NLG</H_EVENT>
+				<WWISE_EVENT>ext_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_BEACON</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_BEACON) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.WHITE) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.OFF) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.STATE.RED) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_BEACON</H_EVENT>
+				<WWISE_EVENT>ext_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<Component ID="BEACON_COLOUR_CIRCUITS">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>5</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_LX_BEACON) 2 == (A:CIRCUIT SWITCH ON:&apos;BEACON_LIGHTS_RED&apos;_n, Bool) !=
+						if{ &apos;BEACON_LIGHTS_RED&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						(L:TOGGLE_LX_BEACON) 0 == (A:CIRCUIT SWITCH ON:&apos;BEACON_LIGHTS_WHITE&apos;_n, Bool) !=
+						if{ &apos;BEACON_LIGHTS_WHITE&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_L_WING</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_L_WING) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_L_WING.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_L_WING.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_L_WING.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_L_WING</H_EVENT>
+				<WWISE_EVENT>ext_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_R_WING</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_R_WING) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_R_WING.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_R_WING.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_R_WING.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_R_WING</H_EVENT>
+				<WWISE_EVENT>ext_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<Component ID="LIGHT_INDEX_2_FOLLOWERS">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>5</FREQUENCY>
+					<UPDATE_CODE>
+						(A:CIRCUIT SWITCH ON:&apos;LOGO_LIGHTS_1&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;LOGO_LIGHTS_2&apos;_n, Bool) != if{ &apos;LOGO_LIGHTS_2&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						(A:CIRCUIT SWITCH ON:&apos;STROBE_LIGHTS_TAIL&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;STROBE_LIGHTS_WINGS&apos;_n, Bool) != if{ &apos;STROBE_LIGHTS_WINGS&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="EMERGENCY_LIGHTS_CIRCUIT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>2</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_EMER_LIGHTS, Number) 0 == (L:TOGGLE_EMER_LIGHTS, Number) 2 == (A:ELECTRICAL BUS VOLTAGE:&apos;DC_ESS_BUS&apos;_n, volts) 20 &lt;= and or
+						(A:CIRCUIT SWITCH ON:&apos;EMERGENCY_LIGHTS&apos;_n, Bool) != if{ &apos;EMERGENCY_LIGHTS&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="LANDING_LIGHT_CIRCUITS">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>5</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_LX_L_WING) sp0
+						(L:TOGGLE_LX_R_WING) sp1
+						(A:GEAR CENTER POSITION, Percent Over 100) 0.99 &gt; if{ (L:TOGGLE_LX_NLG) } els{ 1 } sp2
+
+						l0 2 == (A:CIRCUIT SWITCH ON:&apos;WING_LANDING_LIGHTS_1&apos;_n, Bool) != if{ &apos;WING_LANDING_LIGHTS_1&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l0 0 == (A:CIRCUIT SWITCH ON:&apos;WING_LANDING_LIGHTS_1_PULSE&apos;_n, Bool) != if{ &apos;WING_LANDING_LIGHTS_1_PULSE&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l1 2 == (A:CIRCUIT SWITCH ON:&apos;WING_LANDING_LIGHTS_2&apos;_n, Bool) != if{ &apos;WING_LANDING_LIGHTS_2&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l1 0 == (A:CIRCUIT SWITCH ON:&apos;WING_LANDING_LIGHTS_2_PULSE&apos;_n, Bool) != if{ &apos;WING_LANDING_LIGHTS_2_PULSE&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+
+						l2 2 == (A:CIRCUIT SWITCH ON:&apos;NOSE_LANDING_LIGHTS_1&apos;_n, Bool) != if{ &apos;NOSE_LANDING_LIGHTS_1&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l2 2 == (A:CIRCUIT SWITCH ON:&apos;NOSE_LANDING_LIGHTS_2&apos;_n, Bool) != if{ &apos;NOSE_LANDING_LIGHTS_2&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l2 0 == (A:CIRCUIT SWITCH ON:&apos;NOSE_LANDING_LIGHTS_1_PULSE&apos;_n, Bool) != if{ &apos;NOSE_LANDING_LIGHTS_1_PULSE&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+						l2 0 == (A:CIRCUIT SWITCH ON:&apos;NOSE_LANDING_LIGHTS_2_PULSE&apos;_n, Bool) != if{ &apos;NOSE_LANDING_LIGHTS_2_PULSE&apos;_n (&gt;K:ELECTRICAL_CIRCUIT_TOGGLE) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="LANDING_LIGHT_PULSE_PHASE">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>30</FREQUENCY>
+					<UPDATE_CODE>
+						(E:SIMULATION TIME, seconds) 0.75 * d flr - 0.5 &lt; sp0
+						(A:LIGHT POTENTIOMETER:28, Percent) 50 &gt; l0 != if{ l0 100 * 28 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:29, Percent) 50 &gt; l0 ! != if{ l0 ! 100 * 29 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="COCKPIT_LIGHTS">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_MASTER_INTEG</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_LX_MASTER_INTEG) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_MASTER_INTEG.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_MASTER_INTEG.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LX_MASTER_INTEG.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_LX_MASTER_INTEG</H_EVENT>
+				<WWISE_EVENT>pedestal_light_small_switch_on</WWISE_EVENT>
+			</UseTemplate>
+			<Component ID="MASTER_INTEG_STATE">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>5</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_LX_MASTER_INTEG) sp0
+						(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) sp1
+						(A:ELECTRICAL BUS VOLTAGE:&apos;DC_ESS_BUS&apos;_n, volts) 0 &gt;
+						(A:ELECTRICAL BUS VOLTAGE:&apos;DC_BUS_1&apos;_n, volts) 0 &gt; or
+						(A:ELECTRICAL BUS VOLTAGE:&apos;DC_BUS_2&apos;_n, volts) 0 &gt; or sp2
+						l0 0 == l0 1 == l1 #INTEG_AUTO_DARK_THRESHOLD# &lt; and or l2 and (&gt;L:INI_INTEG_LIGHTS_ON)
+						#INTEG_AUTO_MIN_BRT# 1 #INTEG_AUTO_MIN_BRT# - l1 #INTEG_AUTO_DARK_THRESHOLD# / 1 min * + sp3
+						l0 1 == if{ l3 } els{ (A:LIGHT POTENTIOMETER:6, Percent over 100) } (&gt;L:INI_INTEG_BRT_6)
+						l0 1 == if{ l3 } els{ (A:LIGHT POTENTIOMETER:7, Percent over 100) } (&gt;L:INI_INTEG_BRT_7)
+						l0 1 == if{ l3 } els{ (A:LIGHT POTENTIOMETER:8, Percent over 100) } (&gt;L:INI_INTEG_BRT_8)
+						l0 1 == if{ l3 } els{ (A:LIGHT POTENTIOMETER:9, Percent over 100) } (&gt;L:INI_INTEG_BRT_9)
+						l0 1 == if{ l3 } els{ (A:LIGHT POTENTIOMETER:10, Percent over 100) } (&gt;L:INI_INTEG_BRT_10)
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_FOOT</NODE_ID>
+				<H_EVENT>TOGGLE_LX_FOOT</H_EVENT>
+				<ANIM_CODE>1 (L:TOGGLE_LX_FOOT) - 100 *</ANIM_CODE>
+				<WWISE_EVENT_1>pedestal_light_small_switch_off</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_light_small_switch_on</WWISE_EVENT_2>
+			</UseTemplate>
+			<Component ID="FOOT_LIGHTS_CIRCUIT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>4</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_LX_FOOT) 1 == sp0
+						l0 (A:CIRCUIT SWITCH ON:&apos;FOOT_LIGHTS&apos;_n, Bool) != if{
+							l0 if{ &apos;FOOT_LIGHTS&apos;_n (&gt;K:PANEL_LIGHTS_ON) } els{ &apos;FOOT_LIGHTS&apos;_n (&gt;K:PANEL_LIGHTS_OFF) }
+						}
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>JUMP_LIGHT_GLASS</NODE_ID>
+				<ANIM_SIMVAR>L:TOGGLE_JUMP_LIGHT</ANIM_SIMVAR>
+				<ANIM_CODE>0</ANIM_CODE>
+				<H_EVENT>TOGGLE_JUMP_LIGHT</H_EVENT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGGLE_JUMP_LIGHT.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGGLE_JUMP_LIGHT.ACTION</TT_DESCRIPTION>
+			</UseTemplate>
+			<Component ID="JUMP_LIGHT_CIRCUIT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>4</FREQUENCY>
+					<UPDATE_CODE>
+						(L:TOGGLE_JUMP_LIGHT) 1 == sp0
+						l0 (A:CIRCUIT SWITCH ON:&apos;JUMP_LIGHT&apos;_n, Bool) != if{
+							l0 if{ &apos;JUMP_LIGHT&apos;_n (&gt;K:PANEL_LIGHTS_ON) } els{ &apos;JUMP_LIGHT&apos;_n (&gt;K:PANEL_LIGHTS_OFF) }
+						}
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_EYE_REF</NODE_ID>
+				<H_EVENT>TOGGLE_LX_EYE_REF</H_EVENT>
+				<ANIM_CODE>1 (L:TOGGLE_LX_EYE_REF) - 100 *</ANIM_CODE>
+				<WWISE_EVENT_1>pedestal_light_small_switch_off</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_light_small_switch_on</WWISE_EVENT_2>
+				<LEFT_SINGLE_CODE>
+					(L:TOGGLE_LX_EYE_REF) 1 == (A:CIRCUIT ON:&apos;FLOOR_EYE_LT&apos;_n, Bool) and 100 * 32 (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+				</LEFT_SINGLE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LX_PB</NODE_ID>
+				<H_EVENT>TOGGLE_LX_PB</H_EVENT>
+				<WWISE_EVENT_1>pedestal_light_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_light_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>SWITCH_DOME_LIGHT</NODE_ID>
+				<H_EVENT>SWITCH_DOME_LIGHT</H_EVENT>
+				<WWISE_EVENT>afcs_cmd_cws_switch_up</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_OVH_INTEG</NODE_ID>
+				<POTENTIOMETER>6</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_CB_INTEG</NODE_ID>
+				<POTENTIOMETER>7</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_L_INTEG</NODE_ID>
+				<POTENTIOMETER>8</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_CTR_INTEG</NODE_ID>
+				<POTENTIOMETER>9</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_R_INTEG</NODE_ID>
+				<POTENTIOMETER>10</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_L_FLOOD</NODE_ID>
+				<POTENTIOMETER>11</POTENTIOMETER>
+				<PANEL_CIRCUIT>PANEL_LIGHTS</PANEL_CIRCUIT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_CTR_FLOOD</NODE_ID>
+				<POTENTIOMETER>12</POTENTIOMETER>
+				<PANEL_CIRCUIT>PANEL_LIGHTS</PANEL_CIRCUIT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_R_FLOOD</NODE_ID>
+				<POTENTIOMETER>13</POTENTIOMETER>
+				<PANEL_CIRCUIT>PANEL_LIGHTS</PANEL_CIRCUIT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_LX_AREA</NODE_ID>
+				<POTENTIOMETER>14</POTENTIOMETER>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>pedestal_light_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<Component ID="AREA_LIGHTS_ENABLE">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>4</FREQUENCY>
+					<UPDATE_CODE>
+						(A:CIRCUIT SWITCH ON:&apos;CABIN_LT_STAIRS&apos;_n, Bool) (A:INTERACTIVE POINT OPEN:0, Percent) 1 &gt; and (A:LIGHT POTENTIOMETER:14, Percent) 0 &gt; and sp0
+						l0 (A:CIRCUIT SWITCH ON:&apos;AREA_LIGHTS&apos;_n, Bool) != if{
+							l0 if{ &apos;AREA_LIGHTS&apos;_n (&gt;K:PANEL_LIGHTS_ON) } els{ &apos;AREA_LIGHTS&apos;_n (&gt;K:PANEL_LIGHTS_OFF) }
+						}
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="AREA_KNOB_FLOOR_POT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>4</FREQUENCY>
+					<UPDATE_CODE>
+						(A:CIRCUIT SWITCH ON:&apos;CABIN_LT_STAIRS&apos;_n, Bool) (A:INTERACTIVE POINT OPEN:0, Percent) 1 &gt; and if{ (A:LIGHT POTENTIOMETER:14, Percent) 2 * 100 min } els{ 0 } sp0
+						l0 (A:LIGHT POTENTIOMETER:30, Percent) - abs 0.5 &gt; if{ l0 30 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="AREA_KNOB_AREA_POT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>4</FREQUENCY>
+					<UPDATE_CODE>
+						(A:CIRCUIT SWITCH ON:&apos;CABIN_LT_STAIRS&apos;_n, Bool) (A:INTERACTIVE POINT OPEN:0, Percent) 1 &gt; and if{ (A:LIGHT POTENTIOMETER:14, Percent) 2 * 100 - 0 max } els{ 0 } sp0
+						l0 (A:LIGHT POTENTIOMETER:31, Percent) - abs 0.5 &gt; if{ l0 31 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_READING_LIGHT_1</NODE_ID>
+				<POTENTIOMETER>15</POTENTIOMETER>
+				<PANEL_CIRCUIT>PANEL_LIGHTS</PANEL_CIRCUIT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>read_light_small_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_LX_DIMMER">
+				<NODE_ID>KNOB_READING_LIGHT_2</NODE_ID>
+				<POTENTIOMETER>16</POTENTIOMETER>
+				<PANEL_CIRCUIT>PANEL_LIGHTS</PANEL_CIRCUIT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+				<WWISE_EVENT>read_light_small_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_MAP_LIGHT">
+				<MAP_LIGHT_ID>1</MAP_LIGHT_ID>
+				<MAP_POTENTIOMETER>19</MAP_POTENTIOMETER>
+				<MAP_RED_POTENTIOMETER>33</MAP_RED_POTENTIOMETER>
+			</UseTemplate>
+			<UseTemplate Name="G6000_MAP_LIGHT">
+				<MAP_LIGHT_ID>2</MAP_LIGHT_ID>
+				<MAP_POTENTIOMETER>20</MAP_POTENTIOMETER>
+				<MAP_RED_POTENTIOMETER>34</MAP_RED_POTENTIOMETER>
+			</UseTemplate>
+			<Component ID="DOME_LIGHT_POTENTIOMETER">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>1</FREQUENCY>
+					<UPDATE_CODE>
+						(L:SWITCH_DOME_LIGHT) (A:ELECTRICAL BUS VOLTAGE:&apos;DC_BUS_1&apos;_n, volts) 0 &gt; and
+						(A:CIRCUIT SWITCH ON:&apos;CABIN_LT_STAIRS&apos;_n, Bool) (A:INTERACTIVE POINT OPEN:0, Percent) 1 &gt; and or 100 * sp0
+						l0 (A:LIGHT POTENTIOMETER:27, Percent) - abs 0.01 &gt; if{ l0 27 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MAP_DOME_PANEL_CIRCUIT">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>1</FREQUENCY>
+					<UPDATE_CODE>
+						(L:SWITCH_DOME_LIGHT) (A:ELECTRICAL BUS VOLTAGE:&apos;DC_BUS_1&apos;_n, volts) 0 &gt; and
+						(A:CIRCUIT SWITCH ON:&apos;CABIN_LT_STAIRS&apos;_n, Bool) (A:INTERACTIVE POINT OPEN:0, Percent) 1 &gt; and or
+						(L:MAP_LIGHT_1, Number) 0 &gt; or
+						(L:MAP_LIGHT_2, Number) 0 &gt; or
+						if{ &apos;PANEL_LIGHTS&apos;_n (&gt;K:PANEL_LIGHTS_ON) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="PASS_SIGNS_EMER">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_PAX_SMKG</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_PAX_SMKG) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_SMKG.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_SMKG.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_SMKG.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_PAX_SMKG</H_EVENT>
+				<WWISE_EVENT>pass_sign_light_small_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_PAX_BELTS</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_PAX_BELTS) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_BELTS.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_BELTS.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PAX_BELTS.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_PAX_BELTS</H_EVENT>
+				<WWISE_EVENT>pass_sign_light_small_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_EMER_LIGHTS</NODE_ID>
+				<TT_VALUE>
+					(L:TOGGLE_EMER_LIGHTS) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_EMER_LIGHTS.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_EMER_LIGHTS.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_EMER_LIGHTS.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_EMER_LIGHTS</H_EVENT>
+				<WWISE_EVENT>emer_light_small_switch</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

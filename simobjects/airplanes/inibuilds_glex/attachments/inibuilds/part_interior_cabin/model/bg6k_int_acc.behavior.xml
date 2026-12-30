@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="6">
+    <Component ID="CABIN_ACC">
+      <Components Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CABIN_ACC" OwnerID="0">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_CAB_ACC_SET_1" Node="SKEL_CAB_ACC_SET_1" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_CAB_ACC_SET_2" Node="SKEL_CAB_ACC_SET_2" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_CAB_ACC_SET_3" Node="SKEL_CAB_ACC_SET_3" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <VisibilityCodes Count="3">
+    <Visibility OwnerID="3">
+      <Parameter>
+        <Code StringID="4935169374765829700"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="4">
+      <Parameter>
+        <Code StringID="17834994703149603276"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="5">
+      <Parameter>
+        <Code StringID="6379220620684183237"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <Strings Count="3">
+    <4935169374765829700>(L:1:Cab_Acc_Set_HIT_1)</4935169374765829700>
+    <6379220620684183237>(L:1:Cab_Acc_Set_HIT_3)</6379220620684183237>
+    <17834994703149603276>(L:1:Cab_Acc_Set_HIT_2)</17834994703149603276>
+  </Strings>
+</ModelBehaviors>

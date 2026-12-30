@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="21">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_COMPARTMENT" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_REAR_ACCESS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_LANDING_COMPARTMENT" OwnerID="0">
+      <Components Count="5"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_STEP_LADDER" OwnerID="4">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="WAKU_5_STEP_LADDER" Node="WAKU_5_STEP_LADDER" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <COVER_GENERIC/>
+      </PartIDs>
+    </Component>
+    <Component ID="GSE_LADDER_STATE" OwnerID="4">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_LADDER_DEPLOY" OwnerID="4">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_LADDER_COMPRESSION" OwnerID="4">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_LADDER_TILT" OwnerID="4">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_BAYS_COMPARTMENT" OwnerID="0">
+      <Components Count="9"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_AVBAY_AFT_OPEN" OwnerID="11">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_COMPARTMENT_INT_BAY_VIS" Node="EXT_COMPARTMENT_INT" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_COMPARTMENT_INT_BAY_VIS" Node="DECALS_RIVET_COMPARTMENT_INT" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_COMPARTMENT_INT_A_BAY_VIS" Node="DECALS_PANEL_COMPARTMENT_INT_A" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_COMPARTMENT_INT_N_BAY_VIS" Node="DECALS_PANEL_COMPARTMENT_INT_N" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_COMPARTMENT_CABLE_01_BAY_VIS" Node="EXT_COMPARTMENT_CABLE_01" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_COMPARTMENT_CABLE_02_BAY_VIS" Node="EXT_COMPARTMENT_CABLE_02" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="PANELS_01_DUM_004_BAY_VIS" Node="PANELS_01_DUM_004" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_LADDER_GROUND_BAY_VIS" Node="GSE_LADDER_GROUND" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="1">
+    <MouseRect OwnerID="6" Lock="False" HighlightNodeId="WAKU_5_STEP_LADDER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="12040341299350335405"/>
+          <IMDrag StringID="5083359751135637921"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="10936344656235627223"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_STEP_LADDER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="4">
+    <Animation OwnerID="3" Name="DOOR_REAR_ACCESS" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="1140199259211484674"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="8" Name="GSE_LADDER_DEPLOY" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="12463781341356408635"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="9" Name="GSE_LADDER_COMPRESSION" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="8478534480646695304"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="10" Name="GSE_LADDER_TILT" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="11256830945152949746"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="8">
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="20">
+      <Parameter>
+        <Code StringID="8433265691592947573"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="2">
+    <Update OwnerID="7" StringID="14092432685377472376" Frequency="30.000000"/>
+    <Update OwnerID="12" StringID="3848790073901179979" Frequency="30.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="1">
+      <InputEvent OwnerID="6" ID="COMMON_EXT_STEP_LADDER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="8021576367197792802"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="12">
+    <1140199259211484674>(L:1:Anim_EXT_REAR_ACCESS_Position) 100 * 0 max 100 min</1140199259211484674>
+    <8021576367197792802>p0 if{ (A:COVER GENERIC ON:0, Bool) ! 0 (&gt;K:2:COVER_GENERIC_SET) }</8021576367197792802>
+    <10992749366997106479>p0</10992749366997106479>
+    <12463781341356408635>(L:INI_GSE_LADDER_DEPLOY, number) 100 *</12463781341356408635>
+    <3848790073901179979>(L:1:Anim_EXT_REAR_ACCESS_Position) 0 &gt; if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_AVBAY_AFT_UNTIL, seconds) }</3848790073901179979>
+    <8433265691592947573>(E:SIMULATION TIME, seconds) (L:INI_BAY_AVBAY_AFT_UNTIL, seconds) &lt;</8433265691592947573>
+    <14092432685377472376>(L:INI_GSE_LADDER_DEPLOY, number) sp0 (A:SIM ON GROUND, Bool) ! if{ 0 (&gt;L:INI_GSE_LADDER_DEPLOY, number) 0 (&gt;L:INI_GSE_LADDER_DOOR_HOLD, number) quit } (L:1:Anim_EXT_REAR_ACCESS_Position) 0.5 &lt; l0 0 &gt; and if{ 1 (&gt;L:INI_GSE_LADDER_DOOR_HOLD, number) 1 (&gt;L:1:Anim_EXT_REAR_ACCESS_Position) } (L:INI_GSE_LADDER_DOOR_HOLD, number) l0 0 &lt;= and if{ 0 (&gt;L:INI_GSE_LADDER_DOOR_HOLD, number) 0 (&gt;L:1:Anim_EXT_REAR_ACCESS_Position) } (A:COVER GENERIC ON:0, Bool) (L:1:Anim_EXT_REAR_ACCESS_Position) 0.5 &gt; and (L:INI_GSE_LADDER_DOOR_HOLD, number) ! and l0 - 0.0133 min -0.0133 max l0 + (&gt;L:INI_GSE_LADDER_DEPLOY, number)</14092432685377472376>
+    <8478534480646695304>(A:GEAR ANIMATION POSITION:1, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } } 50 - (L:INI_GSE_LADDER_DEPLOY, number) 0.388 - 0.612 / 0 max 1 min * 50 +</8478534480646695304>
+    <5083359751135637921>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_STEP_LADDER_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Dec) g0 } :0</5083359751135637921>
+    <12040341299350335405>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_STEP_LADDER_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_STEP_LADDER_Dec) g1 } :1</12040341299350335405>
+    <10936344656235627223>'STEP LADDER'</10936344656235627223>
+    <11256830945152949746>(A:GEAR ANIMATION POSITION:1, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } } 50 - 2 * 0 max 100 min 100 + (A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min 15 - 70 / 100 * 0 max 100 min sp0 100 l0 - 90 / 1 min 0 max 35 * (A:CONTACT POINT COMPRESSION:0, percent) 0.86 * max 0 max 100 min - 2 / 0 max 100 min 50 - (L:INI_GSE_LADDER_DEPLOY, number) 0.388 - 0.612 / 0 max 1 min * 50 +</11256830945152949746>
+  </Strings>
+</ModelBehaviors>

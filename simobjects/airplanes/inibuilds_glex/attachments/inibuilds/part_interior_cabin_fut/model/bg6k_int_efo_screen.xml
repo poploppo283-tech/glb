@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_EFO_Screen_LOD00.gltf"/>
+		<LOD minSize="0" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_EFO_Screen_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>
+

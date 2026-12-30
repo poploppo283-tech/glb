@@ -1,0 +1,336 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_PNEU_TEMP_KNOB">
+		<DefaultTemplateParameters>
+			<NODE_ID>KNOB_COCKPIT_TEMP</NODE_ID>
+			<STEP>2</STEP>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>#NODE_ID#</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>(L:#NODE_ID#) sp0 l0 1 &lt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.COLD) } els{ l0 99 &gt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.HOT) } els{ l0 &apos;%.0f%%&apos; @sprintf } }</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<ANIM_CODE>(L:#NODE_ID#)</ANIM_CODE>
+				<CLOCKWISE_CODE>
+					(L:#NODE_ID#) #STEP# + 100 min (&gt;L:#NODE_ID#)
+					(&gt;H:#NODE_ID#_INC)
+				</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>
+					(L:#NODE_ID#) #STEP# - 0 max (&gt;L:#NODE_ID#)
+					(&gt;H:#NODE_ID#_DEC)
+				</ANTICLOCKWISE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+				<COUNT>50</COUNT>
+				<THRESHOLD_MOUSE>0.005</THRESHOLD_MOUSE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_PNEU_OFF_SWITCHLIGHT">
+		<DefaultTemplateParameters>
+			<NODE_ID>SWITCH_L_PACK</NODE_ID>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<SEQ1_EMISSIVE_CODE>(L:#NODE_ID#)</SEQ1_EMISSIVE_CODE>
+			<TT_VALUE>
+				(L:#NODE_ID#) 1 ==
+					if{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.ACTION.1) }
+					els{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.ACTION.0) }
+			</TT_VALUE>
+			<WWISE_EVENT_1>overhead_bleed_push_button_forward</WWISE_EVENT_1>
+			<WWISE_EVENT_2>overhead_bleed_push_button_backward</WWISE_EVENT_2>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_PNEU_ON_SWITCHLIGHT">
+		<DefaultTemplateParameters>
+			<NODE_ID>SWITCH_AIR_RAM</NODE_ID>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<SEQ1_EMISSIVE_CODE>(L:#NODE_ID#)</SEQ1_EMISSIVE_CODE>
+			<TT_VALUE>
+				(L:#NODE_ID#) 1 ==
+					if{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.ACTION.1) }
+					els{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.ACTION.0) }
+			</TT_VALUE>
+			<WWISE_EVENT_1>overhead_bleed_push_button_forward</WWISE_EVENT_1>
+			<WWISE_EVENT_2>overhead_bleed_push_button_backward</WWISE_EVENT_2>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_PNEUMATICS">
+		<Component ID="BLEED_ENG">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_L_ENG_BLEED</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TT_VALUE>
+					(L:KNOB_L_ENG_BLEED) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_L_ENG_BLEED.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_L_ENG_BLEED.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_L_ENG_BLEED.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_L_ENG_BLEED</H_EVENT>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_R_ENG_BLEED</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TT_VALUE>
+					(L:KNOB_R_ENG_BLEED) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_R_ENG_BLEED.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_R_ENG_BLEED.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_R_ENG_BLEED.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_R_ENG_BLEED</H_EVENT>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="BLEED_XBLEED">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_XBLEED_MODE</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TT_VALUE>
+					(L:KNOB_XBLEED_MODE) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_XBLEED_MODE.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_XBLEED_MODE.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_XBLEED_MODE.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_XBLEED_MODE</H_EVENT>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+				<WWISE_EVENT_1>bleed_med_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>bleed_med_knob</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="PACKS">
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_L_PACK</NODE_ID>
+				<H_EVENT>SWITCH_L_PACK</H_EVENT>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_L_PACK_FAIL)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:SWITCH_L_PACK)</SEQ2_EMISSIVE_CODE>
+				<TT_VALUE>
+					(L:SWITCH_L_PACK) 1 ==
+						if{ (R:1:GLOBAL.TOOLTIPS.SWITCH_L_PACK.ACTION.1) }
+						els{ (R:1:GLOBAL.TOOLTIPS.SWITCH_L_PACK.ACTION.0) }
+				</TT_VALUE>
+				<WWISE_EVENT_1>overhead_bleed_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_bleed_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_R_PACK</NODE_ID>
+				<H_EVENT>SWITCH_R_PACK</H_EVENT>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_R_PACK_FAIL)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:SWITCH_R_PACK)</SEQ2_EMISSIVE_CODE>
+				<TT_VALUE>
+					(L:SWITCH_R_PACK) 1 ==
+						if{ (R:1:GLOBAL.TOOLTIPS.SWITCH_R_PACK.ACTION.1) }
+						els{ (R:1:GLOBAL.TOOLTIPS.SWITCH_R_PACK.ACTION.0) }
+				</TT_VALUE>
+				<WWISE_EVENT_1>overhead_bleed_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_bleed_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_X_STATES_KNOB_H_EVENT">
+				<NODE_ID>KNOB_PACK_CTRL</NODE_ID>
+				<ANIM_NAME>KNOB_PACK_CTRL</ANIM_NAME>
+				<NUM_STATES>4</NUM_STATES>
+				<IS_LOOPING>True</IS_LOOPING>
+				<STR_STATE_0>NORM</STR_STATE_0>
+				<STR_STATE_1>LO</STR_STATE_1>
+				<STR_STATE_2>HIGH</STR_STATE_2>
+				<STR_STATE_3>MAN</STR_STATE_3>
+				<SET_STATE_0>0 (&gt;L:KNOB_PACK_CTRL) 1 (&gt;H:KNOB_PACK_CTRL)</SET_STATE_0>
+				<SET_STATE_1>1 (&gt;L:KNOB_PACK_CTRL) 1 (&gt;H:KNOB_PACK_CTRL)</SET_STATE_1>
+				<SET_STATE_2>2 (&gt;L:KNOB_PACK_CTRL) 1 (&gt;H:KNOB_PACK_CTRL)</SET_STATE_2>
+				<SET_STATE_3>3 (&gt;L:KNOB_PACK_CTRL) 1 (&gt;H:KNOB_PACK_CTRL)</SET_STATE_3>
+				<TT_VALUE>
+					(L:KNOB_PACK_CTRL) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PACK_CTRL.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PACK_CTRL.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PACK_CTRL.ACTION.2) quit }
+					l0 3 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_PACK_CTRL.ACTION.3) quit }
+				</TT_VALUE>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_3State_Springloaded_Switch_New">
+				<NODE_ID>TOGGLE_L_TEMP</NODE_ID>
+				<ANIM_NAME>TOGGLE_L_TEMP</ANIM_NAME>
+				<ANIM_SIMVAR>L:TOGGLE_L_TEMP</ANIM_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGGLE_L_TEMP.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGGLE_L_TEMP.ACTION</TT_DESCRIPTION>
+				<STR_STATE_0>COLD</STR_STATE_0>
+				<STR_STATE_1>CENTER</STR_STATE_1>
+				<STR_STATE_2>HOT</STR_STATE_2>
+				<TT_VALUE_0>GLOBAL.TOOLTIPS.TOGGLE_L_TEMP.0</TT_VALUE_0>
+				<TT_VALUE_1>GLOBAL.TOOLTIPS.TOGGLE_L_TEMP.1</TT_VALUE_1>
+				<TT_VALUE_2>GLOBAL.TOOLTIPS.TOGGLE_L_TEMP.2</TT_VALUE_2>
+				<CODE_POS_0>(&gt;H:TOGGLE_L_TEMP_0)</CODE_POS_0>
+				<CODE_POS_1>(&gt;H:TOGGLE_L_TEMP_1)</CODE_POS_1>
+				<CODE_POS_2>(&gt;H:TOGGLE_L_TEMP_2)</CODE_POS_2>
+				<WWISE_EVENT>overhead_bleed_temperature_small_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_3State_Springloaded_Switch_New">
+				<NODE_ID>TOGGLE_R_TEMP</NODE_ID>
+				<ANIM_NAME>TOGGLE_R_TEMP</ANIM_NAME>
+				<ANIM_SIMVAR>L:TOGGLE_R_TEMP</ANIM_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGGLE_R_TEMP.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGGLE_R_TEMP.ACTION</TT_DESCRIPTION>
+				<STR_STATE_0>COLD</STR_STATE_0>
+				<STR_STATE_1>CENTER</STR_STATE_1>
+				<STR_STATE_2>HOT</STR_STATE_2>
+				<TT_VALUE_0>GLOBAL.TOOLTIPS.TOGGLE_R_TEMP.0</TT_VALUE_0>
+				<TT_VALUE_1>GLOBAL.TOOLTIPS.TOGGLE_R_TEMP.1</TT_VALUE_1>
+				<TT_VALUE_2>GLOBAL.TOOLTIPS.TOGGLE_R_TEMP.2</TT_VALUE_2>
+				<CODE_POS_0>(&gt;H:TOGGLE_R_TEMP_0)</CODE_POS_0>
+				<CODE_POS_1>(&gt;H:TOGGLE_R_TEMP_1)</CODE_POS_1>
+				<CODE_POS_2>(&gt;H:TOGGLE_R_TEMP_2)</CODE_POS_2>
+				<WWISE_EVENT>overhead_bleed_temperature_small_switch</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="ECS_TEMP">
+			<UseTemplate Name="G6000_PNEU_TEMP_KNOB">
+				<NODE_ID>KNOB_COCKPIT_TEMP</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_PNEU_TEMP_KNOB">
+				<NODE_ID>KNOB_FWD_TEMP</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_PNEU_TEMP_KNOB">
+				<NODE_ID>KNOB_AFT_TEMP</NODE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="ECS_TRIM_RECIRC">
+			<UseTemplate Name="G6000_PNEU_OFF_SWITCHLIGHT">
+				<NODE_ID>SWITCH_AIR_TRM</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_PNEU_OFF_SWITCHLIGHT">
+				<NODE_ID>SWITCH_AIR_RECIRC</NODE_ID>
+				<WWISE_EVENT_1>overhead_bleed_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_bleed_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="ECS_RAM_AUX">
+			<UseTemplate Name="INI_2STATE_SWITCH_GUARDED_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_AIR_RAM</NODE_ID>
+				<NODE_ID_GUARD>GUARD_AIR_RAM</NODE_ID_GUARD>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_AIR_RAM)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>ovhd_small_button_cover_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ovhd_small_button_cover_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_GUARDED_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_AUX_PRESS</NODE_ID>
+				<NODE_ID_GUARD>GUARD_AUX_PRESS</NODE_ID_GUARD>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_AUX_PRESS)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>ovhd_small_button_cover_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ovhd_small_button_cover_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="PRESS_MODE">
+			<UseTemplate Name="G6000_PNEU_ON_SWITCHLIGHT">
+				<NODE_ID>SWITCH_PRESS_MAN</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_3State_Springloaded_Switch_New">
+				<NODE_ID>TOGGLE_PRESS_MAN_ALT</NODE_ID>
+				<ANIM_NAME>TOGGLE_PRESS_MAN_ALT</ANIM_NAME>
+				<ANIM_SIMVAR>L:TOGGLE_PRESS_MAN_ALT</ANIM_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGGLE_PRESS_MAN_ALT.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGGLE_PRESS_MAN_ALT.ACTION</TT_DESCRIPTION>
+				<STR_STATE_0>UP</STR_STATE_0>
+				<STR_STATE_1>CENTER</STR_STATE_1>
+				<STR_STATE_2>DN</STR_STATE_2>
+				<TT_VALUE_0>GLOBAL.TOOLTIPS.TOGGLE_PRESS_MAN_ALT.0</TT_VALUE_0>
+				<TT_VALUE_1>GLOBAL.TOOLTIPS.TOGGLE_PRESS_MAN_ALT.1</TT_VALUE_1>
+				<TT_VALUE_2>GLOBAL.TOOLTIPS.TOGGLE_PRESS_MAN_ALT.2</TT_VALUE_2>
+				<CODE_POS_0>(&gt;H:TOGGLE_PRESS_MAN_ALT_0)</CODE_POS_0>
+				<CODE_POS_1>(&gt;H:TOGGLE_PRESS_MAN_ALT_1)</CODE_POS_1>
+				<CODE_POS_2>(&gt;H:TOGGLE_PRESS_MAN_ALT_2)</CODE_POS_2>
+				<WWISE_EVENT>overhead_pressurization_small_switch_on</WWISE_EVENT>
+				<WWISE_EVENT_1>overhead_pressurization_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_pressurization_small_switch_on</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_PRESS_RATE</NODE_ID>
+				<H_EVENT>TOGGLE_PRESS_RATE</H_EVENT>
+				<TT_VALUE>
+					(L:TOGGLE_PRESS_RATE) 1 ==
+						if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PRESS_RATE.ACTION.1) }
+						els{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_PRESS_RATE.ACTION.0) }
+				</TT_VALUE>
+				<WWISE_EVENT_1>overhead_pressurization_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_pressurization_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="PRESS_LDG_ELEV">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_LDG_ELEV_MAN</NODE_ID>
+				<H_EVENT>TOGGLE_LDG_ELEV_MAN</H_EVENT>
+				<TT_VALUE>
+					(L:TOGGLE_LDG_ELEV_MAN) 1 ==
+						if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_MAN.ACTION.1) }
+						els{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_MAN.ACTION.0) }
+				</TT_VALUE>
+				<WWISE_EVENT_1>overhead_pressurization_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_pressurization_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_3State_Springloaded_Switch_New">
+				<NODE_ID>TOGGLE_LDG_ELEV_UP</NODE_ID>
+				<ANIM_NAME>TOGGLE_LDG_ELEV_UP</ANIM_NAME>
+				<ANIM_SIMVAR>L:TOGGLE_LDG_ELEV_UP</ANIM_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_UP.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_UP.ACTION</TT_DESCRIPTION>
+				<STR_STATE_0>UP</STR_STATE_0>
+				<STR_STATE_1>CENTER</STR_STATE_1>
+				<STR_STATE_2>DN</STR_STATE_2>
+				<TT_VALUE_0>GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_UP.0</TT_VALUE_0>
+				<TT_VALUE_1>GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_UP.1</TT_VALUE_1>
+				<TT_VALUE_2>GLOBAL.TOOLTIPS.TOGGLE_LDG_ELEV_UP.2</TT_VALUE_2>
+				<CODE_POS_0>(&gt;H:TOGGLE_LDG_ELEV_UP_0)</CODE_POS_0>
+				<CODE_POS_1>(&gt;H:TOGGLE_LDG_ELEV_UP_1)</CODE_POS_1>
+				<CODE_POS_2>(&gt;H:TOGGLE_LDG_ELEV_UP_2)</CODE_POS_2>
+				<WWISE_EVENT>overhead_pressurization_small_switch_on</WWISE_EVENT>
+				<WWISE_EVENT_1>overhead_pressurization_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>overhead_pressurization_small_switch_on</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="PRESS_OFV">
+			<UseTemplate Name="G6000_PNEU_ON_SWITCHLIGHT">
+				<NODE_ID>SWITCH_OUTFLOW_VLV_1</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_PNEU_ON_SWITCHLIGHT">
+				<NODE_ID>SWITCH_OUTFLOW_VLV_2</NODE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="PRESS_EMER_DITCH">
+			<UseTemplate Name="G6000_PNEU_ON_SWITCHLIGHT">
+				<NODE_ID>SWITCH_EMER_DEPRESS</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_GUARDED_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_DITCHING</NODE_ID>
+				<NODE_ID_GUARD>SWITCH_EMER_DEPRESS_GUARD</NODE_ID_GUARD>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_DITCHING)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>ovhd_small_button_cover_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>ovhd_small_button_cover_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

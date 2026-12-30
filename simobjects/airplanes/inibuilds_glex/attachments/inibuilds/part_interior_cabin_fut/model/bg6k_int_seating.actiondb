@@ -1,0 +1,334 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\Part_Interior_Cabin_fut">
+		<Action Name="COMMON_CAB_SEAT_A_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_3_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_3_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_3_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_3_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_3_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_3_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_3_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_3_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_3_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_4_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_4_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_4_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_4_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_4_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_4_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_4_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_4_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_4_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_5_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_5_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_5_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_5_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_5_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_5_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_5_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_5_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_5_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_6_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_6_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_6_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_6_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_6_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_6_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_6_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_6_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_6_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_7_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_7_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_7_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_7_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_7_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_7_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_A_7_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_A_7_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_A_7_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_3_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_3_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_3_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_3_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_3_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_3_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_3_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_3_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_3_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_4_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_4_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_4_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_4_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_4_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_4_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_SEAT_B_4_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_SEAT_B_4_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_SEAT_B_4_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

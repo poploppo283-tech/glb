@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UpdateFrequencyPresetList>
+	<!-- Only passenger-door pose components use this preset. The nonzero maximum
+	     avoids equal interpolation bounds while reaching full cadence for visible models. -->
+	<UpdateFrequencyPreset>
+		<Name>GLEX_PaxDoor_FullRate</Name>
+		<SizeOnScreenForMaxUpdateFrequency>0.000001</SizeOnScreenForMaxUpdateFrequency>
+		<SizeOnScreenForMinUpdateFrequency>0</SizeOnScreenForMinUpdateFrequency>
+		<SizeOnScreenToStopUpdate>0</SizeOnScreenToStopUpdate>
+	</UpdateFrequencyPreset>
+</UpdateFrequencyPresetList>

@@ -1,0 +1,2644 @@
+.hud-gauge {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: transparent;
+  color: var(--hud-phosphor, #40ff00);
+  pointer-events: none;
+}
+.hud-gauge__surface {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  visibility: hidden;
+}
+.hud-gauge__surface--projecting {
+  visibility: visible;
+}
+.hud-gauge__waterline {
+  display: none;
+}
+.hud-gauge__align {
+  position: absolute;
+  top: var(--hud-boresight-y, 50%);
+  left: 50%;
+  margin-top: 48px;
+  margin-left: -90px;
+  width: 180px;
+  text-align: center;
+  font-family: var(--hud-font);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: currentColor;
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-0 .hud-gauge__align {
+  text-shadow: none;
+}
+.hud-gauge--halo-25 .hud-gauge__align {
+  text-shadow: 0.25px 0 0 var(--hud-halo, #000), -0.25px 0 0 var(--hud-halo, #000), 0 0.25px 0 var(--hud-halo, #000), 0 -0.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-50 .hud-gauge__align {
+  text-shadow: 0.5px 0 0 var(--hud-halo, #000), -0.5px 0 0 var(--hud-halo, #000), 0 0.5px 0 var(--hud-halo, #000), 0 -0.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-75 .hud-gauge__align {
+  text-shadow: 0.75px 0 0 var(--hud-halo, #000), -0.75px 0 0 var(--hud-halo, #000), 0 0.75px 0 var(--hud-halo, #000), 0 -0.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-100 .hud-gauge__align {
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-125 .hud-gauge__align {
+  text-shadow: 1.25px 0 0 var(--hud-halo, #000), -1.25px 0 0 var(--hud-halo, #000), 0 1.25px 0 var(--hud-halo, #000), 0 -1.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-150 .hud-gauge__align {
+  text-shadow: 1.5px 0 0 var(--hud-halo, #000), -1.5px 0 0 var(--hud-halo, #000), 0 1.5px 0 var(--hud-halo, #000), 0 -1.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-175 .hud-gauge__align {
+  text-shadow: 1.75px 0 0 var(--hud-halo, #000), -1.75px 0 0 var(--hud-halo, #000), 0 1.75px 0 var(--hud-halo, #000), 0 -1.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-200 .hud-gauge__align {
+  text-shadow: 2px 0 0 var(--hud-halo, #000), -2px 0 0 var(--hud-halo, #000), 0 2px 0 var(--hud-halo, #000), 0 -2px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-225 .hud-gauge__align {
+  text-shadow: 2.25px 0 0 var(--hud-halo, #000), -2.25px 0 0 var(--hud-halo, #000), 0 2.25px 0 var(--hud-halo, #000), 0 -2.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-250 .hud-gauge__align {
+  text-shadow: 2.5px 0 0 var(--hud-halo, #000), -2.5px 0 0 var(--hud-halo, #000), 0 2.5px 0 var(--hud-halo, #000), 0 -2.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-275 .hud-gauge__align {
+  text-shadow: 2.75px 0 0 var(--hud-halo, #000), -2.75px 0 0 var(--hud-halo, #000), 0 2.75px 0 var(--hud-halo, #000), 0 -2.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-300 .hud-gauge__align {
+  text-shadow: 3px 0 0 var(--hud-halo, #000), -3px 0 0 var(--hud-halo, #000), 0 3px 0 var(--hud-halo, #000), 0 -3px 0 var(--hud-halo, #000);
+}
+.hud-gauge__align {
+  visibility: hidden;
+  z-index: 14;
+}
+.hud-gauge__align--visible {
+  visibility: visible;
+}.hud-svs-window {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hud-svs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  transform-origin: 50% 50%;
+}
+.hud-svs__tint {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.hud-svs__horizon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}.hud-attitude {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 4;
+}
+.hud-attitude .hud-attitude-overlay {
+  z-index: 1;
+}
+.hud-attitude__waterline {
+  position: absolute;
+  top: var(--hud-boresight-y, 50%);
+  left: 50%;
+  margin-top: -18px;
+  margin-left: -60px;
+  display: block;
+  z-index: 3;
+  color: var(--hud-phosphor, #40ff00);
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-attitude__waterline {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-attitude__waterline {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-attitude__waterline {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-attitude__waterline {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-attitude__waterline {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-attitude__waterline {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-attitude__waterline {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-attitude__waterline {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-attitude__waterline {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-attitude__waterline {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-attitude__waterline {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-attitude__waterline {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-attitude__waterline {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}
+.hud-attitude__waterline path {
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.hud-attitude__horizon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  pointer-events: none;
+  z-index: 5;
+}
+.hud-attitude .fpv-cage {
+  position: absolute;
+  top: var(--hud-boresight-y, 50%);
+  left: 50%;
+  margin-top: -1.6rem;
+  margin-left: -2.5rem;
+  width: 5rem;
+  height: auto;
+  transform: none;
+  z-index: 6;
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-attitude .fpv-cage {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-attitude .fpv-cage {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-attitude .fpv-cage {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-attitude .fpv-cage {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-attitude .fpv-cage {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-attitude .fpv-cage {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-attitude .fpv-cage {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-attitude .fpv-cage {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-attitude .fpv-cage {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-attitude .fpv-cage {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-attitude .fpv-cage {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-attitude .fpv-cage {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-attitude .fpv-cage {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}
+.hud-attitude .flight-path-marker {
+  z-index: 8;
+}
+.hud-attitude .flight-path-marker__body {
+  width: 9.5rem;
+}
+.hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-0 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-25 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-50 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-75 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-100 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-125 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-150 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-175 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-200 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-225 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-250 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-275 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-attitude .flight-path-marker .icon-bird-hud,
+.hud-gauge--halo-300 .hud-attitude .flight-path-marker .icon-chevron {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}
+.hud-attitude .flight-path-marker .icon-bird-hud--knockout {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.hud-attitude .flight-path-marker .icon-chevron path {
+  stroke: var(--hud-phosphor, #40ff00) !important;
+  stroke-width: 1.5px;
+}.hud-fma {
+  position: absolute;
+  top: var(--hud-fma-top, 203px);
+  left: 50%;
+  width: 0;
+  pointer-events: none;
+  z-index: 7;
+  color: var(--hud-phosphor, #40ff00);
+  font-family: var(--hud-font);
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-0 .hud-fma {
+  text-shadow: none;
+}
+.hud-gauge--halo-25 .hud-fma {
+  text-shadow: 0.25px 0 0 var(--hud-halo, #000), -0.25px 0 0 var(--hud-halo, #000), 0 0.25px 0 var(--hud-halo, #000), 0 -0.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-50 .hud-fma {
+  text-shadow: 0.5px 0 0 var(--hud-halo, #000), -0.5px 0 0 var(--hud-halo, #000), 0 0.5px 0 var(--hud-halo, #000), 0 -0.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-75 .hud-fma {
+  text-shadow: 0.75px 0 0 var(--hud-halo, #000), -0.75px 0 0 var(--hud-halo, #000), 0 0.75px 0 var(--hud-halo, #000), 0 -0.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-100 .hud-fma {
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-125 .hud-fma {
+  text-shadow: 1.25px 0 0 var(--hud-halo, #000), -1.25px 0 0 var(--hud-halo, #000), 0 1.25px 0 var(--hud-halo, #000), 0 -1.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-150 .hud-fma {
+  text-shadow: 1.5px 0 0 var(--hud-halo, #000), -1.5px 0 0 var(--hud-halo, #000), 0 1.5px 0 var(--hud-halo, #000), 0 -1.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-175 .hud-fma {
+  text-shadow: 1.75px 0 0 var(--hud-halo, #000), -1.75px 0 0 var(--hud-halo, #000), 0 1.75px 0 var(--hud-halo, #000), 0 -1.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-200 .hud-fma {
+  text-shadow: 2px 0 0 var(--hud-halo, #000), -2px 0 0 var(--hud-halo, #000), 0 2px 0 var(--hud-halo, #000), 0 -2px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-225 .hud-fma {
+  text-shadow: 2.25px 0 0 var(--hud-halo, #000), -2.25px 0 0 var(--hud-halo, #000), 0 2.25px 0 var(--hud-halo, #000), 0 -2.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-250 .hud-fma {
+  text-shadow: 2.5px 0 0 var(--hud-halo, #000), -2.5px 0 0 var(--hud-halo, #000), 0 2.5px 0 var(--hud-halo, #000), 0 -2.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-275 .hud-fma {
+  text-shadow: 2.75px 0 0 var(--hud-halo, #000), -2.75px 0 0 var(--hud-halo, #000), 0 2.75px 0 var(--hud-halo, #000), 0 -2.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-300 .hud-fma {
+  text-shadow: 3px 0 0 var(--hud-halo, #000), -3px 0 0 var(--hud-halo, #000), 0 3px 0 var(--hud-halo, #000), 0 -3px 0 var(--hud-halo, #000);
+}
+.hud-fma__col {
+  position: absolute;
+  top: 0;
+  width: 180px;
+  margin-left: -90px;
+  text-align: center;
+  white-space: nowrap;
+}
+.hud-fma__col--at {
+  left: -400px;
+}
+.hud-fma__col--appr {
+  left: -330px;
+  margin-left: 0;
+  text-align: left;
+}
+.hud-fma__col--lat {
+  left: -165px;
+}
+.hud-fma__col--centre {
+  left: 0;
+  width: 80px;
+  margin-left: -40px;
+}
+.hud-fma__col--vert {
+  left: 190px;
+}
+.hud-fma__status {
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  min-height: 22px;
+}
+.hud-fma__arrow {
+  display: block;
+  margin: 16px auto 2px;
+}
+.hud-fma__arrow-halo {
+  fill: none;
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-fma__arrow-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-fma__arrow-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-fma__arrow-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-fma__arrow-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-fma__arrow-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-fma__arrow-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-fma__arrow-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-fma__arrow-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-fma__arrow-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-fma__arrow-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-fma__arrow-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-fma__arrow-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-fma__arrow-halo {
+  stroke-width: 8px;
+}
+.hud-fma__arrow-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.hud-fma__active {
+  font-size: 26px;
+  letter-spacing: 0.06em;
+  min-height: 30px;
+}
+.hud-fma__active--off {
+  visibility: hidden;
+}
+.hud-fma__value {
+  margin-left: 0.5em;
+}
+.hud-fma__armed {
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+  min-height: 24px;
+}.hud-attitude-overlay-layers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hud-attitude-overlay-mask {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hud-attitude-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: visible;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-attitude-overlay .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-0 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-25 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-50 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-75 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-100 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-125 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-150 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-175 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-200 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-225 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-250 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-275 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-300 .hud-attitude-overlay .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-attitude-overlay .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-attitude-overlay .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-attitude-overlay .hud-fill-halo {
+  fill: var(--hud-halo, #000);
+}
+.hud-attitude-overlay .hud-fill {
+  fill: currentColor;
+}
+.hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 3.75px;
+}
+.hud-gauge--halo-0 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 1.75px;
+}
+.hud-gauge--halo-25 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 2.25px;
+}
+.hud-gauge--halo-50 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 2.75px;
+}
+.hud-gauge--halo-75 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 3.25px;
+}
+.hud-gauge--halo-100 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 3.75px;
+}
+.hud-gauge--halo-125 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 4.25px;
+}
+.hud-gauge--halo-150 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 4.75px;
+}
+.hud-gauge--halo-175 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 5.25px;
+}
+.hud-gauge--halo-200 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 5.75px;
+}
+.hud-gauge--halo-225 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 6.25px;
+}
+.hud-gauge--halo-250 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 6.75px;
+}
+.hud-gauge--halo-275 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 7.25px;
+}
+.hud-gauge--halo-300 .hud-attitude-overlay__horizon .hud-stroke-halo {
+  stroke-width: 7.75px;
+}
+.hud-attitude-overlay__horizon .hud-stroke {
+  stroke-width: 1.75;
+}
+.hud-attitude-overlay__horizon--segmented > .hud-stroke, .hud-attitude-overlay__horizon--segmented > .hud-stroke-halo {
+  stroke-dasharray: 10 8;
+}
+.hud-attitude-overlay__pitch--below .hud-stroke, .hud-attitude-overlay__pitch--below .hud-stroke-halo {
+  stroke-dasharray: 24 14;
+}
+.hud-attitude-overlay__pitch-label, .hud-attitude-overlay__hdg-label {
+  fill: currentColor;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-0 .hud-attitude-overlay__hdg-label {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-25 .hud-attitude-overlay__hdg-label {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-50 .hud-attitude-overlay__hdg-label {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-75 .hud-attitude-overlay__hdg-label {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-100 .hud-attitude-overlay__hdg-label {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-125 .hud-attitude-overlay__hdg-label {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-150 .hud-attitude-overlay__hdg-label {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-175 .hud-attitude-overlay__hdg-label {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-200 .hud-attitude-overlay__hdg-label {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-225 .hud-attitude-overlay__hdg-label {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-250 .hud-attitude-overlay__hdg-label {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-275 .hud-attitude-overlay__hdg-label {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-attitude-overlay__pitch-label, .hud-gauge--halo-300 .hud-attitude-overlay__hdg-label {
+  stroke-width: 6px;
+}
+.hud-attitude-overlay__pitch-label, .hud-attitude-overlay__hdg-label {
+  font-family: var(--hud-font);
+  font-size: 18px;
+  font-weight: 400;
+}
+.hud-attitude-overlay__pitch-label {
+  font-size: 16px;
+}
+.hud-attitude-overlay__hdg-label {
+  font-size: 16px;
+  dominant-baseline: auto;
+}
+.hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-attitude-overlay__roll-scale .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-attitude-overlay__roll-scale .hud-stroke {
+  stroke-width: 2;
+}
+.hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 3.25px;
+}
+.hud-gauge--halo-0 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 1.25px;
+}
+.hud-gauge--halo-25 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 1.75px;
+}
+.hud-gauge--halo-50 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 2.25px;
+}
+.hud-gauge--halo-75 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 2.75px;
+}
+.hud-gauge--halo-100 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 3.25px;
+}
+.hud-gauge--halo-125 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 3.75px;
+}
+.hud-gauge--halo-150 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 4.25px;
+}
+.hud-gauge--halo-175 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 4.75px;
+}
+.hud-gauge--halo-200 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 5.25px;
+}
+.hud-gauge--halo-225 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 5.75px;
+}
+.hud-gauge--halo-250 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 6.25px;
+}
+.hud-gauge--halo-275 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 6.75px;
+}
+.hud-gauge--halo-300 .hud-attitude-overlay__hdg-scale .hud-stroke-halo {
+  stroke-width: 7.25px;
+}
+.hud-attitude-overlay__hdg-scale .hud-stroke {
+  stroke-width: 1.25;
+}
+.hud-attitude-overlay--ground .hud-attitude-overlay__pitch--neg, .hud-attitude-overlay--fpr .hud-attitude-overlay__pitch--m5 {
+  display: none;
+}
+.hud-attitude-overlay__fpr .hud-stroke, .hud-attitude-overlay__fpr .hud-stroke-halo {
+  stroke-dasharray: 24 16;
+  stroke-dashoffset: 12;
+}
+.hud-attitude-overlay__course-arrow--parked .hud-stroke, .hud-attitude-overlay__course-arrow--parked .hud-stroke-halo {
+  stroke-dasharray: 4 3;
+}.hud-guidance {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 12;
+}
+.hud-guidance .flight-director-cue,
+.hud-guidance .takeoff-ref-box {
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-guidance .flight-director-cue.hidden,
+.hud-guidance .takeoff-ref-box.hidden {
+  visibility: hidden;
+}
+.hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-guidance .takeoff-ref-box svg {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-guidance .takeoff-ref-box svg {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}
+.hud-guidance .flight-director-cue svg {
+  width: 2.1rem;
+  overflow: visible;
+}
+.hud-guidance .flight-director-cue svg circle:first-child {
+  fill: var(--hud-halo, #000);
+  stroke: var(--hud-halo, #000);
+  stroke-width: 7.4142857143px;
+}
+.hud-gauge--halo-0 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 5.9857142857px;
+}
+.hud-gauge--halo-25 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 6.3428571429px;
+}
+.hud-gauge--halo-50 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 6.7px;
+}
+.hud-gauge--halo-75 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 7.0571428571px;
+}
+.hud-gauge--halo-100 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 7.4142857143px;
+}
+.hud-gauge--halo-125 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 7.7714285714px;
+}
+.hud-gauge--halo-150 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 8.1285714286px;
+}
+.hud-gauge--halo-175 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 8.4857142857px;
+}
+.hud-gauge--halo-200 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 8.8428571429px;
+}
+.hud-gauge--halo-225 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 9.2px;
+}
+.hud-gauge--halo-250 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 9.5571428571px;
+}
+.hud-gauge--halo-275 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 9.9142857143px;
+}
+.hud-gauge--halo-300 .hud-guidance .flight-director-cue svg circle:first-child {
+  stroke-width: 10.2714285714px;
+}
+.hud-guidance .flight-director-cue svg circle:last-child {
+  stroke-width: 1.7;
+}
+.hud-guidance__to-box {
+  position: absolute;
+  left: 50%;
+  top: var(--hud-boresight-y, 50%);
+  margin-left: 0;
+  margin-top: 0;
+  transform: translate(-50%, -50%);
+}
+.hud-guidance__to-box .takeoff-ref-box svg {
+  width: 9.71rem;
+}
+.hud-guidance__cue {
+  position: absolute;
+  left: 0;
+  top: 0;
+}.hud-situation {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 7;
+  color: var(--hud-phosphor, #40ff00);
+  font-family: var(--hud-font);
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-0 .hud-situation {
+  text-shadow: none;
+}
+.hud-gauge--halo-25 .hud-situation {
+  text-shadow: 0.25px 0 0 var(--hud-halo, #000), -0.25px 0 0 var(--hud-halo, #000), 0 0.25px 0 var(--hud-halo, #000), 0 -0.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-50 .hud-situation {
+  text-shadow: 0.5px 0 0 var(--hud-halo, #000), -0.5px 0 0 var(--hud-halo, #000), 0 0.5px 0 var(--hud-halo, #000), 0 -0.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-75 .hud-situation {
+  text-shadow: 0.75px 0 0 var(--hud-halo, #000), -0.75px 0 0 var(--hud-halo, #000), 0 0.75px 0 var(--hud-halo, #000), 0 -0.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-100 .hud-situation {
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-125 .hud-situation {
+  text-shadow: 1.25px 0 0 var(--hud-halo, #000), -1.25px 0 0 var(--hud-halo, #000), 0 1.25px 0 var(--hud-halo, #000), 0 -1.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-150 .hud-situation {
+  text-shadow: 1.5px 0 0 var(--hud-halo, #000), -1.5px 0 0 var(--hud-halo, #000), 0 1.5px 0 var(--hud-halo, #000), 0 -1.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-175 .hud-situation {
+  text-shadow: 1.75px 0 0 var(--hud-halo, #000), -1.75px 0 0 var(--hud-halo, #000), 0 1.75px 0 var(--hud-halo, #000), 0 -1.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-200 .hud-situation {
+  text-shadow: 2px 0 0 var(--hud-halo, #000), -2px 0 0 var(--hud-halo, #000), 0 2px 0 var(--hud-halo, #000), 0 -2px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-225 .hud-situation {
+  text-shadow: 2.25px 0 0 var(--hud-halo, #000), -2.25px 0 0 var(--hud-halo, #000), 0 2.25px 0 var(--hud-halo, #000), 0 -2.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-250 .hud-situation {
+  text-shadow: 2.5px 0 0 var(--hud-halo, #000), -2.5px 0 0 var(--hud-halo, #000), 0 2.5px 0 var(--hud-halo, #000), 0 -2.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-275 .hud-situation {
+  text-shadow: 2.75px 0 0 var(--hud-halo, #000), -2.75px 0 0 var(--hud-halo, #000), 0 2.75px 0 var(--hud-halo, #000), 0 -2.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-300 .hud-situation {
+  text-shadow: 3px 0 0 var(--hud-halo, #000), -3px 0 0 var(--hud-halo, #000), 0 3px 0 var(--hud-halo, #000), 0 -3px 0 var(--hud-halo, #000);
+}
+.hud-situation__ra {
+  position: absolute;
+  left: 50%;
+  margin-left: -50px;
+  width: 100px;
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  opacity: 0;
+}
+.hud-situation__ra--visible {
+  opacity: 1;
+}
+.hud-situation__gs {
+  position: absolute;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.hud-situation__wind {
+  position: absolute;
+  overflow: visible;
+}
+.hud-situation__wind .hidden {
+  visibility: hidden;
+}
+.hud-situation__wind .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-situation__wind .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-situation__wind .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-situation__wind .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-situation__wind-speed {
+  fill: currentColor;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-situation__wind-speed {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-situation__wind-speed {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-situation__wind-speed {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-situation__wind-speed {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-situation__wind-speed {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-situation__wind-speed {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-situation__wind-speed {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-situation__wind-speed {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-situation__wind-speed {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-situation__wind-speed {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-situation__wind-speed {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-situation__wind-speed {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-situation__wind-speed {
+  stroke-width: 6px;
+}
+.hud-situation__wind-speed {
+  font-family: var(--hud-font);
+  font-size: 20px;
+  text-anchor: middle;
+}.hud-speed-tape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: visible;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-speed-tape .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-speed-tape .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-speed-tape .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-speed-tape .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-speed-tape__checker {
+  fill: currentColor;
+  stroke: none;
+}
+.hud-speed-tape .hidden {
+  visibility: hidden;
+}
+.hud-speed-tape__label, .hud-speed-tape__readout, .hud-speed-tape__selected, .hud-speed-tape__standby, .hud-speed-tape__equivalent {
+  fill: currentColor;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-speed-tape__label, .hud-gauge--halo-0 .hud-speed-tape__readout, .hud-gauge--halo-0 .hud-speed-tape__selected, .hud-gauge--halo-0 .hud-speed-tape__standby, .hud-gauge--halo-0 .hud-speed-tape__equivalent {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-speed-tape__label, .hud-gauge--halo-25 .hud-speed-tape__readout, .hud-gauge--halo-25 .hud-speed-tape__selected, .hud-gauge--halo-25 .hud-speed-tape__standby, .hud-gauge--halo-25 .hud-speed-tape__equivalent {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-speed-tape__label, .hud-gauge--halo-50 .hud-speed-tape__readout, .hud-gauge--halo-50 .hud-speed-tape__selected, .hud-gauge--halo-50 .hud-speed-tape__standby, .hud-gauge--halo-50 .hud-speed-tape__equivalent {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-speed-tape__label, .hud-gauge--halo-75 .hud-speed-tape__readout, .hud-gauge--halo-75 .hud-speed-tape__selected, .hud-gauge--halo-75 .hud-speed-tape__standby, .hud-gauge--halo-75 .hud-speed-tape__equivalent {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-speed-tape__label, .hud-gauge--halo-100 .hud-speed-tape__readout, .hud-gauge--halo-100 .hud-speed-tape__selected, .hud-gauge--halo-100 .hud-speed-tape__standby, .hud-gauge--halo-100 .hud-speed-tape__equivalent {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-speed-tape__label, .hud-gauge--halo-125 .hud-speed-tape__readout, .hud-gauge--halo-125 .hud-speed-tape__selected, .hud-gauge--halo-125 .hud-speed-tape__standby, .hud-gauge--halo-125 .hud-speed-tape__equivalent {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-speed-tape__label, .hud-gauge--halo-150 .hud-speed-tape__readout, .hud-gauge--halo-150 .hud-speed-tape__selected, .hud-gauge--halo-150 .hud-speed-tape__standby, .hud-gauge--halo-150 .hud-speed-tape__equivalent {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-speed-tape__label, .hud-gauge--halo-175 .hud-speed-tape__readout, .hud-gauge--halo-175 .hud-speed-tape__selected, .hud-gauge--halo-175 .hud-speed-tape__standby, .hud-gauge--halo-175 .hud-speed-tape__equivalent {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-speed-tape__label, .hud-gauge--halo-200 .hud-speed-tape__readout, .hud-gauge--halo-200 .hud-speed-tape__selected, .hud-gauge--halo-200 .hud-speed-tape__standby, .hud-gauge--halo-200 .hud-speed-tape__equivalent {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-speed-tape__label, .hud-gauge--halo-225 .hud-speed-tape__readout, .hud-gauge--halo-225 .hud-speed-tape__selected, .hud-gauge--halo-225 .hud-speed-tape__standby, .hud-gauge--halo-225 .hud-speed-tape__equivalent {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-speed-tape__label, .hud-gauge--halo-250 .hud-speed-tape__readout, .hud-gauge--halo-250 .hud-speed-tape__selected, .hud-gauge--halo-250 .hud-speed-tape__standby, .hud-gauge--halo-250 .hud-speed-tape__equivalent {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-speed-tape__label, .hud-gauge--halo-275 .hud-speed-tape__readout, .hud-gauge--halo-275 .hud-speed-tape__selected, .hud-gauge--halo-275 .hud-speed-tape__standby, .hud-gauge--halo-275 .hud-speed-tape__equivalent {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-speed-tape__label, .hud-gauge--halo-300 .hud-speed-tape__readout, .hud-gauge--halo-300 .hud-speed-tape__selected, .hud-gauge--halo-300 .hud-speed-tape__standby, .hud-gauge--halo-300 .hud-speed-tape__equivalent {
+  stroke-width: 6px;
+}
+.hud-speed-tape__label, .hud-speed-tape__readout, .hud-speed-tape__selected, .hud-speed-tape__standby, .hud-speed-tape__equivalent {
+  font-family: var(--hud-font);
+  font-weight: 400;
+  text-anchor: end;
+}
+.hud-speed-tape__label {
+  font-size: 20px;
+}
+.hud-speed-tape__readout {
+  font-size: 32px;
+}
+.hud-speed-tape__selected {
+  font-size: 20px;
+}
+.hud-speed-tape__standby {
+  font-size: 23px;
+}
+.hud-speed-tape__equivalent {
+  font-size: 22px;
+  text-anchor: start;
+}.hud-alt-tape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: visible;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-alt-tape .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-alt-tape .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-alt-tape .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-alt-tape .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-alt-tape__label, .hud-alt-tape__readout, .hud-alt-tape__selected, .hud-alt-tape__info {
+  fill: currentColor;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-alt-tape__label, .hud-gauge--halo-0 .hud-alt-tape__readout, .hud-gauge--halo-0 .hud-alt-tape__selected, .hud-gauge--halo-0 .hud-alt-tape__info {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-alt-tape__label, .hud-gauge--halo-25 .hud-alt-tape__readout, .hud-gauge--halo-25 .hud-alt-tape__selected, .hud-gauge--halo-25 .hud-alt-tape__info {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-alt-tape__label, .hud-gauge--halo-50 .hud-alt-tape__readout, .hud-gauge--halo-50 .hud-alt-tape__selected, .hud-gauge--halo-50 .hud-alt-tape__info {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-alt-tape__label, .hud-gauge--halo-75 .hud-alt-tape__readout, .hud-gauge--halo-75 .hud-alt-tape__selected, .hud-gauge--halo-75 .hud-alt-tape__info {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-alt-tape__label, .hud-gauge--halo-100 .hud-alt-tape__readout, .hud-gauge--halo-100 .hud-alt-tape__selected, .hud-gauge--halo-100 .hud-alt-tape__info {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-alt-tape__label, .hud-gauge--halo-125 .hud-alt-tape__readout, .hud-gauge--halo-125 .hud-alt-tape__selected, .hud-gauge--halo-125 .hud-alt-tape__info {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-alt-tape__label, .hud-gauge--halo-150 .hud-alt-tape__readout, .hud-gauge--halo-150 .hud-alt-tape__selected, .hud-gauge--halo-150 .hud-alt-tape__info {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-alt-tape__label, .hud-gauge--halo-175 .hud-alt-tape__readout, .hud-gauge--halo-175 .hud-alt-tape__selected, .hud-gauge--halo-175 .hud-alt-tape__info {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-alt-tape__label, .hud-gauge--halo-200 .hud-alt-tape__readout, .hud-gauge--halo-200 .hud-alt-tape__selected, .hud-gauge--halo-200 .hud-alt-tape__info {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-alt-tape__label, .hud-gauge--halo-225 .hud-alt-tape__readout, .hud-gauge--halo-225 .hud-alt-tape__selected, .hud-gauge--halo-225 .hud-alt-tape__info {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-alt-tape__label, .hud-gauge--halo-250 .hud-alt-tape__readout, .hud-gauge--halo-250 .hud-alt-tape__selected, .hud-gauge--halo-250 .hud-alt-tape__info {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-alt-tape__label, .hud-gauge--halo-275 .hud-alt-tape__readout, .hud-gauge--halo-275 .hud-alt-tape__selected, .hud-gauge--halo-275 .hud-alt-tape__info {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-alt-tape__label, .hud-gauge--halo-300 .hud-alt-tape__readout, .hud-gauge--halo-300 .hud-alt-tape__selected, .hud-gauge--halo-300 .hud-alt-tape__info {
+  stroke-width: 6px;
+}
+.hud-alt-tape__label, .hud-alt-tape__readout, .hud-alt-tape__selected, .hud-alt-tape__info {
+  font-family: var(--hud-font);
+  font-weight: 400;
+}
+.hud-alt-tape__label {
+  font-size: 20px;
+}
+.hud-alt-tape__readout {
+  font-size: 32px;
+  text-anchor: end;
+}
+.hud-alt-tape__selected {
+  font-size: 20px;
+  text-anchor: start;
+}
+.hud-alt-tape__small {
+  font-size: 20px;
+}
+.hud-alt-tape__info {
+  font-size: 22px;
+}
+.hud-alt-tape__vnav {
+  text-anchor: end;
+}
+.hud-alt-tape__svs {
+  font-size: 28px;
+}@charset "UTF-8";
+.hud-deviations {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+}
+.hud-deviations__lat, .hud-deviations__vert {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.hud-deviations__lat > .lateral-deviation-indicator,
+.hud-deviations__lat > .vertical-deviation-indicator, .hud-deviations__vert > .lateral-deviation-indicator,
+.hud-deviations__vert > .vertical-deviation-indicator {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.hud-deviations {
+}
+.hud-deviations__lat, .hud-deviations__vert {
+  transform: scale(1.25);
+}
+.hud-deviations .lateral-deviation-indicator {
+  padding: 0 14.9px;
+}
+.hud-deviations .lateral-deviation-indicator__dots {
+  height: 29.8px;
+  width: 210px;
+}
+.hud-deviations .lateral-deviation-indicator__dots .ldev-scale {
+  margin-top: -7.4px;
+}
+.hud-deviations .lateral-deviation-indicator__primary-mark .icon-diamond,
+.hud-deviations .lateral-deviation-indicator__primary-mark .icon-deviation-star, .hud-deviations .lateral-deviation-indicator__pointer.ldev-preview .icon-diamond,
+.hud-deviations .lateral-deviation-indicator__pointer.ldev-preview .icon-deviation-star {
+  height: 37.2px;
+  margin-top: 1.5px;
+}
+.hud-deviations .vertical-deviation-indicator {
+  padding: 14.9px 0;
+}
+.hud-deviations .vertical-deviation-indicator__dots {
+  width: 38.7px;
+}
+.hud-deviations .vertical-deviation-indicator__dots .dot-svg {
+  width: 44.6px;
+  margin-left: -3px;
+}
+.hud-deviations .vertical-deviation-indicator__pointer .icon-diamond {
+  width: 37.2px;
+  margin-top: -1.5px;
+}
+.hud-deviations .vertical-deviation-indicator__pointer .icon-deviation-star {
+  width: 37.2px;
+  margin-top: -3px;
+}
+.hud-deviations {
+}
+.hud-deviations .lateral-deviation-indicator,
+.hud-deviations .vertical-deviation-indicator {
+  background-color: transparent;
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-0 .hud-deviations .vertical-deviation-indicator {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-25 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-50 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-75 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-100 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-125 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-150 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-175 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-200 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-225 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-250 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-275 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-deviations .lateral-deviation-indicator,
+.hud-gauge--halo-300 .hud-deviations .vertical-deviation-indicator {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}
+.hud-deviations .vertical-deviation-indicator.hidden {
+  display: none;
+}
+.hud-deviations {
+}
+.hud-deviations svg [fill=white] {
+  fill: var(--hud-phosphor, #40ff00);
+}
+.hud-deviations svg [stroke=white] {
+  stroke: var(--hud-phosphor, #40ff00);
+}
+.hud-deviations svg [stroke=black] {
+  stroke: transparent;
+}
+.hud-deviations .icon-diamond .shadow,
+.hud-deviations .icon-deviation-star .star-shadow {
+  stroke: transparent;
+}
+.hud-deviations {
+}
+.hud-deviations .icon-deviation-star .star-ring {
+  display: none;
+}
+.hud-deviations .icon-deviation-star .star-hud {
+  display: inline;
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 1.5;
+  stroke-linejoin: miter;
+}.hud-flare-cue {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 9.5rem;
+  height: 4.433rem;
+  pointer-events: none;
+  z-index: 9;
+}
+.hud-flare-cue svg {
+  display: block;
+}
+.hud-flare-cue__halo, .hud-flare-cue__stroke {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-flare-cue__halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 2.3842105263px;
+}
+.hud-gauge--halo-0 .hud-flare-cue__halo {
+  stroke-width: 1.2px;
+}
+.hud-gauge--halo-25 .hud-flare-cue__halo {
+  stroke-width: 1.4960526316px;
+}
+.hud-gauge--halo-50 .hud-flare-cue__halo {
+  stroke-width: 1.7921052632px;
+}
+.hud-gauge--halo-75 .hud-flare-cue__halo {
+  stroke-width: 2.0881578947px;
+}
+.hud-gauge--halo-100 .hud-flare-cue__halo {
+  stroke-width: 2.3842105263px;
+}
+.hud-gauge--halo-125 .hud-flare-cue__halo {
+  stroke-width: 2.6802631579px;
+}
+.hud-gauge--halo-150 .hud-flare-cue__halo {
+  stroke-width: 2.9763157895px;
+}
+.hud-gauge--halo-175 .hud-flare-cue__halo {
+  stroke-width: 3.2723684211px;
+}
+.hud-gauge--halo-200 .hud-flare-cue__halo {
+  stroke-width: 3.5684210526px;
+}
+.hud-gauge--halo-225 .hud-flare-cue__halo {
+  stroke-width: 3.8644736842px;
+}
+.hud-gauge--halo-250 .hud-flare-cue__halo {
+  stroke-width: 4.1605263158px;
+}
+.hud-gauge--halo-275 .hud-flare-cue__halo {
+  stroke-width: 4.4565789474px;
+}
+.hud-gauge--halo-300 .hud-flare-cue__halo {
+  stroke-width: 4.7526315789px;
+}
+.hud-flare-cue__stroke {
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 1.2;
+}.flight-path-marker {
+  z-index: 1;
+}
+.flight-path-marker__region-origin {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.flight-path-marker__region {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid magenta;
+}
+.flight-path-marker svg {
+  display: block;
+}
+.flight-path-marker__cage {
+  display: none;
+  position: absolute;
+  left: 50%;
+  width: 100%;
+}
+.flight-path-marker.fpv-cagged .flight-path-marker__body > .icon-bird,
+.flight-path-marker.fpv-cagged .flight-path-marker__body > .icon-bird-hud {
+  visibility: hidden;
+}
+.flight-path-marker.fpv-cagged .flight-path-marker__cage {
+  display: block;
+}
+.flight-path-marker--ghost {
+  opacity: 0.65;
+}
+.flight-path-marker__body {
+  position: relative;
+  width: 5rem;
+  height: auto;
+}
+.flight-path-marker__body .fpv-speed-error-tape {
+  position: absolute;
+  transform: translate(-100%, -50%);
+  left: -0.1rem;
+  top: 50%;
+  margin-top: 0.41rem;
+}
+.flight-path-marker__body .fpv-flight-path-acceleration-cue {
+  position: absolute;
+  transform: translate(-100%, -50%);
+  left: -1.2rem;
+  top: 50%;
+  margin-top: 0.41rem;
+}
+.flight-path-marker__body .fpv-slip-skid {
+  position: absolute;
+  top: auto;
+  left: 50%;
+  bottom: -0.7rem;
+  transform: translateX(-50%);
+}
+
+.horizon-display .flight-path-marker__body {
+  width: 9rem;
+}
+.horizon-display .flight-path-marker__body .fpv-speed-error-tape {
+  left: -0.18rem;
+  margin-top: 0.74rem;
+}
+.horizon-display .flight-path-marker__body .fpv-flight-path-acceleration-cue {
+  left: -2.16rem;
+  margin-top: 0.74rem;
+}
+.horizon-display .flight-path-marker__body .fpv-slip-skid {
+  bottom: -1.26rem;
+}.flight-director-cue {
+  position: absolute;
+  left: 0;
+  top: 0;
+  will-change: transform;
+  transition: transform 100ms linear;
+}
+.flight-director-cue svg {
+  display: block;
+  width: 3.9rem;
+  height: auto;
+}.fpv-flight-path-acceleration-cue__symbol {
+  will-change: transform;
+  transition: transform 500ms linear;
+}
+.fpv-flight-path-acceleration-cue .icon-chevron {
+  width: 1rem;
+  height: auto;
+  overflow: visible;
+}
+
+.horizon-display .fpv-flight-path-acceleration-cue .icon-chevron {
+  width: 1.49rem;
+}.fpv-speed-error-tape {
+  display: flex;
+  flex-direction: row;
+  filter: drop-shadow(0 0 0.15rem black);
+}
+.fpv-speed-error-tape-bar {
+  height: 100%;
+  width: 0.3rem;
+  background-color: var(--inig6000-color-green);
+}
+.fpv-speed-error-tape-tick {
+  height: 0.3rem;
+  width: 0.74rem;
+  background-color: var(--inig6000-color-green);
+  margin-bottom: 1.5rem;
+}
+.fpv-speed-error-tape-tick:last-child {
+  margin-bottom: 0;
+}
+
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  transform: none;
+  filter: none;
+}
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud.hidden {
+  visibility: hidden;
+}
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud svg {
+  overflow: visible;
+}
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo,
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-stroke {
+  fill: none;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 2.3842105263px;
+}
+.hud-gauge--halo-0 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 1.2px;
+}
+.hud-gauge--halo-25 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 1.4960526316px;
+}
+.hud-gauge--halo-50 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 1.7921052632px;
+}
+.hud-gauge--halo-75 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 2.0881578947px;
+}
+.hud-gauge--halo-100 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 2.3842105263px;
+}
+.hud-gauge--halo-125 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 2.6802631579px;
+}
+.hud-gauge--halo-150 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 2.9763157895px;
+}
+.hud-gauge--halo-175 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 3.2723684211px;
+}
+.hud-gauge--halo-200 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 3.5684210526px;
+}
+.hud-gauge--halo-225 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 3.8644736842px;
+}
+.hud-gauge--halo-250 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 4.1605263158px;
+}
+.hud-gauge--halo-275 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 4.4565789474px;
+}
+.hud-gauge--halo-300 .flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-halo {
+  stroke-width: 4.7526315789px;
+}
+.flight-path-marker__body .fpv-speed-error-tape.fpv-speed-error-tape--hud .fpv-speed-error-tape__hud-stroke {
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 1.2;
+}.fpv-slip-skid__body {
+  will-change: transform;
+  transition: transform 100ms linear;
+}
+.fpv-slip-skid .icon-fpv-skid {
+  width: 2rem;
+  height: auto;
+}
+
+.horizon-display .fpv-slip-skid .icon-fpv-skid {
+  width: 2.97rem;
+}.takeoff-ref-box {
+  will-change: transform;
+  transition: transform 100ms linear;
+}
+.takeoff-ref-box svg {
+  width: 32.71rem;
+  height: auto;
+}@charset "UTF-8";
+:root {
+  --fontGlobal: "GlobalDisplay-Regular", "Roboto Mono", "Roboto", Arial, sans-serif;
+  --fontGlobalBold: "GlobalDisplay-Black", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontGlobalSemiBold: "GlobalDisplay-SemiBold", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontGlobalBlack: var(--fontGlobalBold);
+  --fontCondensed:
+      "Roboto Mono", "RobotoMono-Regular", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontMono: "Roboto Mono", "RobotoMono-Regular", Arial, sans-serif;
+  --fontUbuntuMono: "Ubuntu Mono", "RobotoMono-Regular", monospace;
+  --fontFcu: "A350FCU", "Roboto Mono", monospace;
+  --fontFcuText: "Jost", "Roboto Condensed", "Roboto", Arial, sans-serif;
+  --fontEncodeSansNarrow: "Encode Sans Narrow", "Roboto Condensed", sans-serif;
+  --fontBreakerPanelPixel: "BreakerPanelPixel-Regular", "Roboto Condensed", Arial, sans-serif;
+  --fontMKP: "GlobalMKP-Regular", var(--fontCondensed), "Consolas", "Monaco", monospace;
+  --inig6000-color-black: black;
+  --inig6000-color-white: white;
+  --inig6000-color-whitesmoke: whitesmoke;
+  --fms-grey-label: #96999a;
+  --fms-grey-dim: #666;
+  --du-format-grey-dim: #666;
+  --fms-grey-dialog-bg: #4d4d4d;
+  --fms-grey-input-bg: #333;
+  --inig6000-color-terrain: #daa20a;
+  --inig6000-color-bevel-light: #b9b7c2;
+  --inig6000-color-bevel-dark: #5f6165;
+  --inig6000-color-bevel-fill: #7f8287;
+  --inig6000-color-toggle-frame: #3f7a5c;
+  --inig6000-color-label: var(--fms-grey-label);
+  --inig6000-font-size-label: 24px;
+  --inig6000-font-label: var(--fontGlobalBlack);
+  --inig6000-font-size-value: 32px;
+  --inig6000-font-value: "GlobalDisplay-Regular", "GlobalDisplay-Black", Arial, sans-serif;
+  --fms-line-h: 40px;
+  --du-resolution-zoom: 1.487;
+  --eicas-cas-font-size: calc(19.8px * var(--du-resolution-zoom));
+  --ecl-font-size: var(--eicas-cas-font-size);
+  --ecl-line-h: 31px;
+  --fms-menu-pad-x: 12px;
+  --fms-menu-pad-bottom: 12px;
+  --fms-menu-check-size: 18px;
+  --fms-menu-check-gap: 12px;
+  --fms-menu-label-indent: 42px;
+  --inig6000-color-lightblue: #0080ff;
+  --inig6000-color-blue: #052fff;
+  --inig6000-color-seablue: #000084;
+  --inig6000-color-red: #ff3636;
+  --inig6000-color-danger: var(--inig6000-color-red);
+  --inig6000-color-amber: #fcbd06;
+  --inig6000-color-yellow: yellow;
+  --inig6000-color-green: #49e700;
+  --inig6000-color-magenta: #f252ff;
+  --inig6000-color-cyan: hsl(195, 100%, 50%);
+  --inig6000-color-cyan-darken: hsl(195, 100%, 41%);
+  --inig6000-color-darken: #353535;
+  --inig6000-color-border: #a8abad;
+  --du-format-grey-label: #c3c3c3;
+  --du-format-color-border: #bebfc1;
+  --inig6000-color-menubar-button: #7f8287;
+  --inig6000-color-menubar-text: white;
+  --inig6000-color-menubar-tick-bg: #231f20;
+  --inig6000-color-menubar-submenu-bg: var(--fms-grey-dialog-bg);
+  --inig6000-color-menubar-submenu-border: var(--inig6000-color-border);
+  --inig6000-color-menubar-separator: var(--inig6000-color-border);
+  --inig6000-color-text-hightlight: var(--inig6000-color-cyan);
+  --inig6000-color-text-disabled: var(--inig6000-color-label);
+  --pfd-color-text-disabled: #949599;
+  --inig6000-color-text-modal-title: #bebebe;
+  --inig6000-color-text-warning: var(--inig6000-color-yellow);
+  --inig6000-color-text-info: var(--inig6000-color-cyan);
+  --inig6000-color-text-danger: var(--inig6000-color-danger);
+  --inig6000-color-text: white;
+  --inig6000-color-pfd-translucent-background: rgba(0, 0, 0, 0.6);
+  --inig6000-color-transparent: transparent;
+  --inig6000-color-map-ownship-fill: #ebebeb;
+  --inig6000-color-map-traffic-ta-offscale: #454500;
+  --inig6000-color-map-traffic-ra-offscale: #450000;
+  --inig6000-color-map-traffic-vector-rel: #4ecc3d;
+  --inig6000-color-map-traffic-halo: #1a1d21;
+  --inig6000-color-map-peaks-numerals: #a9a9a9;
+  --inig6000-color-map-peaks-light-grey: #d3d3d3;
+  --inig6000-color-map-terrain-caution: #fee700;
+  --inig6000-color-map-terrain-relative-red: #c0131e;
+  --inig6000-color-map-label-shadow: rgba(
+      0,
+      0,
+      0,
+      0.64
+  );
+  --inig6000-color-map-plan-north: rgb(
+      128,
+      128,
+      128
+  );
+  --inig6000-color-map-star-outline: rgba(
+      0,
+      0,
+      0,
+      0.5
+  );
+  --inig6000-color-map-plan-prior: #cccccc;
+  --inig6000-color-map-turn-arrow-bg: rgba(
+      40,
+      40,
+      40,
+      0.5
+  );
+  --inig6000-color-cas-warning: var(--inig6000-color-red);
+  --inig6000-color-cas-caution: var(--inig6000-color-yellow);
+  --inig6000-color-cas-advisory: var(--inig6000-color-cyan);
+  --inig6000-color-cas-status: var(--inig6000-color-white);
+  --inig6000-color-eicas-amber: var(--inig6000-color-cas-caution);
+  --fms-yellow: var(--inig6000-color-yellow);
+  --fms-green: var(--inig6000-color-green);
+  --fms-grey: var(--fms-grey-dim);
+  --fms-white: var(--inig6000-color-white);
+  --fms-cyan: var(--inig6000-color-cyan);
+  --fms-magenta: var(--inig6000-color-magenta);
+  --fms-color-data-general: var(--inig6000-color-white);
+  --fms-color-data-background: #c3c3c3;
+  --ini-ng-controls-bg: rgba(0, 0, 0, 0.6);
+  --ini-ng-controls-bg-2: rgba(255, 255, 255, 0.6);
+  --ini-ng-controls-items-bg: rgba(0, 0, 0, 0.2);
+  --ini-ng-controls-items-bg-2: rgba(255, 255, 255, 0.2);
+  --syn-green: var(--inig6000-color-green);
+  --syn-green-alt: var(--inig6000-color-green);
+  --syn-white: #ffffff;
+  --syn-black: #000000;
+  --syn-amber: var(--inig6000-color-yellow);
+  --syn-caution: var(--inig6000-color-yellow);
+  --syn-grey-inactive: #828282;
+  --syn-grey-structure: #6d6e70;
+  --syn-grey-wing: #6d6d6d;
+  --syn-grey-blockout: #4c4c4e;
+  --syn-grey-divider: #b3b3b3;
+  --syn-nacelle-light: #a7a9ac;
+  --syn-nacelle-mid: #969696;
+  --syn-nacelle-dark: #414042;
+  --syn-fault: var(--inig6000-color-magenta);
+  --syn-cyan: var(--inig6000-color-cyan);
+  --syn-magenta: var(--inig6000-color-magenta);
+}
+
+@font-face {
+  font-family: "RobotoMono-Bold";
+  src: url("/Fonts/RobotoMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-Black";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Black.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-SemiBold";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/UbuntuMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A350FCU";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/A350FCU-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/Jost-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/Jost-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/UbuntuMono-B.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Encode Sans Narrow";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/EncodeSansNarrow-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BreakerPanelPixel-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/BreakerPanelPixel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalMKP-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalMKP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalHUDIni";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalHUDIni-Regular-v2.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "B612 Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/B612Mono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "B612 Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/B612Mono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+html,
+body,
+#Mainframe,
+#Electricity {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  --hud-phosphor: #40ff00;
+  color: var(--hud-phosphor);
+}
+
+#Electricity[state=off] {
+  display: none;
+}
+
+.hidden {
+  visibility: hidden;
+}
+
+:root {
+  --hud-font: "GlobalHUDIni", "B612 Mono", "Ubuntu Mono", "GlobalDisplay-Regular", monospace;
+  --hud-phosphor: #40ff00;
+  --hud-halo: #000;
+  --inig6000-color-green: var(--hud-phosphor);
+  --inig6000-color-magenta: var(--hud-phosphor);
+  --inig6000-color-cyan: var(--hud-phosphor);
+  --inig6000-color-cyan-darken: var(--hud-phosphor);
+  --inig6000-color-white: var(--hud-phosphor);
+  --inig6000-color-whitesmoke: var(--hud-phosphor);
+  --inig6000-color-amber: var(--hud-phosphor);
+  --inig6000-color-yellow: var(--hud-phosphor);
+  --inig6000-color-red: var(--hud-phosphor);
+  --inig6000-color-lightblue: var(--hud-phosphor);
+  --inig6000-color-blue: var(--hud-phosphor);
+}.hud-drum {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-drum svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+}
+.hud-drum.hidden, .hud-drum.hud-drum--flash-off {
+  visibility: hidden;
+}
+
+.hud-tape-host {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}.hud-runway-window {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hud-runway {
+  position: absolute;
+  pointer-events: none;
+}
+.hud-runway.hidden {
+  visibility: hidden;
+}
+.hud-runway path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hud-runway__halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 3.6px;
+}
+.hud-gauge--halo-0 .hud-runway__halo {
+  stroke-width: 1.6px;
+}
+.hud-gauge--halo-25 .hud-runway__halo {
+  stroke-width: 2.1px;
+}
+.hud-gauge--halo-50 .hud-runway__halo {
+  stroke-width: 2.6px;
+}
+.hud-gauge--halo-75 .hud-runway__halo {
+  stroke-width: 3.1px;
+}
+.hud-gauge--halo-100 .hud-runway__halo {
+  stroke-width: 3.6px;
+}
+.hud-gauge--halo-125 .hud-runway__halo {
+  stroke-width: 4.1px;
+}
+.hud-gauge--halo-150 .hud-runway__halo {
+  stroke-width: 4.6px;
+}
+.hud-gauge--halo-175 .hud-runway__halo {
+  stroke-width: 5.1px;
+}
+.hud-gauge--halo-200 .hud-runway__halo {
+  stroke-width: 5.6px;
+}
+.hud-gauge--halo-225 .hud-runway__halo {
+  stroke-width: 6.1px;
+}
+.hud-gauge--halo-250 .hud-runway__halo {
+  stroke-width: 6.6px;
+}
+.hud-gauge--halo-275 .hud-runway__halo {
+  stroke-width: 7.1px;
+}
+.hud-gauge--halo-300 .hud-runway__halo {
+  stroke-width: 7.6px;
+}
+.hud-runway__stroke {
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 1.6;
+}
+.hud-runway__lights-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 5px;
+}
+.hud-gauge--halo-0 .hud-runway__lights-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-25 .hud-runway__lights-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-50 .hud-runway__lights-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-75 .hud-runway__lights-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-100 .hud-runway__lights-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-125 .hud-runway__lights-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-150 .hud-runway__lights-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-175 .hud-runway__lights-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-200 .hud-runway__lights-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-225 .hud-runway__lights-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-250 .hud-runway__lights-halo {
+  stroke-width: 8px;
+}
+.hud-gauge--halo-275 .hud-runway__lights-halo {
+  stroke-width: 8.5px;
+}
+.hud-gauge--halo-300 .hud-runway__lights-halo {
+  stroke-width: 9px;
+}
+.hud-runway__lights {
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 3;
+}.hud-aoa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: visible;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-aoa .hidden {
+  display: none;
+}
+.hud-aoa .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-aoa .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-aoa .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-aoa .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-aoa .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-aoa .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-aoa .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-aoa .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-aoa .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-aoa .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-aoa .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-aoa .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-aoa .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-aoa .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-aoa .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-aoa .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-aoa__label {
+  fill: currentColor;
+  font-family: var(--hud-font);
+  font-size: 18px;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-aoa__label {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-aoa__label {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-aoa__label {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-aoa__label {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-aoa__label {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-aoa__label {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-aoa__label {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-aoa__label {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-aoa__label {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-aoa__label {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-aoa__label {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-aoa__label {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-aoa__label {
+  stroke-width: 6px;
+}
+.hud-aoa__readout {
+  font-size: 22px;
+}.hud-aoa-limit {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 9.5rem;
+  height: 4.433rem;
+  pointer-events: none;
+  z-index: 9;
+}
+.hud-aoa-limit.hidden {
+  display: none;
+}
+.hud-aoa-limit svg {
+  display: block;
+  overflow: visible;
+}
+.hud-aoa-limit__stroke {
+  fill: none;
+  stroke: var(--hud-phosphor, #40ff00);
+  stroke-width: 1.2;
+  stroke-linecap: square;
+}
+.hud-aoa-limit--stall .hud-aoa-limit__stroke {
+  stroke-width: 1.7;
+}.hud-nav-info {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 7;
+  color: var(--hud-phosphor, #40ff00);
+  font-family: var(--hud-font);
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-0 .hud-nav-info {
+  text-shadow: none;
+}
+.hud-gauge--halo-25 .hud-nav-info {
+  text-shadow: 0.25px 0 0 var(--hud-halo, #000), -0.25px 0 0 var(--hud-halo, #000), 0 0.25px 0 var(--hud-halo, #000), 0 -0.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-50 .hud-nav-info {
+  text-shadow: 0.5px 0 0 var(--hud-halo, #000), -0.5px 0 0 var(--hud-halo, #000), 0 0.5px 0 var(--hud-halo, #000), 0 -0.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-75 .hud-nav-info {
+  text-shadow: 0.75px 0 0 var(--hud-halo, #000), -0.75px 0 0 var(--hud-halo, #000), 0 0.75px 0 var(--hud-halo, #000), 0 -0.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-100 .hud-nav-info {
+  text-shadow: 1px 0 0 var(--hud-halo, #000), -1px 0 0 var(--hud-halo, #000), 0 1px 0 var(--hud-halo, #000), 0 -1px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-125 .hud-nav-info {
+  text-shadow: 1.25px 0 0 var(--hud-halo, #000), -1.25px 0 0 var(--hud-halo, #000), 0 1.25px 0 var(--hud-halo, #000), 0 -1.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-150 .hud-nav-info {
+  text-shadow: 1.5px 0 0 var(--hud-halo, #000), -1.5px 0 0 var(--hud-halo, #000), 0 1.5px 0 var(--hud-halo, #000), 0 -1.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-175 .hud-nav-info {
+  text-shadow: 1.75px 0 0 var(--hud-halo, #000), -1.75px 0 0 var(--hud-halo, #000), 0 1.75px 0 var(--hud-halo, #000), 0 -1.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-200 .hud-nav-info {
+  text-shadow: 2px 0 0 var(--hud-halo, #000), -2px 0 0 var(--hud-halo, #000), 0 2px 0 var(--hud-halo, #000), 0 -2px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-225 .hud-nav-info {
+  text-shadow: 2.25px 0 0 var(--hud-halo, #000), -2.25px 0 0 var(--hud-halo, #000), 0 2.25px 0 var(--hud-halo, #000), 0 -2.25px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-250 .hud-nav-info {
+  text-shadow: 2.5px 0 0 var(--hud-halo, #000), -2.5px 0 0 var(--hud-halo, #000), 0 2.5px 0 var(--hud-halo, #000), 0 -2.5px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-275 .hud-nav-info {
+  text-shadow: 2.75px 0 0 var(--hud-halo, #000), -2.75px 0 0 var(--hud-halo, #000), 0 2.75px 0 var(--hud-halo, #000), 0 -2.75px 0 var(--hud-halo, #000);
+}
+.hud-gauge--halo-300 .hud-nav-info {
+  text-shadow: 3px 0 0 var(--hud-halo, #000), -3px 0 0 var(--hud-halo, #000), 0 3px 0 var(--hud-halo, #000), 0 -3px 0 var(--hud-halo, #000);
+}
+.hud-nav-info__course {
+  position: absolute;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.hud-nav-info__source {
+  position: absolute;
+  white-space: nowrap;
+}
+.hud-nav-info__source-name {
+  font-size: 28px;
+  line-height: 30px;
+  letter-spacing: 0.06em;
+}
+.hud-nav-info__distance {
+  margin-top: 14px;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+}.hud-compass {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: visible;
+  color: var(--hud-phosphor, #40ff00);
+}
+.hud-compass .hidden {
+  display: none;
+}
+.hud-compass .hud-stroke-halo {
+  stroke: var(--hud-halo, #000);
+  stroke-width: 4px;
+}
+.hud-gauge--halo-0 .hud-compass .hud-stroke-halo {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-25 .hud-compass .hud-stroke-halo {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-50 .hud-compass .hud-stroke-halo {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-75 .hud-compass .hud-stroke-halo {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-100 .hud-compass .hud-stroke-halo {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-125 .hud-compass .hud-stroke-halo {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-150 .hud-compass .hud-stroke-halo {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-175 .hud-compass .hud-stroke-halo {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-200 .hud-compass .hud-stroke-halo {
+  stroke-width: 6px;
+}
+.hud-gauge--halo-225 .hud-compass .hud-stroke-halo {
+  stroke-width: 6.5px;
+}
+.hud-gauge--halo-250 .hud-compass .hud-stroke-halo {
+  stroke-width: 7px;
+}
+.hud-gauge--halo-275 .hud-compass .hud-stroke-halo {
+  stroke-width: 7.5px;
+}
+.hud-gauge--halo-300 .hud-compass .hud-stroke-halo {
+  stroke-width: 8px;
+}
+.hud-compass .hud-stroke-halo {
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-compass .hud-stroke {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: square;
+}
+.hud-compass__label, .hud-compass__heading {
+  fill: currentColor;
+  stroke: var(--hud-halo, #000);
+  paint-order: stroke fill;
+  stroke-width: 2px;
+}
+.hud-gauge--halo-0 .hud-compass__label, .hud-gauge--halo-0 .hud-compass__heading {
+  stroke-width: 0px;
+}
+.hud-gauge--halo-25 .hud-compass__label, .hud-gauge--halo-25 .hud-compass__heading {
+  stroke-width: 0.5px;
+}
+.hud-gauge--halo-50 .hud-compass__label, .hud-gauge--halo-50 .hud-compass__heading {
+  stroke-width: 1px;
+}
+.hud-gauge--halo-75 .hud-compass__label, .hud-gauge--halo-75 .hud-compass__heading {
+  stroke-width: 1.5px;
+}
+.hud-gauge--halo-100 .hud-compass__label, .hud-gauge--halo-100 .hud-compass__heading {
+  stroke-width: 2px;
+}
+.hud-gauge--halo-125 .hud-compass__label, .hud-gauge--halo-125 .hud-compass__heading {
+  stroke-width: 2.5px;
+}
+.hud-gauge--halo-150 .hud-compass__label, .hud-gauge--halo-150 .hud-compass__heading {
+  stroke-width: 3px;
+}
+.hud-gauge--halo-175 .hud-compass__label, .hud-gauge--halo-175 .hud-compass__heading {
+  stroke-width: 3.5px;
+}
+.hud-gauge--halo-200 .hud-compass__label, .hud-gauge--halo-200 .hud-compass__heading {
+  stroke-width: 4px;
+}
+.hud-gauge--halo-225 .hud-compass__label, .hud-gauge--halo-225 .hud-compass__heading {
+  stroke-width: 4.5px;
+}
+.hud-gauge--halo-250 .hud-compass__label, .hud-gauge--halo-250 .hud-compass__heading {
+  stroke-width: 5px;
+}
+.hud-gauge--halo-275 .hud-compass__label, .hud-gauge--halo-275 .hud-compass__heading {
+  stroke-width: 5.5px;
+}
+.hud-gauge--halo-300 .hud-compass__label, .hud-gauge--halo-300 .hud-compass__heading {
+  stroke-width: 6px;
+}
+.hud-compass__label, .hud-compass__heading {
+  font-family: var(--hud-font);
+  font-weight: 400;
+  text-anchor: middle;
+}
+.hud-compass__label {
+  font-size: 22px;
+}
+.hud-compass__heading {
+  font-size: 26px;
+}.lateral-deviation-indicator {
+  position: relative;
+  padding: 0 1.49rem;
+  background-color: var(--inig6000-color-pfd-translucent-background);
+}
+.lateral-deviation-indicator.hidden {
+  display: inherit !important;
+}
+.lateral-deviation-indicator__dots {
+  height: 3rem;
+  width: 21rem;
+  overflow: hidden;
+}
+.lateral-deviation-indicator__dots .ldev-scale {
+  width: 100%;
+  height: auto;
+  margin-top: -0.74rem;
+}
+.lateral-deviation-indicator__pointer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+.lateral-deviation-indicator__pointer.ldev-preview {
+  z-index: 0;
+}
+.lateral-deviation-indicator__pointer.ldev-preview .icon-diamond {
+  width: auto;
+  height: 3.72rem;
+  transform: translate(-50%, -50%) rotate(90deg);
+  margin-top: 0.15rem;
+}
+.lateral-deviation-indicator__pointer.ldev-preview .icon-diamond .shadow {
+  stroke: rgba(0, 0, 0, 0.6);
+}
+.lateral-deviation-indicator__primary-mark {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+}
+.lateral-deviation-indicator__primary-mark .icon-diamond {
+  width: auto;
+  height: 3.72rem;
+  transform: translate(-50%, -50%) rotate(90deg);
+  margin-top: 0.15rem;
+}
+.lateral-deviation-indicator__primary-mark .icon-diamond .shadow {
+  stroke: rgba(0, 0, 0, 0.6);
+}
+.lateral-deviation-indicator__primary-mark .icon-deviation-star {
+  width: auto;
+  height: 3.6rem;
+  transform: translate(-50%, -50%);
+  margin-top: 0.15rem;
+}.vertical-deviation-indicator {
+  padding: 1.49rem 0;
+  background-color: var(--inig6000-color-pfd-translucent-background);
+}
+.vertical-deviation-indicator__dots {
+  width: 3.87rem;
+  overflow: hidden;
+}
+.vertical-deviation-indicator__dots .dot-svg {
+  width: 4.46rem;
+  height: auto;
+  margin-left: -0.3rem;
+}
+.vertical-deviation-indicator__pointer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+.vertical-deviation-indicator__pointer .icon-diamond {
+  width: 3.72rem;
+  height: auto;
+  transform: translate(-50%, -50%);
+  margin-top: -0.15rem;
+}
+.vertical-deviation-indicator__pointer .icon-diamond .shadow {
+  stroke: rgba(0, 0, 0, 0.6);
+}
+.vertical-deviation-indicator__pointer .icon-deviation-star {
+  width: 3.72rem;
+  height: auto;
+  transform: translate(-50%, -50%);
+  margin-top: -0.3rem;
+}.hud-min-alert {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 9;
+}
+.hud-min-alert.hidden {
+  display: none;
+}
+.hud-min-alert__box {
+  position: absolute;
+  left: 5.9rem;
+  top: -20px;
+  height: 36px;
+  line-height: 36px;
+  padding: 0 6px;
+  border: 2px solid var(--hud-phosphor, #40ff00);
+  color: var(--hud-phosphor, #40ff00);
+  font-family: var(--hud-font);
+  font-size: 30px;
+  white-space: nowrap;
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-0 .hud-min-alert__box {
+  filter: none;
+}
+.hud-gauge--halo-25 .hud-min-alert__box {
+  filter: drop-shadow(0.25px 0 0 var(--hud-halo, #000)) drop-shadow(-0.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.25px 0 var(--hud-halo, #000)) drop-shadow(0 -0.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-50 .hud-min-alert__box {
+  filter: drop-shadow(0.5px 0 0 var(--hud-halo, #000)) drop-shadow(-0.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.5px 0 var(--hud-halo, #000)) drop-shadow(0 -0.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-75 .hud-min-alert__box {
+  filter: drop-shadow(0.75px 0 0 var(--hud-halo, #000)) drop-shadow(-0.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 0.75px 0 var(--hud-halo, #000)) drop-shadow(0 -0.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-100 .hud-min-alert__box {
+  filter: drop-shadow(1px 0 0 var(--hud-halo, #000)) drop-shadow(-1px 0 0 var(--hud-halo, #000)) drop-shadow(0 1px 0 var(--hud-halo, #000)) drop-shadow(0 -1px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-125 .hud-min-alert__box {
+  filter: drop-shadow(1.25px 0 0 var(--hud-halo, #000)) drop-shadow(-1.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.25px 0 var(--hud-halo, #000)) drop-shadow(0 -1.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-150 .hud-min-alert__box {
+  filter: drop-shadow(1.5px 0 0 var(--hud-halo, #000)) drop-shadow(-1.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.5px 0 var(--hud-halo, #000)) drop-shadow(0 -1.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-175 .hud-min-alert__box {
+  filter: drop-shadow(1.75px 0 0 var(--hud-halo, #000)) drop-shadow(-1.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 1.75px 0 var(--hud-halo, #000)) drop-shadow(0 -1.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-200 .hud-min-alert__box {
+  filter: drop-shadow(2px 0 0 var(--hud-halo, #000)) drop-shadow(-2px 0 0 var(--hud-halo, #000)) drop-shadow(0 2px 0 var(--hud-halo, #000)) drop-shadow(0 -2px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-225 .hud-min-alert__box {
+  filter: drop-shadow(2.25px 0 0 var(--hud-halo, #000)) drop-shadow(-2.25px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.25px 0 var(--hud-halo, #000)) drop-shadow(0 -2.25px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-250 .hud-min-alert__box {
+  filter: drop-shadow(2.5px 0 0 var(--hud-halo, #000)) drop-shadow(-2.5px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.5px 0 var(--hud-halo, #000)) drop-shadow(0 -2.5px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-275 .hud-min-alert__box {
+  filter: drop-shadow(2.75px 0 0 var(--hud-halo, #000)) drop-shadow(-2.75px 0 0 var(--hud-halo, #000)) drop-shadow(0 2.75px 0 var(--hud-halo, #000)) drop-shadow(0 -2.75px 0 var(--hud-halo, #000));
+}
+.hud-gauge--halo-300 .hud-min-alert__box {
+  filter: drop-shadow(3px 0 0 var(--hud-halo, #000)) drop-shadow(-3px 0 0 var(--hud-halo, #000)) drop-shadow(0 3px 0 var(--hud-halo, #000)) drop-shadow(0 -3px 0 var(--hud-halo, #000));
+}

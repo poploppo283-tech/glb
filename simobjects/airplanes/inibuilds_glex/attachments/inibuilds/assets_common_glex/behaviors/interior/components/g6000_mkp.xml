@@ -1,0 +1,276 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_MKP_KEYS">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+			<KEY>MSG</KEY>
+			<WWISE_EVENT_1>pedestal_kybd_plastic_push_button_forward</WWISE_EVENT_1>
+			<WWISE_EVENT_2>pedestal_kybd_plastic_push_button_backward</WWISE_EVENT_2>
+		</DefaultTemplateParameters>
+		<Component ID="MKP_#KEY#_#ID#">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_MKP_#KEY#_#ID#</NODE_ID>
+				<H_EVENT>Global_MKP_#ID#_#KEY#</H_EVENT>
+				<HOLD_SIMVAR>L:MKP_#KEY#_#ID#</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_MKP.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_MKP_#KEY#.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:MKP_#KEY#_#ID#) (&gt;H:Global_MKP_#ID#_#KEY#)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:MKP_#KEY#_#ID#) (&gt;H:Global_MKP_#ID#_#KEY#Release)</LEFT_LEAVE_CODE>
+			</UseTemplate>
+			<Condition Check="NO_SEQ1">
+				<False>
+					<Component ID="BUTTON_MKP_#KEY#_#ID#_SEQ1" Node="BUTTON_MKP_#KEY#_#ID#_SEQ1">
+						<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+							<NODE_ID>BUTTON_MKP_#KEY#_#ID#_SEQ1</NODE_ID>
+							<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+						</UseTemplate>
+					</Component>
+				</False>
+			</Condition>
+			<Condition Check="KEY" Match="EXEC">
+				<True>
+					<Component ID="BUTTON_MKP_EXEC_#ID#_SEQ2" Node="BUTTON_MKP_EXEC_#ID#_SEQ2">
+						<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+							<NODE_ID>BUTTON_MKP_EXEC_#ID#_SEQ2</NODE_ID>
+							<EMISSIVE_CODE>
+									(L:SWITCH_LIGHTS_TEST, bool) (L:INI_FMS_MOD_PENDING_1, bool) or
+									(L:INI_FMS_MOD_PENDING_2, bool) or (L:INI_FMS_MOD_PENDING_3, bool) or
+									(A:ELECTRICAL BUS VOLTAGE:&apos;DC_ESS_BUS&apos;_n, volts) if{ @LT_BRT } els{ 0 } *
+								</EMISSIVE_CODE>
+						</UseTemplate>
+					</Component>
+				</True>
+			</Condition>
+		</Component>
+	</Template>
+	<Template Name="G6000_CCP_KEYS">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+			<KEY>ESC</KEY>
+			<WWISE_EVENT_1>pedestal_kybd_plastic_push_button_forward</WWISE_EVENT_1>
+			<WWISE_EVENT_2>pedestal_kybd_plastic_push_button_backward</WWISE_EVENT_2>
+		</DefaultTemplateParameters>
+		<Component ID="CCP_#KEY#_#ID#">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_CCP_#KEY#_#ID#</NODE_ID>
+				<H_EVENT>Global_CCP_#ID#_#KEY#</H_EVENT>
+				<HOLD_SIMVAR>L:CCP_#KEY#_#ID#</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_CCP.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_CCP_#KEY#.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:CCP_#KEY#_#ID#) (&gt;H:Global_CCP_#ID#_#KEY#)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:CCP_#KEY#_#ID#)</LEFT_LEAVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="BUTTON_CCP_#KEY#_#ID#_SEQ1" Node="BUTTON_CCP_#KEY#_#ID#_SEQ1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>BUTTON_CCP_#KEY#_#ID#_SEQ1</NODE_ID>
+				<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_Knob_Push">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+			<WWISE_EVENT>heading_inner_knob</WWISE_EVENT>
+			<WWISE_EVENT_1>heading_push_knob_forward</WWISE_EVENT_1>
+			<WWISE_EVENT_2>heading_push_knob_backward</WWISE_EVENT_2>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="INI_INFINITE_KNOB_H_EVENT">
+			<NODE_ID>KNOB_CCP_DSK_SMALL_#ID#</NODE_ID>
+			<WWISE_EVENT>#WWISE_EVENT#</WWISE_EVENT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_CCP_DSK_SMALL.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_CCP_DSK_SMALL.ACTION</TT_DESCRIPTION>
+		</UseTemplate>
+		<UseTemplate Name="G6000_INI_PUSH_HELD">
+			<NODE_ID>PUSH_KNOB_CCP_DSK_SMALL_#ID#</NODE_ID>
+			<H_EVENT>KNOB_CCP_DSK_SMALL_#ID#_PUSH</H_EVENT>
+			<HOLD_SIMVAR>L:PUSH_KNOB_CCP_DSK_SMALL_#ID#</HOLD_SIMVAR>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_CCP_DSK_SMALL.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.PUSH_KNOB_CCP_DSK_SMALL.ACTION</TT_DESCRIPTION>
+			<LEFT_SINGLE_CODE>
+				1 (&gt;L:PUSH_KNOB_CCP_DSK_SMALL_#ID#)
+				(&gt;H:KNOB_CCP_DSK_SMALL_#ID#_PUSH)
+			</LEFT_SINGLE_CODE>
+			<LEFT_LEAVE_CODE>
+				0 (&gt;L:PUSH_KNOB_CCP_DSK_SMALL_#ID#)
+			</LEFT_LEAVE_CODE>
+			<WWISE_EVENT_1>#WWISE_EVENT_1#</WWISE_EVENT_1>
+			<WWISE_EVENT_2>#WWISE_EVENT_2#</WWISE_EVENT_2>
+		</UseTemplate>
+		<UseTemplate Name="INI_INFINITE_KNOB_H_EVENT">
+			<NODE_ID>KNOB_CCP_DSK_LARGE_#ID#</NODE_ID>
+			<WWISE_EVENT>#WWISE_EVENT#</WWISE_EVENT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_CCP_DSK_LARGE.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_CCP_DSK_LARGE.ACTION</TT_DESCRIPTION>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_MKP">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+		</DefaultTemplateParameters>
+		<Loop>
+			<Setup>
+				<Value>KEY</Value>
+				<Parameters>
+					<1>A</1>
+					<2>B</2>
+					<3>C</3>
+					<4>D</4>
+					<5>E</5>
+					<6>F</6>
+					<7>G</7>
+					<8>H</8>
+					<9>I</9>
+					<10>J</10>
+					<11>K</11>
+					<12>L</12>
+					<13>M</13>
+					<14>N</14>
+					<15>O</15>
+					<16>P</16>
+					<17>Q</17>
+					<18>R</18>
+					<19>S</19>
+					<20>T</20>
+					<21>U</21>
+					<22>V</22>
+					<23>W</23>
+					<24>X</24>
+					<25>Y</25>
+					<26>Z</26>
+					<27>0</27>
+					<28>1</28>
+					<29>2</29>
+					<30>3</30>
+					<31>4</31>
+					<32>5</32>
+					<33>6</33>
+					<34>7</34>
+					<35>8</35>
+					<36>9</36>
+					<37>SP</37>
+					<38>SLASH</38>
+					<39>POINT</39>
+					<40>PLUS</40>
+					<41>MSG</41>
+					<42>ROUTE</42>
+					<43>FMS</43>
+					<44>DTO</44>
+					<45>DEPARR</45>
+					<46>CNCL</46>
+					<47>EXEC</47>
+					<48>ENT</48>
+					<49>CLR</49>
+					<50>MEM</50>
+					<51>CAS</51>
+					<52>CHART</52>
+					<53>CNS</53>
+					<54>ECL</54>
+					<55>LEFT</55>
+					<56>RIGHT</56>
+					<57>UP</57>
+					<58>DOWN</58>
+					<59>PREV</59>
+					<60>NEXT</60>
+				</Parameters>
+			</Setup>
+			<Do>
+				<Condition Check="KEY" Match="CNS">
+					<True>
+						<Condition Check="ID" Match="2">
+							<True>
+								<UseTemplate Name="G6000_MKP_KEYS">
+									<ID>#ID#</ID>
+									<KEY>#KEY#</KEY>
+									<NO_SEQ1/>
+								</UseTemplate>
+							</True>
+							<False>
+								<UseTemplate Name="G6000_MKP_KEYS">
+									<ID>#ID#</ID>
+									<KEY>#KEY#</KEY>
+								</UseTemplate>
+							</False>
+						</Condition>
+					</True>
+					<False>
+						<UseTemplate Name="G6000_MKP_KEYS">
+							<ID>#ID#</ID>
+							<KEY>#KEY#</KEY>
+						</UseTemplate>
+					</False>
+				</Condition>
+			</Do>
+		</Loop>
+		<Condition Check="ID" Match="2">
+			<True>
+				<Component ID="BUTTON_MKP_CAS_2_ncl1_1_SEQ1" Node="BUTTON_MKP_CAS_2_ncl1_1_SEQ1">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<NODE_ID>BUTTON_MKP_CAS_2_ncl1_1_SEQ1</NODE_ID>
+						<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+	</Template>
+	<Template Name="G6000_CCP">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+		</DefaultTemplateParameters>
+		<Component ID="CCP_BUTTONS_#ID#">
+			<Loop>
+				<Setup>
+					<Value>KEY</Value>
+					<Parameters>
+						<1>ESC</1>
+						<2>MENU</2>
+						<3>DSPL_SEL_L</3>
+						<4>DSPL_SEL_R</4>
+						<5>DSPL_SEL_D</5>
+					</Parameters>
+				</Setup>
+				<Do>
+					<UseTemplate Name="G6000_CCP_KEYS">
+						<ID>#ID#</ID>
+						<KEY>#KEY#</KEY>
+					</UseTemplate>
+				</Do>
+			</Loop>
+		</Component>
+		<Component ID="Knob_#ID#">
+			<UseTemplate Name="G6000_Knob_Push">
+				<ID>#ID#</ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCP_LEGENDS_#ID#">
+			<Component ID="KNOB_CCP_DSK_SMALL_#ID#_SEQ1" Node="KNOB_CCP_DSK_SMALL_#ID#_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>KNOB_CCP_DSK_SMALL_#ID#_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="BUTTON_CCP_PTT_L_#ID#_SEQ1" Node="BUTTON_CCP_PTT_L_#ID#_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>BUTTON_CCP_PTT_L_#ID#_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="BUTTON_CCP_PTT_R_#ID#_SEQ1" Node="BUTTON_CCP_PTT_R_#ID#_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>BUTTON_CCP_PTT_R_#ID#_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

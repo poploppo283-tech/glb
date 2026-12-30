@@ -1,0 +1,424 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_FUSELAGE">
+		<Action Name="COMMON_EXT_CARGO_DOOR_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CARGO_DOOR_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CARGO_DOOR_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CARGO_DOOR_HANDLE_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_HANDLE_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_HANDLE_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CARGO_DOOR_HANDLE_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_HANDLE_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_HANDLE_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CARGO_DOOR_HANDLE_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CARGO_DOOR_HANDLE_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CARGO_DOOR_HANDLE_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_L_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_L_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_L_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_L_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_L_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_L_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_L_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_L_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_L_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_R_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_R_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_R_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_R_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_R_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_R_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_APU_R_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_APU_R_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_APU_R_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_OXY_PRESS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_OXY_PRESS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_OXY_PRESS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_OXY_PRESS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_OXY_PRESS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_OXY_PRESS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_OXY_PRESS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_OXY_PRESS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_OXY_PRESS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_COMM_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_COMM_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_COMM_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_COMM_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_COMM_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_COMM_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_COMM_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_COMM_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_COMM_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_DC_POWER_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_DC_POWER_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_DC_POWER_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_DC_POWER_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_DC_POWER_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_DC_POWER_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_DC_POWER_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_DC_POWER_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_DC_POWER_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_PANEL_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_PANEL_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_PANEL_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_PANEL_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_PANEL_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_PANEL_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_PANEL_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_PANEL_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_PANEL_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PAX_DOOR_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PAX_DOOR_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PAX_DOOR_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENGINE_COVERS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENGINE_COVERS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENGINE_COVERS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENGINE_COVERS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENGINE_COVERS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENGINE_COVERS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENGINE_COVERS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENGINE_COVERS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENGINE_COVERS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_EXHAUST_COVERS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_EXHAUST_COVERS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_EXHAUST_COVERS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_EXHAUST_COVERS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_EXHAUST_COVERS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_EXHAUST_COVERS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_EXHAUST_COVERS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_EXHAUST_COVERS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_EXHAUST_COVERS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PITOT_COVERS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PITOT_COVERS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PITOT_COVERS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PITOT_COVERS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PITOT_COVERS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PITOT_COVERS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_PITOT_COVERS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_PITOT_COVERS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_PITOT_COVERS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_FWD_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_FWD_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_FWD_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_FWD_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_FWD_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_FWD_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_FWD_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_FWD_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_FWD_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_AFT_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_AFT_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_AFT_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_AFT_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_AFT_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_AFT_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_BATTERY_CONNECTION_AFT_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_BATTERY_CONNECTION_AFT_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_BATTERY_CONNECTION_AFT_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

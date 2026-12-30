@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<SoundInfo Version="0.1">
+
+	<WwisePackages>
+		<MainPackage Name="ini_global"/>
+	</WwisePackages>
+
+    
+  <AnimationSounds>
+  
+
+
+    <Sound WwiseData="true" WwiseEvent="ovhd_small_button_cover_up" ViewPoint="Inside"/>
+    <Sound WwiseData="true" WwiseEvent="ovhd_small_button_cover_down" ViewPoint="Inside"/>
+
+    <Sound WwiseData="true" WwiseEvent="button_switch_generic" ViewPoint="Inside"/>
+
+  <!-- Overhead -->
+  <Sound WwiseData="true" WwiseEvent="elt_med_switch_on" NodeName="TOGGLE_ELT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="elt_med_switch_off" NodeName="TOGGLE_ELT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="hydraulic_small_switch" NodeName="TOGGLE_HYDRAULIC_3A" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="master_battery_switch" NodeName="TOGGLE_BAT_MASTER" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="electrical_med_push_button_forward" NodeName="SWITCH_GEN_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="electrical_med_push_button_backward" NodeName="SWITCH_GEN_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="read_light_small_knob" NodeName="KNOB_READING_LIGHT_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="cabin_system_med_push_button_forward" NodeName="SWITCH_MISC_CABIN_OUT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="cabin_system_med_push_button_backward" NodeName="SWITCH_MISC_CABIN_OUT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="aural_warn_med_push_button_forward" NodeName="SWITCH_AURAL_WRN_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="aural_warn_med_push_button_backward" NodeName="SWITCH_AURAL_WRN_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="eng_start_med_knob" NodeName="KNOB_ENG_START" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="eng_ignition_med_push_button_forward" NodeName="KNOB_ENG_START" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="eng_ignition_med_push_button_backward" NodeName="KNOB_ENG_START" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="eng_mode_med_switch_on" NodeName="SWITCH_IGNITION" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="eng_mode_med_switch_off" NodeName="SWITCH_IGNITION" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="apu_main_knob" NodeName="KNOB_APU" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="anti_ice_med_knob" NodeName="KNOB_ICE_WING" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="windshield_heat_med_knob" NodeName="KNOB_WINDSHIELD_HT_L" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ext_light_small_switch_on" NodeName="TOGGLE_LX_R_WING" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ext_light_small_switch_off" NodeName="TOGGLE_LX_R_WING" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="emer_light_small_switch" NodeName="TOGGLE_LX_R_WING" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="bleed_med_knob" NodeName="KNOB_XBLEED_MODE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pass_sign_light_small_switch" NodeName="TOGGLE_LX_R_WING" ViewPoint="Inside"/>
+  
+  <Sound WwiseData="true" WwiseEvent="overhead_fuel_push_button_forward" NodeName="SWITCH_XFEED_SOV" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_fuel_push_button_backward" NodeName="SWITCH_XFEED_SOV" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_fuel_med_knob" NodeName="SWITCH_XFEED_SOV" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_bleed_push_button_forward" NodeName="SWITCH_R_PACK" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_bleed_push_button_backward" NodeName="SWITCH_R_PACK" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_pressurization_small_switch_on" NodeName="TOGGLE_LDG_ELEV_MAN" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_pressurization_small_switch_off" NodeName="TOGGLE_LDG_ELEV_MAN" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="overhead_bleed_temperature_small_switch" NodeName="SWITCH_AUX_PRESS" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="handle_fire_lever_forward" NodeName="LEVER_FIRE_APU" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="handle_fire_lever_backward" NodeName="LEVER_FIRE_APU" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pilot_yoke_small_push_button_forward" NodeName="ROTARY_FCP_SPEED_SEL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pilot_yoke_small_push_button_backward" NodeName="ROTARY_FCP_SPEED_SEL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_yoke_small_push_button_forward" NodeName="ROTARY_FCP_SPEED_SEL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_yoke_small_push_button_backward" NodeName="ROTARY_FCP_SPEED_SEL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="elevator_switch" NodeName="ROTARY_FCP_SPEED_SEL" ViewPoint="Inside"/>
+  
+  
+  <!-- Front_panel -->
+  
+  <Sound WwiseData="true" WwiseEvent="cvs_med_knob" NodeName="SWITCH_MASTER_WARN_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="hud_med_knob" NodeName="SWITCH_MASTER_WARN_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="master_warn_med_push_button_forward" NodeName="SWITCH_MASTER_WARN_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="master_warn_med_push_button_backward" NodeName="SWITCH_MASTER_WARN_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_master_warn_med_push_button_forward" NodeName="SWITCH_MASTER_WARN_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_master_warn_med_push_button_backward" NodeName="SWITCH_MASTER_WARN_2" ViewPoint="Inside"/>
+  
+  <Sound WwiseData="true" WwiseEvent="stall_pusher_med_switch_on" NodeName="TOGGLE_STALL_PUSHER_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="stall_pusher_med_switch_off" NodeName="TOGGLE_STALL_PUSHER_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_stall_pusher_med_switch_on" NodeName="TOGGLE_STALL_PUSHER_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_stall_pusher_med_switch_off" NodeName="TOGGLE_STALL_PUSHER_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="chrono_small_push_button_forward" NodeName="CHRONO_CHR_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="chrono_small_push_button_backward" NodeName="CHRONO_CHR_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_chrono_small_push_button_forward" NodeName="CHRONO_CHR_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="copilot_chrono_small_push_button_backward" NodeName="CHRONO_CHR_2" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ap_plastic_push_button_forward" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ap_plastic_push_button_backward" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="front_ap_plastic_push_button_forward" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="front_ap_plastic_push_button_backward" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ap_inner_knob" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ap_outter_knob" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ap_tiny_knob" NodeName="ROTARY_FCP_BRT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_knob_push_button_on" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_knob_push_button_off" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_speed_knob" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_push_button_on" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_push_button_off" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_heading_knob" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_altitude_knob" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="autopilot_verticalspeed_knob" NodeName="BUTTON_FCP_YD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="plastic_push_button_forward" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="plastic_push_button_backward" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="oxy_test_button_forward" NodeName="BUTTON_OXY_TEST_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="oxy_test_button_backward" NodeName="BUTTON_OXY_TEST_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="oxy_small_push_button_forward" NodeName="BUTTON_OXY_MASK_TEST_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="oxy_small_push_button_backward" NodeName="BUTTON_OXY_MASK_TEST_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="taws_push_button_forward" NodeName="SWITCH_TAWS_GS" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="taws_push_button_backward" NodeName="SWITCH_TAWS_GS" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="horn_push_button_forward" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="horn_push_button_backward" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="nose_steer_small_switch" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="btms_small_push_button_forward" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="btms_small_push_button_backward" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="auto_brake_med_knob" NodeName="SWITCH_HORN_MUTE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="gear_lever" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="gear_lever_on" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_kybd_plastic_push_button_forward" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_kybd_plastic_push_button_backward" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="ground_lift_med_switch" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>	
+  <Sound WwiseData="true" WwiseEvent="heading_inner_knob" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="heading_push_knob_forward" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="radio_small_push_button_forward" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="radio_small_push_button_backward" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_acp_tiny_knob" NodeName="TOGGLE_GND_LIFT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="stab_channel_push_button_forward" NodeName="SWITCH_STAB_CH1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="stab_channel_push_button_backward" NodeName="SWITCH_STAB_CH1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_light_med_knob" NodeName="KNOB_LX_CTR_INTEG" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_light_small_switch_on" NodeName="TOGGLE_LX_EYE_REF" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="pedestal_light_small_switch_off" NodeName="TOGGLE_LX_EYE_REF" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="cvr_test_small_push_button_forward" NodeName="BUTTON_CVR_TEST" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="cvr_test_small_push_button_backward" NodeName="BUTTON_CVR_TEST" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="printer_push_button_on" NodeName="SWITCH_PRINTER_ABORT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="printer_push_button_off" NodeName="SWITCH_PRINTER_ABORT" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="data_upload_med_knob" NodeName="KNOB_DATA_UPLOAD" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="parking_brake_lever_on" NodeName="LEVER_PARK_BRAKE" ViewPoint="Inside"/>		
+  <Sound WwiseData="true" WwiseEvent="parking_brake_lever_off" NodeName="LEVER_PARK_BRAKE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="compass_compartment_open" NodeName="STBY_COMPASS_LATCH" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="compass_compartment_close" NodeName="STBY_COMPASS_LATCH" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="sunshade_open" NodeName="HUD_GLASS_HOLDER" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="sunshade_close" NodeName="HUD_GLASS_HOLDER" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="radio_small_knob" NodeName="ROTARY_CTP_BRT_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="gear_lock_small_switch_on" NodeName="SWITCH_GEAR_DOWN_LOCK" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="gear_lock_small_switch_off" NodeName="SWITCH_GEAR_DOWN_LOCK" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="rsp_small_knob" NodeName="KNOB_RSP_LWR_DSPL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="rsp_med_knob" NodeName="KNOB_RSP_LWR_DSPL" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="rsp_plastic_push_button_forward" NodeName="BUTTON_RSP_12" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="rsp_plastic_push_button_backward" NodeName="BUTTON_RSP_12" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="map_light_1_move" NodeName="MAP_LIGHT_1" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="map_light_2_move" NodeName="MAP_LIGHT_2" ViewPoint="Inside"/>
+ 
+  <Sound WwiseData="true" WwiseEvent="left_circuit_breaker_up" NodeName="CB_CABIN_PRINTER" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="left_circuit_breaker_down" NodeName="CB_CABIN_PRINTER" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="right_circuit_breaker_up" NodeName="CB_AC_BUS_4_MON" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="right_circuit_breaker_down" NodeName="CB_AC_BUS_4_MON" ViewPoint="Inside"/>
+  
+  <Sound WwiseData="true" WwiseEvent="fe_slat_lock_small_cover_button_up" NodeName="SWITCH_L_HYD_SOV" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="fe_slat_lock_small_cover_button_down" NodeName="SWITCH_L_HYD_SOV" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="fcp_speed_med_knob" NodeName="ROTARY_FCP_SPEED_MODE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="fcp_alt_mode_med_knob" NodeName="ROTARY_FCP_ALT_MODE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="fcp_vs_wheel_knob" NodeName="ROTARY_FCP_VS" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="adf_freq_select_middle_knob" NodeName="BUTTON_ISI_BARO" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="isi_plastic_push_button_on" NodeName="BUTTON_ISI_CAGE" ViewPoint="Inside"/>
+  <Sound WwiseData="true" WwiseEvent="isi_plastic_push_button_off" NodeName="BUTTON_ISI_CAGE" ViewPoint="Inside"/>
+ 
+	
+	
+	<!-- CUSTOM ========================================================================================== --> 
+
+	<Sound WwiseData="true" WwiseEvent="generic_multistate_switch" ViewPoint="Inside"/> <!-- Generic 3 state-->
+	<Sound WwiseData="true" WwiseEvent="generic_spring_state_switch" ViewPoint="Inside"/> <!-- Generic 3 state-->
+	<Sound WwiseData="true" WwiseEvent="generic_2state_ON" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="generic_2state_OFF" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="generic_2state_SWITCH" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="autopilot_heading_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="fcuknob" ViewPoint="Inside"/>
+    <Sound WwiseData="true" WwiseEvent="knobfcu" ViewPoint="Inside"/>
+    <Sound WwiseData="true" WwiseEvent="cover_guard_on" ViewPoint="Inside"/>
+    <Sound WwiseData="true" WwiseEvent="cover_guard_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="attitudecage_knob_push_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="attitudecage_knob_push_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="generic_button_momentary" ViewPoint="Inside"/>
+
+
+	<Sound WwiseData="true" WwiseEvent="metal_2pos_up" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="metal_2pos_down" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="switch_toggle" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="dial_mode" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="knob_large" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="knob_small" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="guard_open" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="guard_close" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="button_press" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="button_release" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="button_generic" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="switch_generic" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_display_button" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="keyboard_button_presses" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="master_reset" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="potentiometer_knob_turn" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="button_cover_open" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="button_cover_closed" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="dial_mode" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="switch_toggle" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="mic_sel_dial" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="oxy_supply_switch" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="mfd_push_button_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="mfd_push_button_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="small_knob_turn" ViewPoint="Inside" />
+	<Sound WwiseData="true" WwiseEvent="lever_gear_down" ViewPoint="Inside" />
+	<Sound WwiseData="true" WwiseEvent="lever_gear_up" ViewPoint="Inside" />
+	
+	<Sound WwiseData="true" WwiseEvent="gear_lever_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="landing_gear_knob" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="fuel_selector_valve" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="cabin_heat_knob"  ContinuousStopDelay="0.1" BreakOnStop="false" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="ldg_gear_switch" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="hsi_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="adi_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="cdi_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="alt_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="uncage_gyro" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="cage_gyro" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="_push_button_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="_push_button_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_display_button_inner_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_display_button_outer_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_display_button_push_button_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_display_button_push_button_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="_small" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="elevator_trim_lock_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="elevator_trim_lock_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="aileron_trim_knob_01" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="aileron_trim_knob_02" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="rudder_trim_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="rudder_trim_knob" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="taxi_light_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="taxi_light_switch_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="wing_light_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="wing_light_switch_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="nav_light_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="nav_light_switch_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="nav_light_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="nav_light_switch_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="beacon_light_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="beacon_light_switch_off" ViewPoint="Inside"/>
+    
+
+	
+
+	<!-- ELECTRICAL ========================================================================================== --> 
+    <Sound WwiseData="true" WwiseEvent="battery_switch" ViewPoint="Inside"/>	  
+    <Sound WwiseData="true" WwiseEvent="alternator_switch" ViewPoint="Inside"/>	      
+	<Sound WwiseData="true" WwiseEvent="avionic_switch" ViewPoint="Inside"/>	  	
+	<Sound WwiseData="true" WwiseEvent="electrical_circuit_switch_on" ViewPoint="Inside"/>	  	
+	<Sound WwiseData="true" WwiseEvent="electrical_circuit_switch_off" ViewPoint="Inside"/>
+
+
+<!-- Animation Sounds ############################################   ** Main Avionics Panel **   ######################################## -->
+
+        <!-- Audio panel (KMA30) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS225_push_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS225_push_on"/>
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS650_push_button_on" />   
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS650_push_button_off" />	  		
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS650_large_knob" />	
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="AS650_small_knob" />	
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="transponder_mode_knob" />	
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="my_wwise_event_push_button_on" />   
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="my_wwise_event_push_button_off" />
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="knobmute" />
+
+		<!-- Audio panel (KMA30) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_push_button_on"/>
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_switch_on" />   
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_switch_off" />	
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_volume" />
+		<Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_volume_knob" />
+
+
+        <!-- Radio navigation units (KX165A) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_frequency_inner_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="navcom_frequency_outer_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="swap_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="swap_push_button_on"/>
+
+        <!-- Primary GPS (GNS530) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_inner_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_knob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_knob_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_largeknob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_largeknob_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_outer_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_small_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_smallknob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="gns530_smallknob_push_button_on"/>
+
+        <!-- Secondary GPS (GNS430) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_inner_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_knob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_knob_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_largeknob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_largeknob_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_outer_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_small_knob"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_smallknob_push_button_off"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ASB430_smallknob_push_button_on"/>
+
+        <!-- ADF (KR87) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_frequency_inner_knob" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_frequency_outer_knob" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ADF_knob_push_button_off" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ADF_knob_push_button_on" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ADF_push_button_off" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="ADF_push_button_on" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_rotary_volume_detent_off" />
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_rotary_volume_detent_on" />
+		    <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_mode_knob" />
+		    <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="adf_volume_knob" />
+
+        <!-- Transponder (GTX330) -->
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="transponder_push_button_on"/>
+        <Sound WwiseData="true" ViewPoint="Inside" WwiseEvent="transponder_push_button_off"/>
+
+
+	<Sound WwiseData="true" WwiseEvent="pfd_push_button_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="pfd_push_button_off" ViewPoint="Inside"/>
+
+
+	<!-- HANDLING ==========================================================================================  -->  	
+	<!-- Sound WwiseData="true" WwiseEvent="lever_flaps" ViewPoint="Inside"/ -->	
+	<Sound WwiseData="true" WwiseEvent="launchbar_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="launchbar_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="rudder_trim_knob" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="antiskid_switch_on" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="antiskid_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="trim_reset_push_button_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="trim_reset_push_button_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="wing_fold_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="wing_fold_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="handling_yawpitch_joystick" ViewPoint="Inside"/>	
+	
+	<!-- LIGHTING ==========================================================================================  -->  	
+	<Sound WwiseData="true" WwiseEvent="lighting_knob_generic" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="lighting_switch_generic" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="strobe_light_switch" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="landing_light_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="landing_light_switch_off" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="lights_test_push_button_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="lights_test_push_button_off" ViewPoint="Inside"/>	
+	
+	<!-- ELECTRICAL ==========================================================================================  -->  	
+	<Sound WwiseData="true" WwiseEvent="starter_apu_switch" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="starter_apu_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="starter_apu_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="alternator_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="alternator_switch_off" ViewPoint="Inside"/>			
+	<Sound WwiseData="true" WwiseEvent="battery_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="battery_switch_off" ViewPoint="Inside"/>
+	<Sound WwiseData="true" WwiseEvent="electrical_switch" ViewPoint="Inside"/>		
+	
+	<!-- ENGINE ==========================================================================================  -->  	
+	<Sound WwiseData="true" WwiseEvent="engine_starter_switch" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="engine_starter_switch_on" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="engine_starter_switch_off" ViewPoint="Inside"/>		
+	
+	<!-- PRESSURIZATION ==========================================================================================  -->  	
+	<Sound WwiseData="true" WwiseEvent="pressurization_cabinpressdump_switch" ViewPoint="Inside"/>		
+	<Sound WwiseData="true" WwiseEvent="pressurization_bleed_switch" ViewPoint="Inside"/>	
+	
+	<!-- DEICE ==========================================================================================  -->  	
+	<Sound WwiseData="true" WwiseEvent="deice_pitot_switch_on" ViewPoint="Inside"/>			
+	<Sound WwiseData="true" WwiseEvent="deice_pitot_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="deice_windshield_switch" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="deice_engine_switch_on" ViewPoint="Inside"/>			
+	<Sound WwiseData="true" WwiseEvent="deice_engine_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="pitot_heat_switch_on" ViewPoint="Inside"/>			
+	<Sound WwiseData="true" WwiseEvent="pitot_heat_switch_off" ViewPoint="Inside"/>	
+	<Sound WwiseData="true" WwiseEvent="deice_engine_knob" ViewPoint="Inside"/>	
+
+	<!-- SAFETY ==========================================================================================  -->  
+	<Sound WwiseData="true" WwiseEvent="safety_push_button_on" ViewPoint="Inside"/>			
+	<Sound WwiseData="true" WwiseEvent="safety_push_button_off" ViewPoint="Inside"/>
+
+
+  </AnimationSounds> 
+</SoundInfo>

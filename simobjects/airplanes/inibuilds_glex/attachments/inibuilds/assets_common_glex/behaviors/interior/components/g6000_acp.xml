@@ -1,0 +1,521 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_ACP_SubTemplate">
+		<DefaultTemplateParameters>
+			<ACP_ID>1</ACP_ID>
+			<TX_EVENT>PILOT_TRANSMITTER_SET</TX_EVENT>
+			<VOL_ANIM_PREFIX/>
+			<TX_VHF1_EXTRA/>
+			<TX_VHF2_EXTRA/>
+			<TX_VHF3_EXTRA/>
+		</DefaultTemplateParameters>
+		<Component ID="ACP_#ACP_ID#_TX">
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_VHF1_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF1.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF1.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_VHF1_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_VHF2_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF2.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF2.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_VHF2_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_VHF3_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF3.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_VHF3.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_VHF3_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_HF1_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_HF1.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_HF1.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_HF1_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_HF2_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_HF2.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_HF2.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_HF2_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_SAT_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_SAT.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_SAT.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_SAT_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_ACP_PA_#ACP_ID#</NODE_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_ACP_PA.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_ACP_PA.ACTION</TT_DESCRIPTION>
+				<SEQ2_EMISSIVE_CODE>(L:BUTTON_ACP_PA_#ACP_ID#, bool)</SEQ2_EMISSIVE_CODE>
+				<WWISE_EVENT_1>radio_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<Update Frequency="20">
+				(L:BUTTON_ACP_VHF1_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_VHF1_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					0 (&gt;K:#TX_EVENT#)
+					#TX_VHF1_EXTRA#
+					1 (&gt;K:COM1_RECEIVE_SELECT)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_VHF2_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_VHF2_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					1 (&gt;K:#TX_EVENT#)
+					#TX_VHF2_EXTRA#
+					1 (&gt;K:COM2_RECEIVE_SELECT)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_VHF3_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_VHF3_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					2 (&gt;K:#TX_EVENT#)
+					#TX_VHF3_EXTRA#
+					1 (&gt;K:COM3_RECEIVE_SELECT)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_HF1_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_HF1_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					4 (&gt;K:#TX_EVENT#)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_HF2_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_HF2_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					4 (&gt;K:#TX_EVENT#)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_SAT_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_SAT_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					4 (&gt;K:#TX_EVENT#)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_PA_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_PA_#ACP_ID#, Number) 1 ==
+				(L:BUTTON_ACP_PA_#ACP_ID#_PREV, Number) 0 == and
+				if{
+					4 (&gt;K:#TX_EVENT#)
+					0 (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF1_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_HF2_#ACP_ID#)
+					0 (&gt;L:BUTTON_ACP_SAT_#ACP_ID#)
+				}
+
+				(L:BUTTON_ACP_VHF1_#ACP_ID#, Number) 0 ==
+				(L:BUTTON_ACP_VHF2_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_VHF3_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_HF1_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_HF2_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_SAT_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_PA_#ACP_ID#, Number) 0 == and
+				(L:BUTTON_ACP_VHF1_#ACP_ID#_PREV, Number)
+				(L:BUTTON_ACP_VHF2_#ACP_ID#_PREV, Number) +
+				(L:BUTTON_ACP_VHF3_#ACP_ID#_PREV, Number) +
+				(L:BUTTON_ACP_HF1_#ACP_ID#_PREV, Number) +
+				(L:BUTTON_ACP_HF2_#ACP_ID#_PREV, Number) +
+				(L:BUTTON_ACP_SAT_#ACP_ID#_PREV, Number) +
+				(L:BUTTON_ACP_PA_#ACP_ID#_PREV, Number) + 0 &gt; and
+				if{
+					4 (&gt;K:#TX_EVENT#)
+				}
+
+				(L:BUTTON_ACP_VHF1_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_VHF1_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_VHF2_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_VHF2_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_VHF3_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_VHF3_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_HF1_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_HF1_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_HF2_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_HF2_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_SAT_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_SAT_#ACP_ID#_PREV)
+				(L:BUTTON_ACP_PA_#ACP_ID#, Number) (&gt;L:BUTTON_ACP_PA_#ACP_ID#_PREV)
+
+				(A:COM RECEIVE:1, Bool) (A:COM RECEIVE:2, Bool) + 1 &gt; if{ 1 } els{ 0 } (&gt;L:ACP_#ACP_ID#_DUALRECEIVE, Number)
+
+				(L:ACP_#ACP_ID#_DUALRECEIVE, Number) (L:ACP_#ACP_ID#_DUALRECEIVE_PREV, Number) !=
+				if{
+					(L:ACP_#ACP_ID#_DUALRECEIVE, Number) if{
+						1 (&gt;K:COM_RECEIVE_ALL_SET)
+					}
+				}
+
+				(L:ACP_#ACP_ID#_DUALRECEIVE, Number) (&gt;L:ACP_#ACP_ID#_DUALRECEIVE_PREV, Number)
+			</Update>
+		</Component>
+		<Component ID="ACP_#ACP_ID#_AUDIO">
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_VHF1_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_VHF1</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_VHF1_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_VHF1_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_VHF1_#ACP_ID#</BUTTON_VAR>
+				<ID>1</ID>
+				<TYPE>COM</TYPE>
+				<UNIT>COM1</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_VHF2_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_VHF2</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_VHF2_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_VHF2_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_VHF2_#ACP_ID#</BUTTON_VAR>
+				<ID>2</ID>
+				<TYPE>COM</TYPE>
+				<UNIT>COM2</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_VHF3_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_VHF3</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_VHF3_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_VHF3_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_VHF3_#ACP_ID#</BUTTON_VAR>
+				<ID>3</ID>
+				<TYPE>COM</TYPE>
+				<UNIT>COM3</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_HF1_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_HF1</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_HF1_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_HF1_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_HF1_#ACP_ID#</BUTTON_VAR>
+				<UNIT>HF1</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_HF2_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_HF2</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_HF2_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_HF2_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_HF2_#ACP_ID#</BUTTON_VAR>
+				<UNIT>HF2</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_SAT_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_SAT</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_SAT_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_SAT_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_SAT_#ACP_ID#</BUTTON_VAR>
+				<UNIT>SAT</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_PA_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_PA</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_PA_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_PA_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_PA_#ACP_ID#</BUTTON_VAR>
+				<UNIT>PA</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_NAV1_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_NAV1</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_NAV1_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_NAV1_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_NAV1_#ACP_ID#</BUTTON_VAR>
+				<UNIT>NAV1</UNIT>
+				<TYPE>VOR</TYPE>
+				<ID>1</ID>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_NAV2_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_NAV2</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_NAV2_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_NAV2_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_NAV2_#ACP_ID#</BUTTON_VAR>
+				<UNIT>NAV2</UNIT>
+				<TYPE>VOR</TYPE>
+				<ID>2</ID>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_ADF1_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_ADF1</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_ADF1_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_ADF1_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_ADF1_#ACP_ID#</BUTTON_VAR>
+				<UNIT>ADF</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_ADF2_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_ADF2</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_ADF2_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_ADF2_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_ADF2_#ACP_ID#</BUTTON_VAR>
+				<UNIT>ADF2</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_DME1_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_DME1</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_DME1_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_DME1_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_DME1_#ACP_ID#</BUTTON_VAR>
+				<UNIT>DME1</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_DME2_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_DME2</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_DME2_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_DME2_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_DME2_#ACP_ID#</BUTTON_VAR>
+				<UNIT>DME2</UNIT>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_MKR_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_MKR</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_MKR_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_MKR_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_MKR_#ACP_ID#</BUTTON_VAR>
+				<UNIT>MARKER</UNIT>
+				<TYPE>MARKER</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_ACP_VOX_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_ACP_VOX</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_ACP_VOX_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_ACP_VOX_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_ACP_VOX_#ACP_ID#</BUTTON_VAR>
+				<UNIT>VOX</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_MASK_VOX_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_MASK_VOX</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_MASK_VOX_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_MASK_VOX_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_MASK_VOX_#ACP_ID#</BUTTON_VAR>
+				<UNIT>MASK</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_ACP_KNOB">
+				<NODE_ID>KNOB_SPKR_VOX_#ACP_ID#</NODE_ID>
+				<TT_ID>KNOB_SPKR_VOX</TT_ID>
+				<ANIM_NAME_PUSHPULL>PUSH_KNOB_SPKR_VOX_#ACP_ID#</ANIM_NAME_PUSHPULL>
+				<KNOB_VAR>KNOB_SPKR_VOX_#ACP_ID#</KNOB_VAR>
+				<BUTTON_VAR>PUSH_KNOB_SPKR_VOX_#ACP_ID#</BUTTON_VAR>
+				<UNIT>SPEAKER</UNIT>
+				<TYPE>LVAR</TYPE>
+				<WWISE_EVENT_1>pedestal_acp_tiny_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pedestal_acp_tiny_knob</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="ACP_#ACP_ID#_VOL_ONLY">
+			<Component ID="KNOB_ACP_IC_#ACP_ID#" Node="KNOB_ACP_IC_#ACP_ID#">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>KNOB_ACP_IC_#ACP_ID#</TT_IE_ID>
+					<TT_IE_KNOB>True</TT_IE_KNOB>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_ACP_IC.ACTION</TT_DESCRIPTION>
+					<TT_VALUE>(L:KNOB_ACP_IC_#ACP_ID#) &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+					<ANIM_NAME>#VOL_ANIM_PREFIX#KNOB_ACP_IC_#ACP_ID#</ANIM_NAME>
+					<ANIM_LENGTH>100</ANIM_LENGTH>
+					<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+					<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+					<ANIM_CODE>(L:KNOB_ACP_IC_#ACP_ID#)</ANIM_CODE>
+					<CLOCKWISE_CODE>
+						(L:KNOB_ACP_IC_#ACP_ID#) 5 + 100 min (&gt;L:KNOB_ACP_IC_#ACP_ID#)
+					</CLOCKWISE_CODE>
+					<ANTICLOCKWISE_CODE>
+						(L:KNOB_ACP_IC_#ACP_ID#) 5 - 0 max (&gt;L:KNOB_ACP_IC_#ACP_ID#)
+					</ANTICLOCKWISE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_ACP_IC.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_KNOB_ACP_IC_#ACP_ID#_TT</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT>pedestal_acp_tiny_knob</WWISE_EVENT>
+				</UseTemplate>
+			</Component>
+			<Component ID="KNOB_ACP_ST_#ACP_ID#" Node="KNOB_ACP_ST_#ACP_ID#">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>KNOB_ACP_ST_#ACP_ID#</TT_IE_ID>
+					<TT_IE_KNOB>True</TT_IE_KNOB>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_ACP_ST.ACTION</TT_DESCRIPTION>
+					<TT_VALUE>(L:KNOB_ACP_ST_#ACP_ID#) &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+					<ANIM_NAME>#VOL_ANIM_PREFIX#KNOB_ACP_ST_#ACP_ID#</ANIM_NAME>
+					<ANIM_LENGTH>100</ANIM_LENGTH>
+					<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+					<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+					<ANIM_CODE>(L:KNOB_ACP_ST_#ACP_ID#)</ANIM_CODE>
+					<CLOCKWISE_CODE>
+						(L:KNOB_ACP_ST_#ACP_ID#) 5 + 100 min (&gt;L:KNOB_ACP_ST_#ACP_ID#)
+					</CLOCKWISE_CODE>
+					<ANTICLOCKWISE_CODE>
+						(L:KNOB_ACP_ST_#ACP_ID#) 5 - 0 max (&gt;L:KNOB_ACP_ST_#ACP_ID#)
+					</ANTICLOCKWISE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_ACP_ST.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_KNOB_ACP_ST_#ACP_ID#_TT</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT>PEDESTAL_ACP_TINY_KNOB</WWISE_EVENT>
+				</UseTemplate>
+			</Component>
+			<Component ID="KNOB_ACP_HDPH_#ACP_ID#" Node="KNOB_ACP_HDPH_#ACP_ID#">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>KNOB_ACP_HDPH_#ACP_ID#</TT_IE_ID>
+					<TT_IE_KNOB>True</TT_IE_KNOB>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_ACP_HDPH.ACTION</TT_DESCRIPTION>
+					<TT_VALUE>(L:KNOB_ACP_HDPH_#ACP_ID#) &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+					<ANIM_NAME>#VOL_ANIM_PREFIX#KNOB_ACP_HDPH_#ACP_ID#</ANIM_NAME>
+					<ANIM_LENGTH>100</ANIM_LENGTH>
+					<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+					<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+					<ANIM_CODE>(L:KNOB_ACP_HDPH_#ACP_ID#)</ANIM_CODE>
+					<CLOCKWISE_CODE>
+						(L:KNOB_ACP_HDPH_#ACP_ID#) 5 + 100 min (&gt;L:KNOB_ACP_HDPH_#ACP_ID#)
+					</CLOCKWISE_CODE>
+					<ANTICLOCKWISE_CODE>
+						(L:KNOB_ACP_HDPH_#ACP_ID#) 5 - 0 max (&gt;L:KNOB_ACP_HDPH_#ACP_ID#)
+					</ANTICLOCKWISE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_ACP_HDPH.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_KNOB_ACP_HDPH_#ACP_ID#_TT</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT>pedestal_acp_tiny_knob</WWISE_EVENT>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_ACP_BOTH_#ACP_ID#</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.KNOB_ACP_BOTH.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.KNOB_ACP_BOTH.ACTION</TT_DESCRIPTION>
+				<ANIM_NAME>#VOL_ANIM_PREFIX#KNOB_ACP_BOTH_#ACP_ID#</ANIM_NAME>
+				<TT_VALUE>
+					(L:KNOB_ACP_BOTH_#ACP_ID#) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_ACP_BOTH.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_ACP_BOTH.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_ACP_BOTH.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_ACP_BOTH_#ACP_ID#</H_EVENT>
+				<WWISE_EVENT>pedestal_acp_tiny_knob</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ACP_BOTH_#ACP_ID#</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ACP_ST_#ACP_ID#</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ACP_HDPH_#ACP_ID#</NODE_ID>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_ACP">
+		<Component ID="ACP_PANEL">
+			<UseTemplate Name="G6000_ACP_SubTemplate">
+				<ACP_ID>1</ACP_ID>
+				<TX_EVENT>PILOT_TRANSMITTER_SET</TX_EVENT>
+				<TX_VHF1_EXTRA>1 (&gt;K:COM1_TRANSMIT_SELECT)</TX_VHF1_EXTRA>
+				<TX_VHF2_EXTRA>1 (&gt;K:COM2_TRANSMIT_SELECT)</TX_VHF2_EXTRA>
+				<TX_VHF3_EXTRA>1 (&gt;K:COM3_TRANSMIT_SELECT)</TX_VHF3_EXTRA>
+			</UseTemplate>
+			<UseTemplate Name="G6000_ACP_SubTemplate">
+				<ACP_ID>2</ACP_ID>
+				<TX_EVENT>COPILOT_TRANSMITTER_SET</TX_EVENT>
+				<VOL_ANIM_PREFIX/>
+			</UseTemplate>
+			<UseTemplate Name="G6000_ACP_SubTemplate">
+				<ACP_ID>3</ACP_ID>
+				<TX_EVENT>PILOT_TRANSMITTER_SET</TX_EVENT>
+				<TX_VHF1_EXTRA>1 (&gt;K:COM1_TRANSMIT_SELECT)</TX_VHF1_EXTRA>
+				<TX_VHF2_EXTRA>1 (&gt;K:COM2_TRANSMIT_SELECT)</TX_VHF2_EXTRA>
+				<TX_VHF3_EXTRA>1 (&gt;K:COM3_TRANSMIT_SELECT)</TX_VHF3_EXTRA>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

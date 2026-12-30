@@ -1,0 +1,382 @@
+.clock-gauge {
+  width: 362px;
+  height: 230px;
+  background: #000;
+  color: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.clock-gauge__digits {
+  font-family: var(--fontFcu);
+  font-kerning: none;
+  font-variant-ligatures: none;
+  letter-spacing: -0.12em;
+}
+.clock-gauge__text {
+  font-family: var(--fontCondensed);
+}
+.clock-gauge__screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background-color: #000;
+}
+.clock-gauge__time-hours, .clock-gauge__time-minutes, .clock-gauge__colon-slot, .clock-gauge__time-sec, .clock-gauge__source, .clock-gauge__lower-label, .clock-gauge__lower-value, .clock-gauge__lower-hours, .clock-gauge__lower-minutes {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+.clock-gauge__time-hours {
+  left: 20px;
+  top: 11px;
+  font-size: 105px;
+  line-height: 0.92;
+  padding: 0;
+}
+.clock-gauge__colon-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clock-gauge__colon-slot--time {
+  left: 122px;
+  top: 0px;
+  width: 18px;
+  height: 75px;
+}
+.clock-gauge__colon-slot--time .clock-gauge__colon {
+  font-size: 100px;
+  line-height: 1;
+}
+.clock-gauge__colon-slot--lower {
+  left: 102px;
+  top: -11px;
+  width: 25px;
+  height: 75px;
+}
+.clock-gauge__colon-slot--lower .clock-gauge__colon {
+  font-size: 100px;
+  line-height: 1;
+}
+.clock-gauge__colon {
+  display: block;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.clock-gauge__time-minutes {
+  left: 140px;
+  top: 11px;
+  font-size: 105px;
+  line-height: 0.92;
+  padding: 0;
+}
+.clock-gauge__time-sec {
+  left: 252px;
+  top: 16px;
+  font-size: 90px;
+  line-height: 1;
+}
+.clock-gauge__time-sec--hidden {
+  visibility: hidden;
+}
+.clock-gauge__source {
+  top: 90px;
+  font-family: var(--fontEncodeSansNarrow);
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+.clock-gauge__source--gps {
+  left: 20px;
+}
+.clock-gauge__source--int {
+  left: 140px;
+}
+.clock-gauge__source--lt {
+  left: 200px;
+}
+.clock-gauge__source--dt {
+  left: auto;
+  right: 20px;
+  text-align: right;
+}
+.clock-gauge__lower-label {
+  left: 29px;
+  top: 175px;
+  font-family: var(--fontEncodeSansNarrow);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+.clock-gauge__lower-value {
+  left: 110px;
+  top: 140px;
+  width: 0;
+  height: 0;
+  overflow: visible;
+}
+.clock-gauge__lower-value--hidden {
+  visibility: hidden;
+}
+.clock-gauge__lower-hours {
+  left: 0;
+  top: 0;
+  font-size: 105px;
+  line-height: 0.92;
+}
+.clock-gauge__lower-minutes {
+  left: 120px;
+  top: 0;
+  font-size: 105px;
+  line-height: 0.92;
+}@charset "UTF-8";
+:root {
+  --fontGlobal: "GlobalDisplay-Regular", "Roboto Mono", "Roboto", Arial, sans-serif;
+  --fontGlobalBold: "GlobalDisplay-Black", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontGlobalSemiBold: "GlobalDisplay-SemiBold", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontGlobalBlack: var(--fontGlobalBold);
+  --fontCondensed:
+      "Roboto Mono", "RobotoMono-Regular", "GlobalDisplay-Regular", Arial, sans-serif;
+  --fontMono: "Roboto Mono", "RobotoMono-Regular", Arial, sans-serif;
+  --fontUbuntuMono: "Ubuntu Mono", "RobotoMono-Regular", monospace;
+  --fontFcu: "A350FCU", "Roboto Mono", monospace;
+  --fontFcuText: "Jost", "Roboto Condensed", "Roboto", Arial, sans-serif;
+  --fontEncodeSansNarrow: "Encode Sans Narrow", "Roboto Condensed", sans-serif;
+  --fontBreakerPanelPixel: "BreakerPanelPixel-Regular", "Roboto Condensed", Arial, sans-serif;
+  --fontMKP: "GlobalMKP-Regular", var(--fontCondensed), "Consolas", "Monaco", monospace;
+  --inig6000-color-black: black;
+  --inig6000-color-white: white;
+  --inig6000-color-whitesmoke: whitesmoke;
+  --fms-grey-label: #96999a;
+  --fms-grey-dim: #666;
+  --du-format-grey-dim: #666;
+  --fms-grey-dialog-bg: #4d4d4d;
+  --fms-grey-input-bg: #333;
+  --inig6000-color-terrain: #daa20a;
+  --inig6000-color-bevel-light: #b9b7c2;
+  --inig6000-color-bevel-dark: #5f6165;
+  --inig6000-color-bevel-fill: #7f8287;
+  --inig6000-color-toggle-frame: #3f7a5c;
+  --inig6000-color-label: var(--fms-grey-label);
+  --inig6000-font-size-label: 24px;
+  --inig6000-font-label: var(--fontGlobalBlack);
+  --inig6000-font-size-value: 32px;
+  --inig6000-font-value: "GlobalDisplay-Regular", "GlobalDisplay-Black", Arial, sans-serif;
+  --fms-line-h: 40px;
+  --du-resolution-zoom: 1.487;
+  --eicas-cas-font-size: calc(19.8px * var(--du-resolution-zoom));
+  --ecl-font-size: var(--eicas-cas-font-size);
+  --ecl-line-h: 31px;
+  --fms-menu-pad-x: 12px;
+  --fms-menu-pad-bottom: 12px;
+  --fms-menu-check-size: 18px;
+  --fms-menu-check-gap: 12px;
+  --fms-menu-label-indent: 42px;
+  --inig6000-color-lightblue: #0080ff;
+  --inig6000-color-blue: #052fff;
+  --inig6000-color-seablue: #000084;
+  --inig6000-color-red: #ff3636;
+  --inig6000-color-danger: var(--inig6000-color-red);
+  --inig6000-color-amber: #fcbd06;
+  --inig6000-color-yellow: yellow;
+  --inig6000-color-green: #49e700;
+  --inig6000-color-magenta: #f252ff;
+  --inig6000-color-cyan: hsl(195, 100%, 50%);
+  --inig6000-color-cyan-darken: hsl(195, 100%, 41%);
+  --inig6000-color-darken: #353535;
+  --inig6000-color-border: #a8abad;
+  --du-format-grey-label: #c3c3c3;
+  --du-format-color-border: #bebfc1;
+  --inig6000-color-menubar-button: #7f8287;
+  --inig6000-color-menubar-text: white;
+  --inig6000-color-menubar-tick-bg: #231f20;
+  --inig6000-color-menubar-submenu-bg: var(--fms-grey-dialog-bg);
+  --inig6000-color-menubar-submenu-border: var(--inig6000-color-border);
+  --inig6000-color-menubar-separator: var(--inig6000-color-border);
+  --inig6000-color-text-hightlight: var(--inig6000-color-cyan);
+  --inig6000-color-text-disabled: var(--inig6000-color-label);
+  --pfd-color-text-disabled: #949599;
+  --inig6000-color-text-modal-title: #bebebe;
+  --inig6000-color-text-warning: var(--inig6000-color-yellow);
+  --inig6000-color-text-info: var(--inig6000-color-cyan);
+  --inig6000-color-text-danger: var(--inig6000-color-danger);
+  --inig6000-color-text: white;
+  --inig6000-color-pfd-translucent-background: rgba(0, 0, 0, 0.6);
+  --inig6000-color-transparent: transparent;
+  --inig6000-color-map-ownship-fill: #ebebeb;
+  --inig6000-color-map-traffic-ta-offscale: #454500;
+  --inig6000-color-map-traffic-ra-offscale: #450000;
+  --inig6000-color-map-traffic-vector-rel: #4ecc3d;
+  --inig6000-color-map-traffic-halo: #1a1d21;
+  --inig6000-color-map-peaks-numerals: #a9a9a9;
+  --inig6000-color-map-peaks-light-grey: #d3d3d3;
+  --inig6000-color-map-terrain-caution: #fee700;
+  --inig6000-color-map-terrain-relative-red: #c0131e;
+  --inig6000-color-map-label-shadow: rgba(
+      0,
+      0,
+      0,
+      0.64
+  );
+  --inig6000-color-map-plan-north: rgb(
+      128,
+      128,
+      128
+  );
+  --inig6000-color-map-star-outline: rgba(
+      0,
+      0,
+      0,
+      0.5
+  );
+  --inig6000-color-map-plan-prior: #cccccc;
+  --inig6000-color-map-turn-arrow-bg: rgba(
+      40,
+      40,
+      40,
+      0.5
+  );
+  --inig6000-color-cas-warning: var(--inig6000-color-red);
+  --inig6000-color-cas-caution: var(--inig6000-color-yellow);
+  --inig6000-color-cas-advisory: var(--inig6000-color-cyan);
+  --inig6000-color-cas-status: var(--inig6000-color-white);
+  --inig6000-color-eicas-amber: var(--inig6000-color-cas-caution);
+  --fms-yellow: var(--inig6000-color-yellow);
+  --fms-green: var(--inig6000-color-green);
+  --fms-grey: var(--fms-grey-dim);
+  --fms-white: var(--inig6000-color-white);
+  --fms-cyan: var(--inig6000-color-cyan);
+  --fms-magenta: var(--inig6000-color-magenta);
+  --fms-color-data-general: var(--inig6000-color-white);
+  --fms-color-data-background: #c3c3c3;
+  --ini-ng-controls-bg: rgba(0, 0, 0, 0.6);
+  --ini-ng-controls-bg-2: rgba(255, 255, 255, 0.6);
+  --ini-ng-controls-items-bg: rgba(0, 0, 0, 0.2);
+  --ini-ng-controls-items-bg-2: rgba(255, 255, 255, 0.2);
+  --syn-green: var(--inig6000-color-green);
+  --syn-green-alt: var(--inig6000-color-green);
+  --syn-white: #ffffff;
+  --syn-black: #000000;
+  --syn-amber: var(--inig6000-color-yellow);
+  --syn-caution: var(--inig6000-color-yellow);
+  --syn-grey-inactive: #828282;
+  --syn-grey-structure: #6d6e70;
+  --syn-grey-wing: #6d6d6d;
+  --syn-grey-blockout: #4c4c4e;
+  --syn-grey-divider: #b3b3b3;
+  --syn-nacelle-light: #a7a9ac;
+  --syn-nacelle-mid: #969696;
+  --syn-nacelle-dark: #414042;
+  --syn-fault: var(--inig6000-color-magenta);
+  --syn-cyan: var(--inig6000-color-cyan);
+  --syn-magenta: var(--inig6000-color-magenta);
+}
+
+@font-face {
+  font-family: "RobotoMono-Bold";
+  src: url("/Fonts/RobotoMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-Black";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-Black.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalDisplay-SemiBold";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalDisplay-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/UbuntuMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "A350FCU";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/A350FCU-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/Jost-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/Jost-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/UbuntuMono-B.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Encode Sans Narrow";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/EncodeSansNarrow-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BreakerPanelPixel-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/BreakerPanelPixel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GlobalMKP-Regular";
+  src: url("/Pages/VCockpit/Instruments/ini-g6000-common/fonts/GlobalMKP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+html,
+body,
+#Mainframe,
+#Electricity {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#Electricity[state=off] {
+  display: none;
+}

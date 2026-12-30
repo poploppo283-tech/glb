@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="28">
+    <Component ID="CABIN_FOOD">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CABIN_FOOD" OwnerID="0">
+      <Components Count="12"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_JAPWAGBEEFBURGER" Node="SKEL_FOOD_JAPWAGBEEFBURGER" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_GRILALASCHINSALMON" Node="SKEL_FOOD_GRILALASCHINSALMON" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_GRILCHEESANDWICHES" Node="SKEL_FOOD_GRILCHEESANDWICHES" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_KFCCHICKTHIGBUCKET" Node="SKEL_FOOD_KFCCHICKTHIGBUCKET" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_WAGBEEFHOTDOGS" Node="SKEL_FOOD_WAGBEEFHOTDOGS" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_CHESUSASSORTMENT" Node="SKEL_FOOD_CHESUSASSORTMENT" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_CLASSUSBOATASSORTMENT" Node="SKEL_FOOD_CLASSUSBOATASSORTMENT" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_SALANDTUNSUSROLLS" Node="SKEL_FOOD_SALANDTUNSUSROLLS" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_SEAFRUSELECTION" Node="SKEL_FOOD_SEAFRUSELECTION" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_TROPFRUSELECTION" Node="SKEL_FOOD_TROPFRUSELECTION" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_CHEDESSASSORTMENT" Node="SKEL_FOOD_CHEDESSASSORTMENT" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_FOOD_CHECAKEASSORTMENT" Node="SKEL_FOOD_CHECAKEASSORTMENT" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CABIN_DRINKS" OwnerID="0">
+      <Components Count="12"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_COCACOLA" Node="SKEL_DRINKS_COCACOLA" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_COCACOLAZERO" Node="SKEL_DRINKS_COCACOLAZERO" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_7UP" Node="SKEL_DRINKS_7UP" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_FANTA" Node="SKEL_DRINKS_FANTA" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_ICETEA" Node="SKEL_DRINKS_ICETEA" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_STILLWATER" Node="SKEL_DRINKS_STILLWATER" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_SPARKLINGWATER" Node="SKEL_DRINKS_SPARKLINGWATER" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_REDWINE" Node="SKEL_DRINKS_REDWINE" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_WHITEWINE" Node="SKEL_DRINKS_WHITEWINE" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_CHAMPAGNE" Node="SKEL_DRINKS_CHAMPAGNE" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_WHISKEY" Node="SKEL_DRINKS_WHISKEY" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_DRINKS_BEER" Node="SKEL_DRINKS_BEER" OwnerID="15">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <VisibilityCodes Count="24">
+    <Visibility OwnerID="3">
+      <Parameter>
+        <Code StringID="5468343616053185404"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="4">
+      <Parameter>
+        <Code StringID="2861828017718854738"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="5">
+      <Parameter>
+        <Code StringID="13991291589826253625"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="6">
+      <Parameter>
+        <Code StringID="18383456915061316110"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="7">
+      <Parameter>
+        <Code StringID="1910480974866025829"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="8">
+      <Parameter>
+        <Code StringID="8563401949113516619"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="9">
+      <Parameter>
+        <Code StringID="10613608053685687584"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="10">
+      <Parameter>
+        <Code StringID="918482275020410917"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="16799365843404195662"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="1317809776501265974"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="17858322814407311709"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="11205436478828318323"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="15196223034718108000"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="13742699864448284238"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="6569533940910661925"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="7358751462533802002"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="20">
+      <Parameter>
+        <Code StringID="9476635256981503865"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="21">
+      <Parameter>
+        <Code StringID="17282547550655066199"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="741895020917958460"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="10790548973355442745"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="24">
+      <Parameter>
+        <Code StringID="8080574731510297938"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="25">
+      <Parameter>
+        <Code StringID="5960972343234466873"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="26">
+      <Parameter>
+        <Code StringID="13197214018920416082"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="27">
+      <Parameter>
+        <Code StringID="15812658200882842748"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <Strings Count="24">
+    <18383456915061316110>(L:INI_CABIN_SEAT_2_FOOD, Number) 4 ==</18383456915061316110>
+    <7358751462533802002>(L:INI_CABIN_SEAT_2_DRINK, Number) 4 ==</7358751462533802002>
+    <10613608053685687584>(L:INI_CABIN_SEAT_2_FOOD, Number) 7 ==</10613608053685687584>
+    <918482275020410917>(L:INI_CABIN_SEAT_2_FOOD, Number) 8 ==</918482275020410917>
+    <6569533940910661925>(L:INI_CABIN_SEAT_2_DRINK, Number) 3 ==</6569533940910661925>
+    <1317809776501265974>(L:INI_CABIN_SEAT_2_FOOD, Number) 10 ==</1317809776501265974>
+    <13991291589826253625>(L:INI_CABIN_SEAT_2_FOOD, Number) 3 ==</13991291589826253625>
+    <10790548973355442745>(L:INI_CABIN_SEAT_2_DRINK, Number) 8 ==</10790548973355442745>
+    <5960972343234466873>(L:INI_CABIN_SEAT_2_DRINK, Number) 10 ==</5960972343234466873>
+    <741895020917958460>(L:INI_CABIN_SEAT_2_DRINK, Number) 7 ==</741895020917958460>
+    <8563401949113516619>(L:INI_CABIN_SEAT_2_FOOD, Number) 6 ==</8563401949113516619>
+    <16799365843404195662>(L:INI_CABIN_SEAT_2_FOOD, Number) 9 ==</16799365843404195662>
+    <13742699864448284238>(L:INI_CABIN_SEAT_2_DRINK, Number) 2 ==</13742699864448284238>
+    <2861828017718854738>(L:INI_CABIN_SEAT_2_FOOD, Number) 2 ==</2861828017718854738>
+    <8080574731510297938>(L:INI_CABIN_SEAT_2_DRINK, Number) 9 ==</8080574731510297938>
+    <13197214018920416082>(L:INI_CABIN_SEAT_2_DRINK, Number) 11 ==</13197214018920416082>
+    <17282547550655066199>(L:INI_CABIN_SEAT_2_DRINK, Number) 6 ==</17282547550655066199>
+    <17858322814407311709>(L:INI_CABIN_SEAT_2_FOOD, Number) 11 ==</17858322814407311709>
+    <15196223034718108000>(L:INI_CABIN_SEAT_2_DRINK, Number) 1 ==</15196223034718108000>
+    <1910480974866025829>(L:INI_CABIN_SEAT_2_FOOD, Number) 5 ==</1910480974866025829>
+    <11205436478828318323>(L:INI_CABIN_SEAT_2_FOOD, Number) 12 ==</11205436478828318323>
+    <9476635256981503865>(L:INI_CABIN_SEAT_2_DRINK, Number) 5 ==</9476635256981503865>
+    <5468343616053185404>(L:INI_CABIN_SEAT_2_FOOD, Number) 1 ==</5468343616053185404>
+    <15812658200882842748>(L:INI_CABIN_SEAT_2_DRINK, Number) 12 ==</15812658200882842748>
+  </Strings>
+</ModelBehaviors>

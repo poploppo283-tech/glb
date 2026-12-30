@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="26">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_LANDING_WING_BELLY" OwnerID="0">
+      <Components Count="2"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="MLG_L_DOORS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="MLG_R_DOORS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_WING_BELLY" OwnerID="0">
+      <Components Count="5"/>
+      <Animations Count="6"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_WING_BELLY_DOOR_REAR_ACCESS" Node="EXT_WING_BELLY_DOOR_REAR_ACCESS" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_REAR_ACCESS/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_WING_BELLY_DOOR_AFT_SERVICE" Node="EXT_WING_BELLY_DOOR_AFT_SERVICE" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_AFT_SERVICE/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_WING_BELLY_DOOR_AC_POWER" Node="EXT_WING_BELLY_DOOR_AC_POWER" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_AC_POWER/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_WING_BELLY_PANELS_WATER" Node="EXT_WING_BELLY_PANELS_WATER" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_WATER/>
+      </PartIDs>
+    </Component>
+    <Component ID="EXT_WING_BELLY_DOOR_FAIRING_ACCESS" Node="EXT_WING_BELLY_DOOR_FAIRING_ACCESS" OwnerID="5">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <DOOR_BELLY_FAIRING_ACCESS/>
+      </PartIDs>
+    </Component>
+    <Component ID="RUNWAY_DIRT" OwnerID="0">
+      <Components Count="14"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY" Node="REGULAR_WING_BELLY" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_DOOR_AC_POWER" Node="REGULAR_WING_BELLY_DOOR_AC_POWER" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_DOOR_AFT_SERVICE" Node="REGULAR_WING_BELLY_DOOR_AFT_SERVICE" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_DOOR_REAR_ACCESS" Node="REGULAR_WING_BELLY_DOOR_REAR_ACCESS" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_GEAR_1_CENTER_DOOR" Node="REGULAR_WING_BELLY_GEAR_1_CENTER_DOOR" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_GEAR_1_SIDE_DOOR" Node="REGULAR_WING_BELLY_GEAR_1_SIDE_DOOR" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_GEAR_2_CENTER_DOOR" Node="REGULAR_WING_BELLY_GEAR_2_CENTER_DOOR" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_GEAR_2_SIDE_DOOR" Node="REGULAR_WING_BELLY_GEAR_2_SIDE_DOOR" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_WING_BELLY_PANELS_WATER" Node="REGULAR_WING_BELLY_PANELS_WATER" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_SPLASH_WING_BELLY" Node="RUNWAY_SPLASH_WING_BELLY" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_WING_BELLY" Node="RUNWAY_WING_BELLY" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_WING_BELLY_DOOR_AC_POWER" Node="RUNWAY_WING_BELLY_DOOR_AC_POWER" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_WING_BELLY_DOOR_AFT_SERVICE" Node="RUNWAY_WING_BELLY_DOOR_AFT_SERVICE" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_WING_BELLY_PANELS_WATER" Node="RUNWAY_WING_BELLY_PANELS_WATER" OwnerID="11">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="5">
+    <MouseRect OwnerID="6" Lock="False" HighlightNodeId="EXT_WING_BELLY_DOOR_REAR_ACCESS" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="273487137895073039"/>
+          <IMDrag StringID="16309721480337758979"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="10050625887216344997"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_REAR_ACCESS</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="7" Lock="False" HighlightNodeId="EXT_WING_BELLY_DOOR_AFT_SERVICE" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="4087551545059017276"/>
+          <IMDrag StringID="15647119349508955184"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="4686163645478866892"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_AFT_SERVICE</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="8" Lock="False" HighlightNodeId="EXT_WING_BELLY_DOOR_AC_POWER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="14397428018790666553"/>
+          <IMDrag StringID="18137180547372335215"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="10729451977637444563"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_AC_POWER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="9" Lock="False" HighlightNodeId="EXT_WING_BELLY_PANELS_WATER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="16495172489253978557"/>
+          <IMDrag StringID="3108709877977903840"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="8065909116679055489"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_WATER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="10" Lock="False" HighlightNodeId="EXT_WING_BELLY_DOOR_FAIRING_ACCESS" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="5613209156887797543"/>
+          <IMDrag StringID="13241106273422566038"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="10426257920426046476"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_BELLY_FAIRING_ACCESS</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="10">
+    <Animation OwnerID="2" Name="GEAR_1" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="332629592905661362"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="GEAR_2" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="16803812074649720392"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="3" Name="GEAR_1_DOOR" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="10.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="20">
+        <Code StringID="7823060186797777878"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="4" Name="GEAR_2_DOOR" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="10.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="20">
+        <Code StringID="7182991988715553169"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_CARGO" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="3847294350521089290"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_REAR_ACCESS" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="17394595560076269396"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_AFT_SERVICE" Guid="{3431DB00-E600-5CE9-0099-5E6650BD3001}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="7916239516372876108"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_AC_POWER" Guid="{196388E0-3D00-3AC8-00D0-0B2B80E09578}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="15622973128980845461"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_WATER" Guid="{2A3E9A80-7400-8147-008A-4A9800358482}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="13978763374708049366"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_BELLY_FAIRING_ACCESS" Guid="{55C4A580-0E00-D2C9-80F9-FB6E00188D36}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="14237940066700732256"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="14">
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="20">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="21">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="24">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="25">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <InputEvents>
+    <Instances Count="5">
+      <InputEvent OwnerID="6" ID="COMMON_EXT_REAR_ACCESS">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="1453150762413765001"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="7" ID="COMMON_EXT_AFT_SERVICE">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="11661344302808004639"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="8" ID="COMMON_EXT_AC_POWER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="17420277776083047464"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="9" ID="COMMON_EXT_WATER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="4056219799449101644"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="10" ID="COMMON_EXT_BELLY_FAIRING_ACCESS">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="10067912879595881090"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="32">
+    <16309721480337758979>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_REAR_ACCESS_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Dec) g0 } :0</16309721480337758979>
+    <3847294350521089290>(A:INTERACTIVE POINT OPEN:5, Percent)</3847294350521089290>
+    <10426257920426046476>'FAIRING ACCESS'</10426257920426046476>
+    <273487137895073039>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_REAR_ACCESS_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_REAR_ACCESS_Dec) g1 } :1</273487137895073039>
+    <11661344302808004639>p0 if{ (L:1:Anim_EXT_AFT_SERVICE_Position) ! (&gt;L:1:Anim_EXT_AFT_SERVICE_Position) }</11661344302808004639>
+    <5613209156887797543>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Dec) g1 } :1</5613209156887797543>
+    <17420277776083047464>p0 if{ (L:1:Anim_EXT_AC_POWER_Position) ! (&gt;L:1:Anim_EXT_AC_POWER_Position) }</17420277776083047464>
+    <10992749366997106479>p0</10992749366997106479>
+    <15647119349508955184>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AFT_SERVICE_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Dec) g0 } :0</15647119349508955184>
+    <14397428018790666553>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AC_POWER_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Dec) g1 } :1</14397428018790666553>
+    <4087551545059017276>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AFT_SERVICE_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AFT_SERVICE_Dec) g1 } :1</4087551545059017276>
+    <559538425760887104>(A:RUNWAY DIRT PCT, Percent over 100)</559538425760887104>
+    <16803812074649720392>(A:GEAR ANIMATION POSITION:2, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } }</16803812074649720392>
+    <7916239516372876108>(L:1:Anim_EXT_AFT_SERVICE_Position) 100 *</7916239516372876108>
+    <4056219799449101644>p0 if{ (L:1:Anim_EXT_WATER_Position) ! (&gt;L:1:Anim_EXT_WATER_Position) }</4056219799449101644>
+    <17394595560076269396>(L:1:Anim_EXT_REAR_ACCESS_Position) 100 *</17394595560076269396>
+    <14237940066700732256>(L:1:Anim_EXT_BELLY_FAIRING_ACCESS_Position) 100 *</14237940066700732256>
+    <18137180547372335215>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_AC_POWER_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_AC_POWER_Dec) g0 } :0</18137180547372335215>
+    <8065909116679055489>'WATER'</8065909116679055489>
+    <10067912879595881090>p0 if{ (L:1:Anim_EXT_BELLY_FAIRING_ACCESS_Position) ! (&gt;L:1:Anim_EXT_BELLY_FAIRING_ACCESS_Position) }</10067912879595881090>
+    <1453150762413765001>p0 if{ (L:1:Anim_EXT_REAR_ACCESS_Position) ! (&gt;L:1:Anim_EXT_REAR_ACCESS_Position) }</1453150762413765001>
+    <7182991988715553169>(A:GEAR ANIMATION POSITION:2, percent) 2 * 0 max 100 min sp0 l0 100 l0 - min 15 / 10 * 0 max 10 min (L:INI_GEAR_MAIN_DOORS_RELEASED, Number) 10 * max</7182991988715553169>
+    <15622973128980845461>(L:1:Anim_EXT_AC_POWER_Position) 100 *</15622973128980845461>
+    <13241106273422566038>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_BELLY_FAIRING_ACCESS_Dec) g0 } :0</13241106273422566038>
+    <10050625887216344997>'REAR ACCESS'</10050625887216344997>
+    <332629592905661362>(A:GEAR ANIMATION POSITION:1, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } }</332629592905661362>
+    <16495172489253978557>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_WATER_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Dec) g1 } :1</16495172489253978557>
+    <4686163645478866892>'AFT SERVICE'</4686163645478866892>
+    <10729451977637444563>'AC POWER'</10729451977637444563>
+    <7823060186797777878>(A:GEAR ANIMATION POSITION:1, percent) 2 * 0 max 100 min sp0 l0 100 l0 - min 15 / 10 * 0 max 10 min (L:INI_GEAR_MAIN_DOORS_RELEASED, Number) 10 * max</7823060186797777878>
+    <13978763374708049366>(L:1:Anim_EXT_WATER_Position) 100 *</13978763374708049366>
+    <3108709877977903840>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_WATER_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_WATER_Dec) g0 } :0</3108709877977903840>
+  </Strings>
+</ModelBehaviors>

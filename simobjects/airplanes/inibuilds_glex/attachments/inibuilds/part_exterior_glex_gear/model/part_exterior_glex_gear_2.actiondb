@@ -1,0 +1,154 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_GEAR">
+		<Action Name="COMMON_EXT_GPU_PANEL_DC_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_DC_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_DC_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_PANEL_DC_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_DC_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_DC_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_PANEL_DC_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_DC_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_DC_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_PANEL_AC_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_AC_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_AC_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_PANEL_AC_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_AC_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_AC_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_PANEL_AC_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_PANEL_AC_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_PANEL_AC_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_DC_STOWED_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_DC_STOWED_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_DC_STOWED_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_DC_STOWED_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_DC_STOWED_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_DC_STOWED_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_DC_STOWED_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_DC_STOWED_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_DC_STOWED_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_AC_STOWED_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_AC_STOWED_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_AC_STOWED_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_AC_STOWED_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_AC_STOWED_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_AC_STOWED_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_GPU_AC_STOWED_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_GPU_AC_STOWED_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_GPU_AC_STOWED_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CHOCK_R_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CHOCK_R_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CHOCK_R_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CHOCK_R_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CHOCK_R_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CHOCK_R_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_CHOCK_R_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_CHOCK_R_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_CHOCK_R_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

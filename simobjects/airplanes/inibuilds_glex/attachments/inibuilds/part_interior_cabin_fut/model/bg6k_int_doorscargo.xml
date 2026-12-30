@@ -1,0 +1,12 @@
+<ModelInfo>
+	<LODS>
+		<LOD minSize="4" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_DoorsCargo_LOD00.gltf"/>
+		<LOD minSize="3" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_DoorsCargo_LOD01.gltf"/>
+		<LOD minSize="2" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_DoorsCargo_LOD02.gltf"/>
+		<LOD minSize="1" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_DoorsCargo_LOD03.gltf"/>
+		<LOD minSize="0" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_DoorsCargo_LOD04.gltf"/>
+	</LODS>
+	<Behaviors Compiled="True" Version="2" Revision="1">
+		<IncludeBase RelativeFile="BG6k_INT_DoorsCargo.behavior.xml"/>
+	</Behaviors>
+</ModelInfo>

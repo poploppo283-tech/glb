@@ -1,0 +1,1691 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+
+<SimBase.Document Type="Checklist" version="1,0">
+    <Checklist.Checklist>
+        <Step ChecklistStepId="PREFLIGHT_GATE">
+            <Page SubjectTT="TT:GLOBAL.COCKPIT_SAFETY_CHECK">
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.FIRE_HANDLES">
+                    <ForceCamera Name="OVHD_FIRE_HANDLES"/>
+                    <Instrument Id="LEVER_FIRE_ENG_L"/>
+                    <Instrument Id="LEVER_FIRE_APU"/>
+                    <Instrument Id="LEVER_FIRE_ENG_R"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FIRE_HANDLES" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FIRE_HANDLES.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.FIRE_HANDLES.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.HYD_PUMPS_OFF">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_1B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_2B"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.HYD_PUMPS_OFF" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.HYD_PUMPS_OFF.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.HYD_PUMPS_OFF.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.NW_STEER_OFF">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="TOGGLE_NOSE_STEER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.NW_STEER_OFF" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.NW_STEER_OFF.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.NW_STEER_OFF.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.GEAR_DN">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="GEAR_LEVER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.GEAR_DN" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.GEAR_DN.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.GEAR_DN.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.SPOILER">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_SPOILERS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.SPOILER" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.SPOILER.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.SPOILER.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.THR_LEVERS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="THROTTLE_ENG_1"/>
+                    <Instrument Id="THROTTLE_ENG_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.THR_LEVERS" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.THR_LEVERS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.THR_LEVERS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.ENG_SWS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_1"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.ENG_SWS" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.ENG_SWS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.ENG_SWS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.FLAPS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FLAPS" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FLAPS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.FLAPS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.RAT">
+                    <ForceCamera Name="LWR_PEDESTAL"/>
+                    <Instrument Id="RAT_HANDLE"/>
+                    <Instrument Id="CENTRAL_PEDESTAL_374"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.RAT" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.RAT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.RAT.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.GEAR_MAN_RELEASE">
+                    <ForceCamera Name="LWR_PEDESTAL"/>
+                    <Instrument Id="LANDING_GEAR_LEVER_GEAR_EMERGENCY"/>
+                    <Instrument Id="CENTRAL_PEDESTAL_374"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.GEAR_MAN_RELEASE" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.GEAR_MAN_RELEASE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.GEAR_MAN_RELEASE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.BATT_ON">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_BAT_MASTER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.BATT_ON" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.BATT_ON.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.BATT_ON.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.EXT_AC">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_EXT_AC"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EXT_AC" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EXT_AC.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.EXT_AC.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.EXT_DC">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_EXT_DC"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EXT_DC" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EXT_DC.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.EXT_DC.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB">
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EMS_CB_STAT">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_STAT_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_STAT" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_STAT.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EMS_CB_STAT.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EMS_CB_TEST">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_TEST_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_TEST" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_TEST.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EMS_CB_TEST.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_LEFT">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_LEFT" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_LEFT.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_LEFT.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_RIGHT">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_RIGHT" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_RIGHT.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EMS_CB_FIRE_RIGHT.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.SAFETY_CHECK.ECL_RESET">
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX2" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.ECL_RESET_INDEX2.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.NAV_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_NAVIGATION"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.NAV_LTS" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.NAV_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.NAV_LTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.COCKPIT_LTS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="LIGHTING_KNOB_LIGHT_POTENTIOMETER"/>
+                    <Instrument Id="TOGGLE_LX_PB"/>
+                    <Instrument Id="TOGGLE_LX_MASTER_INTEG"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.COCKPIT_LTS" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.COCKPIT_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.COCKPIT_LTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.APU_START">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.APU_START" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.APU_START.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.APU_START.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING">
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.APU_RUNNING1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_EXT_AC"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING1" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.APU_RUNNING2">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_EXT_DC"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING2" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.APU_RUNNING2.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.HYD3A_ON">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.HYD3A_ON" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.HYD3A_ON.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.HYD3A_ON.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SAFETY_CHECK.PARKBRAKE">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="LANDING_GEAR_LEVER_PARKINGBRAKE"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.PARKBRAKE" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.PARKBRAKE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SAFETY_CHECK.PARKBRAKE.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.SAFETY_CHECK.EFB">
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EFB1">
+                        <ForceCamera Name="CPT_EFB"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EFB1" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EFB1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EFB1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EFB2">
+                        <ForceCamera Name="CPT_EFB"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EFB2" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EFB2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EFB2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.EFB3">
+                        <ForceCamera Name="CPT_EFB"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.EFB3" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.EFB3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.EFB3.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS">
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS1">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS1" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS2">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS2" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS3">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS3" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS4">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS4" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS5">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS5" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS6">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS6" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS6.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS7">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS7" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS7.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS7.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS8">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS8" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS8.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS8.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS9">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS9" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS9.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS9.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.SAFETY_CHECK.FMS10">
+                        <ForceCamera Name="LWR_DISPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.SAFETY_CHECK.FMS10" ExpectationTT="TT:GLOBAL.SAFETY_CHECK.FMS10.ACTION"/>
+                        <Clue Name="TT:GLOBAL.SAFETY_CHECK.FMS10.CLUE"/>
+                    </Checkpoint>
+                </Block>
+            </Page>
+            <Page SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION">
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PAXOXY">
+                    <ForceCamera Name="FO_SIDE_CONSOLE"/>
+                    <Instrument Id="KNOB_PAX_OXY_SEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PAXOXY" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PAXOXY.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PAXOXY.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CVR">
+                    <ForceCamera Name="FO_SIDE_CONSOLE"/>
+                    <Instrument Id="BUTTON_CVR_TEST"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CVR" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CVR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CVR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ELT">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_ELT"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ELT" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ELT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ELT.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL1">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL4">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL5">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_1B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL6">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL6" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL6.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL7">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_1B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL7" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL7.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL7.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL8">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL8" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL8.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL8.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL9">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_2B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL9" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL9.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL9.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL10">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL10" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL10.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL10.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL11">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_2B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL11" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL11.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL11.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL12">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL12" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL12.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL12.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL13">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_3B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL13" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL13.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL13.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL14">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL14" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL14.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL14.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL15">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_3B"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL15" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL15.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL15.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL16">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL16" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL16.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL16.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL17">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL17" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL17.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL17.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HYDPANEL18">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL18" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL18.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HYDPANEL18.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CABOUT">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_MISC_CABIN_OUT"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CABOUT" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CABOUT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CABOUT.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CABPWR">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_MISC_CABIN_PWR"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CABPWR" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CABPWR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CABPWR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_AURALWARN">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_AURAL_WRN_1"/>
+                    <Instrument Id="SWITCH_AURAL_WRN_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_AURALWARN" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_AURALWARN.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_AURALWARN.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FUELPANEL1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_FUEL_AUX_L"/>
+                        <Instrument Id="SWITCH_FUEL_PRI_L"/>
+                        <Instrument Id="SWITCH_FUEL_RECIRC_L"/>
+                        <Instrument Id="SWITCH_XFEED_SOV"/>
+                        <Instrument Id="SWITCH_FUEL_AUX_R"/>
+                        <Instrument Id="SWITCH_FUEL_PRI_R"/>
+                        <Instrument Id="SWITCH_FUEL_RECIRC_R"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FUELPANEL2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FUELPANEL3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_FUEL_WING_XFR"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FUELPANEL4">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_AFT_XFR_MODE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FUELPANEL4.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ENGPANEL1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_IGNITION"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ENGPANEL2">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ENG_START"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ENGPANEL3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_ENG_L_MODE"/>
+                        <Instrument Id="TOGGLE_ENG_R_MODE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ENGPANEL3.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_TEMPKNOBS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_COCKPIT_TEMP"/>
+                    <Instrument Id="KNOB_FWD_TEMP"/>
+                    <Instrument Id="KNOB_AFT_TEMP"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_TEMPKNOBS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_TEMPKNOBS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_TEMPKNOBS.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BLEEDAC1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_AIR_RECIRC"/>
+                        <Instrument Id="SWITCH_AIR_TRM"/>
+                        <Instrument Id="SWITCH_AIR_RAM"/>
+                        <Instrument Id="SWITCH_AUX_PRESS"/>
+                        <Instrument Id="SWITCH_L_PACK"/>
+                        <Instrument Id="SWITCH_R_PACK"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BLEEDAC2">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="GUARD_AIR_RAM"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BLEEDAC3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="GUARD_AUX_PRESS"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BLEEDAC4">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_PACK_CTRL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BLEEDAC5">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_L_ENG_BLEED"/>
+                        <Instrument Id="KNOB_R_ENG_BLEED"/>
+                        <Instrument Id="KNOB_XBLEED_MODE"/>
+                        <Instrument Id="KNOB_APU_BLEED"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BLEEDAC5.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ANTIICE1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ICE_L_COWL"/>
+                        <Instrument Id="KNOB_ICE_R_COWL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ANTIICE2">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ICE_WING"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ANTIICE3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_WING_XBLEED"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ANTIICE3.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_PRESS_MAN"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL2">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_EMER_DEPRESS"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL3">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="SWITCH_OUTFLOW_VLV_1"/>
+                        <Instrument Id="SWITCH_OUTFLOW_VLV_2"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL4">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="GUARD_DITCHING"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL5">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_LDG_ELEV_MAN"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PRESSPANEL6">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="TOGGLE_PRESS_RATE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL6" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PRESSPANEL6.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_WDHSL">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_WINDSHIELD_HT_L"/>
+                    <Instrument Id="KNOB_WINDSHIELD_HT_R"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_WDHSL" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_WDHSL.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_WDHSL.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EXTLTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_WING"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_LOGO"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EXTLTS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EXTLTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EXTLTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMERLTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_EMER_LIGHTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMERLTS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMERLTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMERLTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_COMPASS">
+                    <ForceCamera Name="COMPASS"/>
+                    <Instrument Id="STBY_COMPASS_LATCH"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_COMPASS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_COMPASS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_COMPASS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HUD">
+                    <ForceCamera Name="HUD"/>
+                    <Instrument Id="HUD_GLASS_HOLDER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HUD" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HUD.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HUD.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_HUDBRT">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="ROTARY_HUD_CPT"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_HUDBRT" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_HUDBRT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_HUDBRT.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CVS">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CVS1">
+                        <ForceCamera Name="Pilot"/>
+                        <Instrument Id="PUSH_HUD_CPT"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CVS1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CVS1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CVS1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CVS2">
+                        <ForceCamera Name="Pilot"/>
+                        <Instrument Id="ROTARY_CVS_CPT"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CVS2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CVS2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CVS2.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP1">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                        <Instrument Id="BUTTON_CTP_LSK_1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP2">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_LSK_3_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP3">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                        <Instrument Id="BUTTON_CTP_LSK_2_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP4">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_LSK_1_1"/>
+                        <Instrument Id="BUTTON_CTP_LSK_2_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP5">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_RSK_1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP6">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                        <Instrument Id="BUTTON_CTP_RSK_1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP6" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP6.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP7">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_LSK_1_1"/>
+                        <Instrument Id="ROTARY_CTP_TUNE_BIG_1"/>
+                        <Instrument Id="ROTARY_CTP_TUNE_SMALL_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP7" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP7.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP7.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP8">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                        <Instrument Id="BUTTON_CTP_RSK_2_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP8" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP8.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP8.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP9">
+                        <ForceCamera Name="CTP"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP9" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP9.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP9.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_CTP12">
+                        <ForceCamera Name="CTP"/>
+                        <Instrument Id="BUTTON_CTP_LSK_3_1"/>
+                        <Instrument Id="BUTTON_CTP_RSK_3_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP12" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_CTP12.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_CTP12.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_SRC">
+                    <ForceCamera Name="CTP"/>
+                    <Instrument Id="BUTTON_CTP_SRC_NAV_1"/>
+                    <Instrument Id="BUTTON_CTP_SRC_FMS_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_SRC" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_SRC.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_SRC.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FULLHALF">
+                    <ForceCamera Name="CTP"/>
+                    <Instrument Id="BUTTON_CTP_PFD_FULL_1"/>
+                    <Instrument Id="BUTTON_CTP_PFD_MAP_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FULLHALF" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FULLHALF.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FULLHALF.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_BARO">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="ROTARY_CTP_BARO_BIG_1"/>
+                    <Instrument Id="ROTARY_CTP_BARO_SMALL_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_BARO" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_BARO.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_BARO.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP1">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="AUTOPILOT_PUSH_FLIGHTDIRECTOR"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP2">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="AUTOPILOT_KNOB_SPEED"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP3">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="AUTOPILOT_KNOB_SPEED"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP4">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="AUTOPILOT_KNOB_HEADING"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP5">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="BUTTON_FCP_CPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_FCP6">
+                        <ForceCamera Name="AUTOPILOT_PANEL"/>
+                        <Instrument Id="AUTOPILOT_KNOB_ALTITUDE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP6" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_FCP6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_FCP6.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PUSHER">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="TOGGLE_STALL_PUSHER_1"/>
+                    <Instrument Id="TOGGLE_STALL_PUSHER_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PUSHER" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PUSHER.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PUSHER.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST1">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_TEST_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST2">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK2_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST3">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK2_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST5">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK3_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST6">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK3_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST6" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST6.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST7">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK4_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST7" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST7.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST7.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST8">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK4_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST8" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST8.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST8.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST9">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK5_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST9" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST9.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST9.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST10">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK5_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST10" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST10.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST10.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST11">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK6_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST11" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST11.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST11.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST12">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK6_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST12" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST12.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST12.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST13">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_NEXT_PG_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST13" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST13.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST13.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST14">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_LSK1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST14" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST14.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST14.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_EMSTEST15">
+                        <ForceCamera Name="CPT_SIDE_PANEL"/>
+                        <Instrument Id="BUTTON_EMS_RSK1_1"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST15" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST15.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_EMSTEST15.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_PFDMFW">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_PFDMFW" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_PFDMFW.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_PFDMFW.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ISI">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="BUTTON_ISI_BARO"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ISI" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ISI.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ISI.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_TAWS">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="SWITCH_TAWS_GS"/>
+                    <Instrument Id="SWITCH_TAWS_FLAPS"/>
+                    <Instrument Id="SWITCH_TAWS_TERRAIN"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_TAWS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_TAWS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_TAWS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_ACP">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="KNOB_ACP_VHF1_1"/>
+                    <Instrument Id="KNOB_ACP_VHF2_1"/>
+                    <Instrument Id="KNOB_ACP_VHF1_2"/>
+                    <Instrument Id="KNOB_ACP_VHF2_2"/>
+                    <Instrument Id="BUTTON_ACP_VHF1_2"/>
+                    <Instrument Id="BUTTON_ACP_VHF1_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_ACP" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_ACP.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_ACP.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP">
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_RSP1">
+                        <ForceCamera Name="PEDESTAL"/>
+                        <Instrument Id="KNOB_RSP_L_DSPL"/>
+                        <Instrument Id="KNOB_RSP_CTRL_DSPL"/>
+                        <Instrument Id="KNOB_RSP_R_DSPL"/>
+                        <Instrument Id="KNOB_RSP_LWR_DSPL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP1" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_RSP1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_RSP2">
+                        <ForceCamera Name="PEDESTAL"/>
+                        <Instrument Id="KNOB_RSP_DISPLAYS_MODE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP2" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_RSP2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_RSP3">
+                        <ForceCamera Name="PEDESTAL"/>
+                        <Instrument Id="KNOB_RSP_TUNE"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP3" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_RSP3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_RSP4">
+                        <ForceCamera Name="Pilot"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP4" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_RSP4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_RSP5">
+                        <ForceCamera Name="CoPilot"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP5" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_RSP5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_RSP5.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_GNDSPLR">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="TOGGLE_GND_LIFT"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_GNDSPLR" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_GNDSPLR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_GNDSPLR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_AILRUDTRIMS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_KNOB_AILERONTRIM"/>
+                    <Instrument Id="HANDLING_KNOB_RUDDERTRIM"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_AILRUDTRIMS" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_AILRUDTRIMS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_AILRUDTRIMS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.COCKPIT_PREPARATION_STABTRIM">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.COCKPIT_PREPARATION_STABTRIM" ExpectationTT="TT:GLOBAL.COCKPIT_PREPARATION_STABTRIM.ACTION"/>
+                    <Clue Name="TT:GLOBAL.COCKPIT_PREPARATION_STABTRIM.CLUE"/>
+                </Checkpoint>
+            </Page>
+            <Page SubjectTT="TT:GLOBAL.BEFORE_START">
+                <Checkpoint Id="GLOBAL.BEFORE_START_OXYQTY">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_OXYQTY" ExpectationTT="TT:GLOBAL.BEFORE_START_OXYQTY.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_OXYQTY.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_OXYMASK">
+                    <ForceCamera Name="CPT_SIDE_CONSOLE"/>
+                    <Instrument Id="BUTTON_OXY_MASK_TEST_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_OXYMASK" ExpectationTT="TT:GLOBAL.BEFORE_START_OXYMASK.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_OXYMASK.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_SIGNS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_PAX_SMKG"/>
+                    <Instrument Id="TOGGLE_PAX_BELTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_SIGNS" ExpectationTT="TT:GLOBAL.BEFORE_START_SIGNS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_SIGNS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_DOORS">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_DOORS" ExpectationTT="TT:GLOBAL.BEFORE_START_DOORS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_DOORS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_HYDPUMPS1">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_1B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_2B"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_HYDPUMPS1" ExpectationTT="TT:GLOBAL.BEFORE_START_HYDPUMPS1.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_HYDPUMPS1.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_HYDPUMPS2">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_HYDPUMPS2" ExpectationTT="TT:GLOBAL.BEFORE_START_HYDPUMPS2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_HYDPUMPS2.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_BEACON">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_BEACON"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_BEACON" ExpectationTT="TT:GLOBAL.BEFORE_START_BEACON.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_BEACON.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_PARKBRAKE">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="LANDING_GEAR_LEVER_PARKINGBRAKE"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_PARKBRAKE" ExpectationTT="TT:GLOBAL.BEFORE_START_PARKBRAKE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_PARKBRAKE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_CAS">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_CAS" ExpectationTT="TT:GLOBAL.BEFORE_START_CAS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_CAS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.BEFORE_START_XPNDR">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="BUTTON_CTP_RSK_3_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.BEFORE_START_XPNDR" ExpectationTT="TT:GLOBAL.BEFORE_START_XPNDR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.BEFORE_START_XPNDR.CLUE"/>
+                </Checkpoint>
+            </Page>
+            <Page SubjectTT="TT:GLOBAL.ENG_START">
+                <Checkpoint Id="GLOBAL.ENG_START_AUTO">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_ENG_START"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.ENG_START_AUTO" ExpectationTT="TT:GLOBAL.ENG_START_AUTO.ACTION"/>
+                    <Clue Name="TT:GLOBAL.ENG_START_AUTO.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.ENG_START_RUN">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_1"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.ENG_START_RUN" ExpectationTT="TT:GLOBAL.ENG_START_RUN.ACTION"/>
+                    <Clue Name="TT:GLOBAL.ENG_START_RUN.CLUE"/>
+                </Checkpoint>
+            </Page>
+            <Page SubjectTT="TT:GLOBAL.AFTER_START">
+                <Checkpoint Id="GLOBAL.AFTER_START_APU">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_APU" ExpectationTT="TT:GLOBAL.AFTER_START_APU.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_APU.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.AFTER_START_AC">
+                    <Checkpoint Id="GLOBAL.AFTER_START_AC1">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_AC1" ExpectationTT="TT:GLOBAL.AFTER_START_AC1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_AC1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_AC2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_AC2" ExpectationTT="TT:GLOBAL.AFTER_START_AC2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_AC2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_AC3">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_AC3" ExpectationTT="TT:GLOBAL.AFTER_START_AC3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_AC3.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.AFTER_START_DC">
+                    <Checkpoint Id="GLOBAL.AFTER_START_DC1">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_DC1" ExpectationTT="TT:GLOBAL.AFTER_START_DC1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_DC1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_DC2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_DC2" ExpectationTT="TT:GLOBAL.AFTER_START_DC2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_DC2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_DC3">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_DC3" ExpectationTT="TT:GLOBAL.AFTER_START_DC3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_DC3.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Block SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE">
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE1">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ICE_L_COWL"/>
+                        <Instrument Id="KNOB_ICE_R_COWL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE1" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE2" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE3">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE3" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE4">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE4" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE5">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ICE_WING"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE5" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE6">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE6" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE6.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE7">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE7" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE7.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE7.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE8">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE8" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE8.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE8.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_ANTIICE9">
+                        <ForceCamera Name="OVHD_PANEL"/>
+                        <Instrument Id="KNOB_ICE_L_COWL"/>
+                        <Instrument Id="KNOB_ICE_R_COWL"/>
+                        <Instrument Id="KNOB_ICE_WING"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_ANTIICE9" ExpectationTT="TT:GLOBAL.AFTER_START_ANTIICE9.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_ANTIICE9.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.AFTER_START_FLAPS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_FLAPS" ExpectationTT="TT:GLOBAL.AFTER_START_FLAPS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_FLAPS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTER_START_FCTRLS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_FCTRLS" ExpectationTT="TT:GLOBAL.AFTER_START_FCTRLS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_FCTRLS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTER_START_SPLRS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_SPOILERS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_SPLRS" ExpectationTT="TT:GLOBAL.AFTER_START_SPLRS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_SPLRS.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP">
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP1">
+                        <ForceCamera Name="PEDESTAL"/>
+                        <Instrument Id="TOGGLE_GND_LIFT"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP1" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP1.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP2">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP2" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP2.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP2.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP3">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP3" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP3.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP3.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP4">
+                        <ForceCamera Name="PEDESTAL"/>
+                        <Instrument Id="TOGGLE_GND_LIFT"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP4" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP4.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP4.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP5">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP5" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP5.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP5.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.AFTER_START_LIFTDUMP6">
+                        <ForceCamera Name="CTR_MAIN_PANEL"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_LIFTDUMP6" ExpectationTT="TT:GLOBAL.AFTER_START_LIFTDUMP6.ACTION"/>
+                        <Clue Name="TT:GLOBAL.AFTER_START_LIFTDUMP6.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.AFTER_START_STEER">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="TOGGLE_NOSE_STEER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_STEER" ExpectationTT="TT:GLOBAL.AFTER_START_STEER.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_STEER.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTER_START_TAXILTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_TAXI"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTER_START_TAXILTS" ExpectationTT="TT:GLOBAL.AFTER_START_TAXILTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTER_START_TAXILTS.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="FLIGHT_TAKEOFF">
+            <Page SubjectTT="TT:GLOBAL.TAKEOFF">
+                <Checkpoint Id="GLOBAL.TAKEOFF_ANTIICE">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_ICE_WING"/>
+                    <Instrument Id="KNOB_ICE_R_COWL"/>
+                    <Instrument Id="KNOB_ICE_L_COWL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_ANTIICE" ExpectationTT="TT:GLOBAL.TAKEOFF_ANTIICE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_ANTIICE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_BLEEDS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_L_ENG_BLEED"/>
+                    <Instrument Id="KNOB_R_ENG_BLEED"/>
+                    <Instrument Id="KNOB_APU_BLEED"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_BLEEDS" ExpectationTT="TT:GLOBAL.TAKEOFF_BLEEDS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_BLEEDS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_L_WING"/>
+                    <Instrument Id="TOGGLE_LX_R_WING"/>
+                    <Instrument Id="TOGGLE_LX_NLG"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_STROBE"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_LTS" ExpectationTT="TT:GLOBAL.TAKEOFF_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_LTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_SPDS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_SPDS" ExpectationTT="TT:GLOBAL.TAKEOFF_SPDS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_SPDS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_CAS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_CAS" ExpectationTT="TT:GLOBAL.TAKEOFF_CAS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_CAS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_ATHR">
+                    <ForceCamera Name="ATHR"/>
+                    <Instrument Id="AT_TOGGLE_ENG_1"/>
+                    <Instrument Id="AT_TOGGLE_ENG_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_ATHR" ExpectationTT="TT:GLOBAL.TAKEOFF_ATHR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_ATHR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_THR">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_THR" ExpectationTT="TT:GLOBAL.TAKEOFF_THR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_THR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_THR2">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_THR2" ExpectationTT="TT:GLOBAL.TAKEOFF_THR2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_THR2.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_VR">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_VR" ExpectationTT="TT:GLOBAL.TAKEOFF_VR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_VR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_POSRATE">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="GEAR_LEVER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_POSRATE" ExpectationTT="TT:GLOBAL.TAKEOFF_POSRATE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_POSRATE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_VMODE">
+                    <ForceCamera Name="AUTOPILOT_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_VMODE" ExpectationTT="TT:GLOBAL.TAKEOFF_VMODE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_VMODE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_F0">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_F0" ExpectationTT="TT:GLOBAL.TAKEOFF_F0.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_F0.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_S0">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_S0" ExpectationTT="TT:GLOBAL.TAKEOFF_S0.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_S0.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_BLEEDS2">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU_BLEED"/>
+                    <Instrument Id="KNOB_R_ENG_BLEED"/>
+                    <Instrument Id="KNOB_L_ENG_BLEED"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_BLEEDS2" ExpectationTT="TT:GLOBAL.TAKEOFF_BLEEDS2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_BLEEDS2.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_ANTIICE2">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_ICE_L_COWL"/>
+                    <Instrument Id="KNOB_ICE_R_COWL"/>
+                    <Instrument Id="KNOB_ICE_WING"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_ANTIICE2" ExpectationTT="TT:GLOBAL.TAKEOFF_ANTIICE2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_ANTIICE2.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAKEOFF_APU">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAKEOFF_APU" ExpectationTT="TT:GLOBAL.TAKEOFF_APU.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAKEOFF_APU.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="FLIGHT_CLIMB">
+            <Page SubjectTT="TT:GLOBAL.CLIMB">
+                <Checkpoint Id="GLOBAL.CLIMB_THRUST">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CLIMB_THRUST" ExpectationTT="TT:GLOBAL.CLIMB_THRUST.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CLIMB_THRUST.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.CLIMB_SIGNS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_PAX_SMKG"/>
+                    <Instrument Id="TOGGLE_PAX_BELTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CLIMB_SIGNS" ExpectationTT="TT:GLOBAL.CLIMB_SIGNS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CLIMB_SIGNS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.CLIMB_PRESS">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CLIMB_PRESS" ExpectationTT="TT:GLOBAL.CLIMB_PRESS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CLIMB_PRESS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.CLIMB_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_L_WING"/>
+                    <Instrument Id="TOGGLE_LX_NLG"/>
+                    <Instrument Id="TOGGLE_LX_R_WING"/>
+                    <Instrument Id="TOGGLE_LX_TAXI"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CLIMB_LTS" ExpectationTT="TT:GLOBAL.CLIMB_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CLIMB_LTS.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.CLIMB_TA">
+                    <Checkpoint Id="GLOBAL.CLIMB_TA1">
+                        <ForceCamera Name="Pilot"/>
+                        <Instrument Id="PUSH_CTP_BARO_1"/>
+                        <Instrument Id="BUTTON_ISI_STD"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.CLIMB_TA1" ExpectationTT="TT:GLOBAL.CLIMB_TA1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.CLIMB_TA1.CLUE"/>
+                    </Checkpoint>
+                </Block>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="FLIGHT_CRUISE">
+            <Page SubjectTT="TT:GLOBAL.CRUISE">
+                <Checkpoint Id="GLOBAL.CRUISE_FUELBAL">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CRUISE_FUELBAL" ExpectationTT="TT:GLOBAL.CRUISE_FUELBAL.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CRUISE_FUELBAL.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.CRUISE_SYS">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.CRUISE_SYS" ExpectationTT="TT:GLOBAL.CRUISE_SYS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.CRUISE_SYS.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="FLIGHT_DESCENT">
+            <Page SubjectTT="TT:GLOBAL.DESCENT">
+                <Checkpoint Id="GLOBAL.DESCENT_LDGELEV">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_LDGELEV" ExpectationTT="TT:GLOBAL.DESCENT_LDGELEV.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_LDGELEV.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.DESCENT_ABRAKE">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="KNOB_AUTOBRAKE_SEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_ABRAKE" ExpectationTT="TT:GLOBAL.DESCENT_ABRAKE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_ABRAKE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.DESCENT_FMS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_FMS" ExpectationTT="TT:GLOBAL.DESCENT_FMS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_FMS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.DESCENT_NAVAIDS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_NAVAIDS" ExpectationTT="TT:GLOBAL.DESCENT_NAVAIDS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_NAVAIDS.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.DESCENT_TL">
+                    <Checkpoint Id="GLOBAL.DESCENT_TL1">
+                        <ForceCamera Name="Pilot"/>
+                        <Instrument Id="ROTARY_CTP_BARO_SMALL_1"/>
+                        <Instrument Id="BUTTON_ISI_BARO"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_TL1" ExpectationTT="TT:GLOBAL.DESCENT_TL1.ACTION"/>
+                        <Clue Name="TT:GLOBAL.DESCENT_TL1.CLUE"/>
+                    </Checkpoint>
+                </Block>
+                <Checkpoint Id="GLOBAL.DESCENT_SIGNS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_PAX_SMKG"/>
+                    <Instrument Id="TOGGLE_PAX_BELTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_SIGNS" ExpectationTT="TT:GLOBAL.DESCENT_SIGNS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_SIGNS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.DESCENT_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_L_WING"/>
+                    <Instrument Id="TOGGLE_LX_R_WING"/>
+                    <Instrument Id="TOGGLE_LX_TAXI"/>
+                    <Instrument Id="TOGGLE_LX_NLG"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.DESCENT_LTS" ExpectationTT="TT:GLOBAL.DESCENT_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.DESCENT_LTS.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="LANDING_APPROACH">
+            <Page SubjectTT="TT:GLOBAL.APPROACH">
+                <Checkpoint Id="GLOBAL.APPROACH_F1">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.APPROACH_F1" ExpectationTT="TT:GLOBAL.APPROACH_F1.ACTION"/>
+                    <Clue Name="TT:GLOBAL.APPROACH_F1.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.APPROACH_F2">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.APPROACH_F2" ExpectationTT="TT:GLOBAL.APPROACH_F2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.APPROACH_F2.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.APPROACH_F3">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.APPROACH_F3" ExpectationTT="TT:GLOBAL.APPROACH_F3.ACTION"/>
+                    <Clue Name="TT:GLOBAL.APPROACH_F3.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.APPROACH_GEAR">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="GEAR_LEVER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.APPROACH_GEAR" ExpectationTT="TT:GLOBAL.APPROACH_GEAR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.APPROACH_GEAR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.APPROACH_F4">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.APPROACH_F4" ExpectationTT="TT:GLOBAL.APPROACH_F4.ACTION"/>
+                    <Clue Name="TT:GLOBAL.APPROACH_F4.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="LANDING_FINAL">
+            <Page SubjectTT="TT:GLOBAL.GO AROUND">
+                <Checkpoint Id="GLOBAL.GA_THRUST">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_THRUST" ExpectationTT="TT:GLOBAL.GA_THRUST.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_THRUST.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_PITCH">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_PITCH" ExpectationTT="TT:GLOBAL.GA_PITCH.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_PITCH.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_FLAPS">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_FLAPS" ExpectationTT="TT:GLOBAL.GA_FLAPS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_FLAPS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_POS">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="GEAR_LEVER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_POS" ExpectationTT="TT:GLOBAL.GA_POS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_POS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_VMODE">
+                    <ForceCamera Name="AUTOPILOT_PANEL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_VMODE" ExpectationTT="TT:GLOBAL.GA_VMODE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_VMODE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_F0">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_F0" ExpectationTT="TT:GLOBAL.GA_F0.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_F0.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.GA_S0">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.GA_S0" ExpectationTT="TT:GLOBAL.GA_S0.ACTION"/>
+                    <Clue Name="TT:GLOBAL.GA_S0.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="LANDING_GROUNDROLL">
+            <Page SubjectTT="TT:GLOBAL.LANDING">
+                <Checkpoint Id="GLOBAL.LANDING_50">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_50" ExpectationTT="TT:GLOBAL.LANDING_50.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_50.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_FLARE">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_FLARE" ExpectationTT="TT:GLOBAL.LANDING_FLARE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_FLARE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_GNDLIFT">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_GNDLIFT" ExpectationTT="TT:GLOBAL.LANDING_GNDLIFT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_GNDLIFT.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_DECEL">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_DECEL" ExpectationTT="TT:GLOBAL.LANDING_DECEL.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_DECEL.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_REV">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_REV" ExpectationTT="TT:GLOBAL.LANDING_REV.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_REV.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_CXREV">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_CXREV" ExpectationTT="TT:GLOBAL.LANDING_CXREV.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_CXREV.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.LANDING_BRAKES">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.LANDING_BRAKES" ExpectationTT="TT:GLOBAL.LANDING_BRAKES.ACTION"/>
+                    <Clue Name="TT:GLOBAL.LANDING_BRAKES.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="LANDING_TAXI_IN">
+            <Page SubjectTT="TT:GLOBAL.AFTERLDG">
+                <Checkpoint Id="GLOBAL.AFTERLDG_FLAPS">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="HANDLING_LEVER_FLAPS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTERLDG_FLAPS" ExpectationTT="TT:GLOBAL.AFTERLDG_FLAPS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTERLDG_FLAPS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTERLDG_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_L_WING"/>
+                    <Instrument Id="TOGGLE_LX_R_WING"/>
+                    <Instrument Id="TOGGLE_LX_NLG"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_STROBE"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTERLDG_LTS" ExpectationTT="TT:GLOBAL.AFTERLDG_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTERLDG_LTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTERLDG_AAICE">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_ICE_WING"/>
+                    <Instrument Id="KNOB_ICE_R_COWL"/>
+                    <Instrument Id="KNOB_ICE_L_COWL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTERLDG_AAICE" ExpectationTT="TT:GLOBAL.AFTERLDG_AAICE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTERLDG_AAICE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTERLDG_APU">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTERLDG_APU" ExpectationTT="TT:GLOBAL.AFTERLDG_APU.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTERLDG_APU.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.AFTERLDG_RADAR">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                    <Instrument Id="BUTTON_CTP_RSK_2_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.AFTERLDG_RADAR" ExpectationTT="TT:GLOBAL.AFTERLDG_RADAR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.AFTERLDG_RADAR.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="PREFLIGHT_TAXI_OUT">
+            <Page SubjectTT="TT:GLOBAL.TAXI">
+                <Checkpoint Id="GLOBAL.TAXI_BRAKES">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_BRAKES" ExpectationTT="TT:GLOBAL.TAXI_BRAKES.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAXI_BRAKES.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAXI_REV">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_REV" ExpectationTT="TT:GLOBAL.TAXI_REV.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAXI_REV.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAXI_FLTINSTR">
+                    <ForceCamera Name="Pilot"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_FLTINSTR" ExpectationTT="TT:GLOBAL.TAXI_FLTINSTR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAXI_FLTINSTR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.TAXI_RADAR">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="BUTTON_CTP_TUNE_1"/>
+                    <Instrument Id="BUTTON_CTP_RSK_2_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_RADAR" ExpectationTT="TT:GLOBAL.TAXI_RADAR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.TAXI_RADAR.CLUE"/>
+                </Checkpoint>
+                <Block SubjectTT="TT:GLOBAL.TAXI_FMA">
+                    <Checkpoint Id="GLOBAL.TAXI_FMA_CHECK">
+                        <ForceCamera Name="Pilot"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_FMA_CHECK" ExpectationTT="TT:GLOBAL.TAXI_FMA_CHECK.ACTION"/>
+                        <Clue Name="TT:GLOBAL.TAXI_FMA_CHECK.CLUE"/>
+                    </Checkpoint>
+                    <Checkpoint Id="GLOBAL.TAXI_FMA_TOGA">
+                        <ForceCamera Name="TOGA"/>
+                        <Instrument Id="TOGA_ENG_1"/>
+                        <Instrument Id="TOGA_ENG_2"/>
+                        <CheckpointDesc SubjectTT="TT:GLOBAL.TAXI_FMA_TOGA" ExpectationTT="TT:GLOBAL.TAXI_FMA_TOGA.ACTION"/>
+                        <Clue Name="TT:GLOBAL.TAXI_FMA_TOGA.CLUE"/>
+                    </Checkpoint>
+                </Block>
+            </Page>
+        </Step>
+        <Step ChecklistStepId="LANDING_GATE">
+            <Page SubjectTT="TT:GLOBAL.PARKING">
+                <Checkpoint Id="GLOBAL.PARKING_PARKBRAKE">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="LANDING_GEAR_LEVER_PARKINGBRAKE"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_PARKBRAKE" ExpectationTT="TT:GLOBAL.PARKING_PARKBRAKE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_PARKBRAKE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_TAXILTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_TAXI"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_TAXILTS" ExpectationTT="TT:GLOBAL.PARKING_TAXILTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_TAXILTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_CHOCKS">
+                    <ForceCamera Name="CPT_EFB"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_CHOCKS" ExpectationTT="TT:GLOBAL.PARKING_CHOCKS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_CHOCKS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_ENGOFF">
+                    <ForceCamera Name="PEDESTAL"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_1"/>
+                    <Instrument Id="TOGGLE_RUN_ENG_2"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_ENGOFF" ExpectationTT="TT:GLOBAL.PARKING_ENGOFF.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_ENGOFF.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_BEACON">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_LX_BEACON"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_BEACON" ExpectationTT="TT:GLOBAL.PARKING_BEACON.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_BEACON.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_SIGNS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_PAX_SMKG"/>
+                    <Instrument Id="TOGGLE_PAX_BELTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_SIGNS" ExpectationTT="TT:GLOBAL.PARKING_SIGNS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_SIGNS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_AAICE">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_ICE_WING"/>
+                    <Instrument Id="KNOB_ICE_R_COWL"/>
+                    <Instrument Id="KNOB_ICE_L_COWL"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_AAICE" ExpectationTT="TT:GLOBAL.PARKING_AAICE.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_AAICE.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_HYDS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_1B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_2B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3B"/>
+                    <Instrument Id="TOGGLE_HYDRAULIC_3A"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_HYDS" ExpectationTT="TT:GLOBAL.PARKING_HYDS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_HYDS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_GPUAC">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_EXT_AC"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_GPUAC" ExpectationTT="TT:GLOBAL.PARKING_GPUAC.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_GPUAC.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_GPUDC">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_EXT_DC"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_GPUDC" ExpectationTT="TT:GLOBAL.PARKING_GPUDC.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_GPUDC.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_XPDR">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="BUTTON_CTP_RSK_3_1"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_XPDR" ExpectationTT="TT:GLOBAL.PARKING_XPDR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_XPDR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.PARKING_STEER">
+                    <ForceCamera Name="CTR_MAIN_PANEL"/>
+                    <Instrument Id="TOGGLE_NOSE_STEER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.PARKING_STEER" ExpectationTT="TT:GLOBAL.PARKING_STEER.ACTION"/>
+                    <Clue Name="TT:GLOBAL.PARKING_STEER.CLUE"/>
+                </Checkpoint>
+            </Page>
+            <Page SubjectTT="TT:GLOBAL.SECURING">
+                <Checkpoint Id="GLOBAL.SECURING_HUD">
+                    <ForceCamera Name="HUD"/>
+                    <Instrument Id="HUD_GLASS_HOLDER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_HUD" ExpectationTT="TT:GLOBAL.SECURING_HUD.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_HUD.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_HUDB">
+                    <ForceCamera Name="Pilot"/>
+                    <Instrument Id="ROTARY_HUD_CPT"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_HUDB" ExpectationTT="TT:GLOBAL.SECURING_HUDB.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_HUDB.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_WHEAT">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_WINDSHIELD_HT_L"/>
+                    <Instrument Id="KNOB_WINDSHIELD_HT_R"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_WHEAT" ExpectationTT="TT:GLOBAL.SECURING_WHEAT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_WHEAT.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_EMERLTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_EMER_LIGHTS"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_EMERLTS" ExpectationTT="TT:GLOBAL.SECURING_EMERLTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_EMERLTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_CABPWR">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="SWITCH_MISC_CABIN_PWR"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_CABPWR" ExpectationTT="TT:GLOBAL.SECURING_CABPWR.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_CABPWR.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_WINGXFER">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_FUEL_WING_XFR"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_WINGXFER" ExpectationTT="TT:GLOBAL.SECURING_WINGXFER.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_WINGXFER.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_APUBLEED">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU_BLEED"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_APUBLEED" ExpectationTT="TT:GLOBAL.SECURING_APUBLEED.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_APUBLEED.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_APU">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_APU" ExpectationTT="TT:GLOBAL.SECURING_APU.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_APU.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_LTS">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_NAVIGATION"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_WING"/>
+                    <Instrument Id="LIGHTING_SWITCH_LIGHT_LOGO"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_LTS" ExpectationTT="TT:GLOBAL.SECURING_LTS.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_LTS.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_BATT">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="TOGGLE_BAT_MASTER"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_BATT" ExpectationTT="TT:GLOBAL.SECURING_BATT.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_BATT.CLUE"/>
+                </Checkpoint>
+                <Checkpoint Id="GLOBAL.SECURING_APUBLEED2">
+                    <ForceCamera Name="OVHD_PANEL"/>
+                    <Instrument Id="KNOB_APU_BLEED"/>
+                    <CheckpointDesc SubjectTT="TT:GLOBAL.SECURING_APUBLEED2" ExpectationTT="TT:GLOBAL.SECURING_APUBLEED2.ACTION"/>
+                    <Clue Name="TT:GLOBAL.SECURING_APUBLEED2.CLUE"/>
+                </Checkpoint>
+            </Page>
+        </Step>
+    </Checklist.Checklist>
+</SimBase.Document>

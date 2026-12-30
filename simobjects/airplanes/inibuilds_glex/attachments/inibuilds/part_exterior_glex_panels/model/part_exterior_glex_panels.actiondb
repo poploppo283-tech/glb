@@ -1,0 +1,294 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_PANELS">
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_01_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_01_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_01_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_01_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_01_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_01_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_01_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_01_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_01_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_02_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_02_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_02_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_02_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_02_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_02_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_02_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_02_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_02_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_03_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_03_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_03_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_03_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_03_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_03_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_03_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_03_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_03_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_04_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_04_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_04_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_04_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_04_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_04_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_04_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_04_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_04_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_05_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_05_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_05_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_05_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_06_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_06_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_06_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_06_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_07_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_07_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_FAIRING_ACCESS_SWITCH_07_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_FAIRING_ACCESS_SWITCH_07_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_NUB_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_NUB_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_NUB_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_NUB_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_NUB_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_NUB_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_NUB_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_NUB_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_NUB_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_BUTTON_01_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_BUTTON_01_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_BUTTON_01_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_BUTTON_01_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_BUTTON_01_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_BUTTON_01_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_BUTTON_01_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_BUTTON_01_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_BUTTON_01_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_BUTTON_01_PUSH">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_BUTTON_01_PUSH</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_BUTTON_01_PUSH_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_PUSH</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WATER_BUTTON_01_TOGGLE">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WATER_BUTTON_01_TOGGLE</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WATER_BUTTON_01_TOGGLE_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_TOGGLE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

@@ -1,0 +1,346 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Template Name="G6000_CB_PANEL">
+		<Component ID="CCBP_AC_BUS_1">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_PITOT_1_HT_A</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_PITOT_1_PWR_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_R_AOA_HTR_A</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_R_AOA_HEAT_A</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_R_ICE_DETECT</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_R_ICE_DETECTOR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_SATCOM_FREQ</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_SATCOM_FREQ_UNIT</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AT_CTLR</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_AT_CTLR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_ESS_TRU_1</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_ETTC</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_L_WSHLD_HTR_1</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_L_WSHLD_HEAT_1</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_L_WSHLD_HTR_2</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_L_WSHLD_HEAT_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_SLAT_PWR_1</NODE_ID>
+				<CB_LINE>AC_BUS_1A_TO_FLAP_SLAT_PWR_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TRU_BAY</NODE_ID>
+				<CB_LINE>AC_BUS_1_TO_TRU_BAY_FAN</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_AC_BUS_2">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TRU_1</NODE_ID>
+				<CB_LINE>AC_BUS_2A_TO_TRU_1</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_PITOT_2</NODE_ID>
+				<CB_LINE>AC_BUS_2A_TO_PITOT_HEAT_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_WINDOW_R</NODE_ID>
+				<CB_LINE>AC_BUS_2A_TO_R_WINDOW_HEAT</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_AC_BUS_3">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TRU_2</NODE_ID>
+				<CB_LINE>AC_BUS_3A_TO_TRU_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_R_WSHLD_1</NODE_ID>
+				<CB_LINE>AC_BUS_3A_TO_R_WSHLD_HEAT_1</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_R_WSHLD_2</NODE_ID>
+				<CB_LINE>AC_BUS_3A_TO_R_WSHLD_HEAT_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TAT_3</NODE_ID>
+				<CB_LINE>AC_BUS_3A_TO_TAT_HT_3</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AV_BATT_HEAT</NODE_ID>
+				<CB_LINE>AC_BUS_3A_TO_AV_BATT_HEAT</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_AC_BUS_4">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AC_BUS_4_MON</NODE_ID>
+				<CB_LINE>AC_BUS_4_TO_AC_BUS_4_MONITOR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_AC_ESS">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_ESS_TRU_2</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_ESS_TRU_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_PITOT_3_HT</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_PITOT_HEAT_3</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_L_AOA_HTR</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_L_AOA_HEAT</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_L_ICE_DETECT</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_L_ICE_DETECTOR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_L_WINDOW_HEAT</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_L_WINDOW_HEAT</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_PITOT_1_HT_B</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_PITOT_1_PWR_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_R_AOA_HEAT</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_R_AOA_HEAT_B</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_RAT_VF</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_RAT_V_F_MONITOR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_SLAT_PWR_2</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_FLAP_SLAT_PWR_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_STAB_TRIM</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_STAB_TRIM_CH_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_STBY_PITOT_HTR</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_PITOT_HEAT_STBY</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TAT_HT_1</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_TAT_HT_1</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_TAT_HT_2</NODE_ID>
+				<CB_LINE>AC_ESS_BUS_TO_TAT_HT_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_DC">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_DC1_IPC3</NODE_ID>
+				<CB_LINE>DC_BUS_1_TO_AFCS_PWR_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_DC2_XPDR_2</NODE_ID>
+				<CB_LINE>DC_BUS_2_TO_XPDR_2</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_DC2_ACP</NODE_ID>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="CCBP_BATT">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AV_BATT</NODE_ID>
+				<CB_LINE>BAT_HOT_BUS_TO_BAT_1_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AV_BATT_INSTR</NODE_ID>
+				<CB_LINE>AVIONICS_BAT_DIRECT_BUS_TO_STBY_INSTR</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AV_BATT_RCCB</NODE_ID>
+				<CB_LINE>BAT_1_TO_BAT_HOT_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_APU_BATT</NODE_ID>
+				<CB_LINE>APU_BAT_TO_APU_BAT_BUS</CB_LINE>
+				<WWISE_EVENT_1>right_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>right_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="COMPLETIONS_PANEL">
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_LH_CABIN</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_RH_CABIN</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_CKPT</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_CREDENZA</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_ENTRANCE</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_CABIN_PRINTER</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_OUTLETS_BAGGAGE</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_GALLEY</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AFT_LAV</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_FWD_LAV</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_MCE_1</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_MCE_2</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_COCKPIT_TSE_1</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_COCKPIT_TSE_2</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_CABIN_ORD_SIGNS</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_BAT_PA_AMP</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_WOW_RELAY</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CIRCUIT_BREAKER">
+				<NODE_ID>CB_AV_BATT_DIRECT</NODE_ID>
+				<WWISE_EVENT_1>left_circuit_breaker_up</WWISE_EVENT_1>
+				<WWISE_EVENT_2>left_circuit_breaker_down</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

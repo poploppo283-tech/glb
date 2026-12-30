@@ -1,0 +1,772 @@
+[SimVars.0]
+PVelBodyAxis=0
+BVelBodyAxis=0
+HVelBodyAxis=0
+XVelBodyAxis=0
+YVelBodyAxis=0
+ZVelBodyAxis=0
+SimOnGround=True
+
+[Avionics.0]
+Comm1Active=124.850
+Comm1Standby=124.850
+Comm2Active=124.850
+Comm2Standby=124.850
+Comm3Active=124.850
+Comm3Standby=124.850
+Nav1Active=110.50
+Nav1Standby=113.90
+OBS1=360
+Nav2Active=110.50
+Nav2Standby=113.90
+OBS2=360
+
+TransponderState=0
+ADFActive=890
+ADF2Active=890
+DMESelected=1
+ComTransmit=1
+ComReceiveBoth=False
+Com1Receive=True
+Com2Receive=False
+Com3Receive=False
+AudioNav1Listen=False
+AudioNav2Listen=False
+AudioMarkerListen=True
+AudioDmeListen=False
+AudioAdfListen=False
+AudioAdf2Listen=False
+AvionicsSwitch=True
+
+[Engine Parameters.1.0]
+ThrottleLeverPct=0
+PropellerLeverPct=-0.25
+MixtureLeverPct=0
+Pct Engine RPM=0.0
+MaxReachedEngineRPM=0
+LeftMagneto=False
+RightMagneto=False
+GeneratorSwitch=False
+FuelValveOpen=True
+CowlFlapPct=0
+FuelPumpSwitch=False
+FuelPumpSwitch_EX1=0
+CarbHeat/DeiceSwitch=False
+EngineMasterSwitch=False
+GlowPlugTemperaturePct=0.58488242659542288848
+IgnitionSwitch=2
+Pct N1=0
+Pct N2=0
+
+[Engine Parameters.2.0]
+ThrottleLeverPct=0
+PropellerLeverPct=-0.25
+MixtureLeverPct=0
+Pct Engine RPM=0.0
+MaxReachedEngineRPM=0
+LeftMagneto=False
+RightMagneto=False
+GeneratorSwitch=False
+FuelValveOpen=True
+CowlFlapPct=0
+FuelPumpSwitch=False
+FuelPumpSwitch_EX1=0
+CarbHeat/DeiceSwitch=False
+EngineMasterSwitch=False
+GlowPlugTemperaturePct=0.58488242659542288848
+IgnitionSwitch=2
+Pct N1=0
+Pct N2=0
+
+[Propeller.1.0]
+prop_beta=0.19
+prop_max_rpm_percent=0
+
+[Propeller.2.0]
+prop_beta=0.19
+prop_max_rpm_percent=0
+
+[Systems.0]
+BatterySwitch=True
+ExternalPowerSwitch=False
+StructuralDeiceSwitch=False
+PropDeiceSwitch=False
+Autobrakes=0
+StandbyVacuum=False
+PropSync=False
+AutoFeatherSwitch=False
+FlightDirector=False
+PanelLights=False
+LaunchBarSwitch=False
+LaunchBarState=0
+TailhookHandle=False
+TailhookState=0
+FoldingWingsHandle=False
+FoldingWingsState=0, 0
+[Gauges.0]
+KollsmanSetting=29.921342849731445313
+
+[BleedAir.0]
+BleedAirSource=0
+
+[Switches.0]
+Potentiometer.1=0.75
+Potentiometer.2=0.75
+Potentiometer.3=0.75
+Potentiometer.4=0.75
+Potentiometer.5=1
+PitotHeat=False
+BeaconLights=False
+LandingLights=False
+LogoLights=False
+NavLights=False
+PanelLights=False
+RecognitionLights=False
+StrobeLights=False
+TaxiLights=False
+WingLights=False
+CabinLights=False
+GlareshieldLights=False
+PedestalLights=False
+; Cockpit LX dimmers + CTP BRT (same map as LocalVars POTENTIOMETER_*; 0–1 = %)
+Potentiometer.6=1
+Potentiometer.7=1
+Potentiometer.8=1
+Potentiometer.9=1
+Potentiometer.10=1
+Potentiometer.11=0
+Potentiometer.12=0
+Potentiometer.13=0
+Potentiometer.14=0
+Potentiometer.15=0
+Potentiometer.16=0
+Potentiometer.17=1
+Potentiometer.18=1
+Potentiometer.32=0
+
+[AutoPilot.0]
+MasterSwitch=False
+WingLeveler=False
+Nav1Lock=False
+HeadingLock=False
+HeadingValue=0
+AltitudeLock=False
+AltitudeValue=0
+AttitudeHold=False
+AirspeedHold=False
+AirspeedValue=0
+MachHold=False
+MachValue=0
+VerticalSpeedHold=False
+VerticalSpeedValue=0
+RPMHold=False
+RPMValue=0
+GlideslopeHold=False
+ApproachHold=False
+BackCourseHold=False
+YawDamper=False
+ToGa=False
+AutoThrottleArm=False
+GPSdrivesNAV1=False
+IsUsedForLesson=False
+ForceDisplayUI=False
+
+[Controls.0]
+SpoilersHandle=000.00
+FlapsHandle=000.00
+LeftFlap=000.00
+RightFlap=000.00
+GearsHandle=100.00
+Gear1=100.00
+Gear2=100.00
+Gear3=100.00
+YokeY=050.00
+YokeX=050.00
+Rudder=050.00
+LeftBrake=000.00
+RightBrake=000.00
+ParkingBrake=100.00
+ElevatorTrim=050.00
+
+RudderTrimPct=0
+AileronTrimPct=0
+AileronTrimDisabled=False
+ElevatorTrimDisabled=False
+RudderTrimDisabled=False
+
+[LocalVars.0]
+INI_PARKING_BRAKE=1
+POTENTIOMETER_5=100
+INI_FLT_STATE=2
+; The captain's EFB sets this panel state at flight start (EPlanePanelState): 2 = On APU
+INI_FLT_PANEL_STATE=2
+INI_BATT_DISC_MAIN=1
+INI_BATT_DISC_APU=1
+SEAT_TRACK_1=0
+SEAT_TRACK_2=60
+TOGGLE_LX_TAXI=1
+TOGGLE_LX_L_WING=1
+TOGGLE_LX_R_WING=1
+TOGGLE_LX_NLG=1
+TOGGLE_PAX_SMKG=1
+TOGGLE_PAX_BELTS=1
+TOGGLE_LX_MASTER_INTEG=1
+TOGGLE_LX_FOOT=0
+TOGGLE_LX_EYE_REF=0
+
+;FLT check
+FLT_APRON=1
+FLT_RUNWAY=0
+
+EFB_GPU_AC_AVAILABLE=0
+EFB_GPU_DC_AVAILABLE=0
+
+TOGGLE_BAT_MASTER=2
+SWITCH_EXT_AC=0
+SWITCH_EXT_DC=0
+; Overhead PBAs (GEN, APU GEN, PACK, CABIN PWR): 0 = out, normal (dark) / 1 = pressed in, OFF
+SWITCH_GEN_1=0
+SWITCH_GEN_2=0
+SWITCH_GEN_3=0
+SWITCH_GEN_4=0
+SWITCH_APU_GEN=0
+GUARD_EMER_DC=0
+SWITCH_EMER_DC=0
+TOGGLE_LX_BEACON=1
+SWITCH_MISC_CABIN_OUT=1
+SWITCH_MISC_CABIN_PWR=1
+
+;SWITCH_APU_GEN=0
+TOGGLE_RUN_ENG_1=0
+TOGGLE_RUN_ENG_2=0
+
+SWITCH_BATT=0
+SWITCH_FUEL_BOOST_L=1
+SWITCH_FUEL_BOOST_R=1
+SWITCH_IGNITION_ENG_R=1
+SWITCH_IGNITION_ENG_L=1
+SWITCH_GEN_L=1
+SWITCH_GEN_R=1
+KNOB_AUTOPILOT=1
+KNOB_RSP_TUNE=1
+KNOB_RSP_DISPLAYS_MODE=0
+SAI_WINGS=60
+SWITCH_XFEED_SELECTOR=1
+SWITCH_COWL_FLAP_L=1
+SWITCH_COWL_FLAP_R=1
+SWITCH_AVN_AC=1
+
+LIGHT_STALK_ELEC_1=88
+LIGHT_STALK_ELEC_2=10.5
+LIGHT_STALK_CLOCK_1=40
+LIGHT_STALK_CLOCK_2=87
+LIGHT_STALK_AIRSPEED_1=90
+LIGHT_STALK_Airspeed_2=10
+LIGHT_STALK_TURN_2=10
+LIGHT_STALK_SAI_1=90
+LIGHT_STALK_SAI_2=10
+LIGHT_STALK_HSI=60
+LIGHT_STALK_ALT_1=90
+LIGHT_STALK_ALT_2=10
+LIGHT_STALK_VSI_1=90
+LIGHT_STALK_VSI_2=10
+LIGHT_STALK_CPT_ADI_1=90
+LIGHT_STALK_CPT_ADI_2=10
+CPT_LIGHT_STALK_FAILURE=80
+LIGHT_STALK_TURN_1=90
+LIGHT_STALK_OAT=10
+LIGHT_STALK_6=80
+LIGHT_STALK_ELEC_3=90
+
+LIGHT_STALK_TORQUE_R=10
+LIGHT_STALK_TORQUE_L=60
+LIGHT_STALK_PROP_L=10
+LIGHT_STALK_PROP_R=10
+LIGHT_STALK_TEMP_L=10
+LIGHT_STALK_TEMP_R=10
+LIGHT_STALK_RPM_L=10
+LIGHT_STALK_RPM_R=10
+LIGHT_STALK_FF_R=10
+LIGHT_STALK_L=10
+LIGHT_STALK_R=10
+LIGHT_STALK_3=90
+LIGHT_STALK_FF_L=10
+LIGHT_STALK_FUEL_L=10
+LIGHT_STALK_FUEL_R=10
+
+
+
+LIGHT_STALK_FO_AIRSPEED_2=10
+LIGHT_STALK_FO_TURN_1=90
+LIGHT_STALK_FO_ADI_1=90
+LIGHT_STALK_FO_ADI_2=10
+LIGHT_STALK_FO_TURN_2=10
+LIGHT_STALK_FO_DGI_1=90
+LIGHT_STALK_FO_DGI_2=10
+LIGHT_STALK_FO_ALT_1=90
+LIGHT_STALK_FO_ALT_2=10
+LIGHT_STALK_FO_VSI_1=90
+LIGHT_STALK_FO_Airspeed_1=90
+LIGHT_STALK_FO_VSI_2=10
+LIGHT_STALK_FO_OXY=10
+FO_LIGHT_STALK_FAILURE=10
+LIGHT_STALK_7=90
+LIGHT_STALK_8=10
+LIGHT_STALK_9=70
+LAST_PROP_POS_1=87
+LAST_PROP_POS_2=87
+EXTRAS_EXHAUSTCOVERS=0
+CHOCKS_VIS=1
+PITOT_VIS=0
+AUTOFEATHER_ARM=2
+
+BUS_CONNECTION_1_4=0
+BUS_CONNECTION_2_5=0
+;SWITCH_AVN_AC=1
+BUS_CONNECTION_3_6=0
+EFB_SHOWHIDE_ON=1
+KNOB_CABINHEAT_SOURCE_SELECT=3
+
+; --- GLEX panel LVar defaults (behaviors read these; no XML Update Once) ---
+; Fuel (Ch 12) — dark = AUTO
+KNOB_AFT_XFR_MODE=1
+; WING XFR: 0 AUTO / 1 -> right wing / 2 OFF / 3 <- left wing (the model's detents)
+KNOB_FUEL_WING_XFR=2
+SWITCH_FUEL_PRI_L=0
+SWITCH_FUEL_PRI_R=0
+SWITCH_FUEL_AUX_L=0
+SWITCH_FUEL_AUX_R=0
+SWITCH_FUEL_RECIRC_L=0
+SWITCH_FUEL_RECIRC_R=0
+SWITCH_XFEED_SOV=0
+SWITCH_XFEED_SOV_FAIL=0
+
+; Bleed / packs / press (Ch 02)
+KNOB_L_ENG_BLEED=1
+KNOB_R_ENG_BLEED=1
+KNOB_XBLEED_MODE=1
+KNOB_WING_XBLEED=1
+KNOB_APU_BLEED=1
+KNOB_PAX_OXY_SEL=1
+KNOB_PACK_CTRL=0
+SWITCH_L_PACK=0
+SWITCH_R_PACK=0
+SWITCH_L_PACK_FAIL=0
+SWITCH_R_PACK_FAIL=0
+TOGGLE_L_TEMP=1
+TOGGLE_R_TEMP=1
+KNOB_COCKPIT_TEMP=50
+KNOB_FWD_TEMP=50
+KNOB_AFT_TEMP=50
+SWITCH_AIR_TRM=0
+SWITCH_AIR_RECIRC=0
+SWITCH_AIR_RAM=0
+GUARD_AIR_RAM=0
+SWITCH_AUX_PRESS=0
+GUARD_AUX_PRESS=0
+SWITCH_PRESS_MAN=0
+TOGGLE_PRESS_MAN_ALT=1
+TOGGLE_PRESS_RATE=1
+TOGGLE_LDG_ELEV_MAN=1
+TOGGLE_LDG_ELEV_UP=1
+SWITCH_OUTFLOW_VLV_1=0
+SWITCH_OUTFLOW_VLV_2=0
+SWITCH_EMER_DEPRESS=0
+SWITCH_DITCHING=0
+GUARD_DITCHING=0
+
+; Engine panel (Ch 18)
+KNOB_ENG_START=1
+SWITCH_IGNITION=0
+TOGGLE_ENG_L_MODE=0
+TOGGLE_ENG_R_MODE=0
+
+; Hydraulics — all four OFF: 1B/2B/3B OFF (1; 0 AUTO / 2 ON); 3A OFF (1: its LVar is inverted, 0 = ON)
+TOGGLE_HYDRAULIC_1B=1
+TOGGLE_HYDRAULIC_2B=1
+TOGGLE_HYDRAULIC_3B=1
+TOGGLE_HYDRAULIC_3A=0
+
+; Handling
+KNOB_AUTOBRAKE_SEL=0
+TOGGLE_GND_LIFT=1
+TOGGLE_STALL_PUSHER_1=1
+TOGGLE_STALL_PUSHER_2=1
+
+; HUD
+ROTARY_HUD_CPT=50
+ROTARY_CVS_CPT=50
+ROTARY_HUD_CPT_MODE=0
+SWITCH_HUD=0
+
+; Cockpit LX dimmers + CTP BRT (G6000_LIGHTING / glex_INTERIOR pot map)
+; Also set as Potentiometer.N in [Switches.0] (0–1). LocalVars use 0–100.
+; 6 OVH_INTEG  7 CB_INTEG  8 L_INTEG  9 CTR_INTEG  10 R_INTEG
+; 11 L_FLOOD  12 CTR_FLOOD  13 R_FLOOD  14 AREA  15/16 READING
+; 17 CTP1 BRT  18 CTP2 BRT
+POTENTIOMETER_1=75
+POTENTIOMETER_2=75
+POTENTIOMETER_3=75
+POTENTIOMETER_4=75
+POTENTIOMETER_6=100
+POTENTIOMETER_7=100
+POTENTIOMETER_8=100
+POTENTIOMETER_9=100
+POTENTIOMETER_10=100
+POTENTIOMETER_11=0
+POTENTIOMETER_12=0
+POTENTIOMETER_13=0
+POTENTIOMETER_14=0
+POTENTIOMETER_15=0
+POTENTIOMETER_16=0
+POTENTIOMETER_17=100
+POTENTIOMETER_18=100
+TOGGLE_NOSE_STEER=0
+
+; ACP audio volumes (full)
+KNOB_ACP_VHF1_1=100
+KNOB_ACP_VHF2_1=100
+KNOB_ACP_VHF3_1=100
+KNOB_ACP_HF1_1=100
+KNOB_ACP_HF2_1=100
+KNOB_ACP_SAT_1=100
+KNOB_ACP_PA_1=100
+KNOB_ACP_NAV1_1=100
+KNOB_ACP_NAV2_1=100
+KNOB_ACP_ADF1_1=100
+KNOB_ACP_ADF2_1=100
+KNOB_ACP_DME1_1=100
+KNOB_ACP_DME2_1=100
+KNOB_ACP_MKR_1=100
+KNOB_ACP_VOX_1=100
+KNOB_ACP_IC_1=100
+KNOB_ACP_ST_1=100
+KNOB_ACP_HDPH_1=100
+KNOB_ACP_BOTH_1=0
+KNOB_ACP_VHF1_2=100
+KNOB_ACP_VHF2_2=100
+KNOB_ACP_VHF3_2=100
+KNOB_ACP_HF1_2=100
+KNOB_ACP_HF2_2=100
+KNOB_ACP_SAT_2=100
+KNOB_ACP_PA_2=100
+KNOB_ACP_NAV1_2=100
+KNOB_ACP_NAV2_2=100
+KNOB_ACP_ADF1_2=100
+KNOB_ACP_ADF2_2=100
+KNOB_ACP_DME1_2=100
+KNOB_ACP_DME2_2=100
+KNOB_ACP_MKR_2=100
+KNOB_ACP_VOX_2=100
+KNOB_ACP_IC_2=100
+KNOB_ACP_ST_2=100
+KNOB_ACP_HDPH_2=100
+KNOB_ACP_BOTH_2=0
+KNOB_ACP_VHF1_3=100
+KNOB_ACP_VHF2_3=100
+KNOB_ACP_VHF3_3=100
+KNOB_ACP_HF1_3=100
+KNOB_ACP_HF2_3=100
+KNOB_ACP_SAT_3=100
+KNOB_ACP_PA_3=100
+KNOB_ACP_NAV1_3=100
+KNOB_ACP_NAV2_3=100
+KNOB_ACP_ADF1_3=100
+KNOB_ACP_ADF2_3=100
+KNOB_ACP_DME1_3=100
+KNOB_ACP_DME2_3=100
+KNOB_ACP_MKR_3=100
+KNOB_ACP_VOX_3=100
+KNOB_ACP_IC_3=100
+KNOB_ACP_ST_3=100
+KNOB_ACP_HDPH_3=100
+KNOB_ACP_BOTH_3=0
+
+TOGGLE_EMER_LIGHTS=1
+
+[LocalVars_EX1.0]
+Anim_EXT_FAIRING_ACCESS_SWITCH_05_Position=1
+Anim_EXT_FAIRING_ACCESS_SWITCH_06_Position=1
+Anim_EXT_FAIRING_ACCESS_SWITCH_07_Position=2
+
+[Electrical.0]
+
+Battery[bat_1] = Switch:On # Capacity:34.669041
+Battery[apu_bat] = Switch:On # Capacity:49.242889
+Generator[gen_1] = Switch:On
+Generator[gen_2] = Switch:On
+Generator[gen_3] = Switch:On
+Generator[gen_4] = Switch:On
+Generator[apu_gen] = Switch:On
+Generator[tru_1_src] = Switch:On
+Generator[tru_2_src] = Switch:On
+Generator[ess_tru_1_src] = Switch:On
+Generator[ess_tru_2_src] = Switch:On
+ExternalPower[ext_pwr] = Switch:Off
+ExternalPower[ext_pwr_ac] = Switch:Off
+Circuit[left_eng_sov] = Switch:Off # PowerSetting:1.00
+Circuit[right_eng_sov] = Switch:Off # PowerSetting:1.00
+Circuit[left_transfer_sov] = Switch:Off # PowerSetting:1.00
+Circuit[right_transfer_sov] = Switch:Off # PowerSetting:1.00
+Circuit[crossfeed_sov] = Switch:Off # PowerSetting:1.00
+Circuit[apu_starter] = Switch:Off # PowerSetting:1.00
+Circuit[hyd_acmp_3a] = Switch:Off # PowerSetting:1.00
+Circuit[hyd_acmp_3b] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_1] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_2] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_3] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_4] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_5] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_6] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_7] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_8] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_9] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_10] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_11] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_12] = Switch:Off # PowerSetting:1.00
+Circuit[hyd_acmp_1b] = Switch:Off # PowerSetting:1.00
+Circuit[hyd_acmp_2b] = Switch:Off # PowerSetting:1.00
+Circuit[aft_sov_1] = Switch:Off # PowerSetting:1.00
+Circuit[aft_sov_2] = Switch:Off # PowerSetting:1.00
+Circuit[apu_sov] = Switch:Off # PowerSetting:1.00
+Circuit[cabin_pwr] = Switch:On # PowerSetting:1.00
+Circuit[pneumatics_valve_13] = Switch:Off # PowerSetting:1.00
+Circuit[pneumatics_valve_14] = Switch:Off # PowerSetting:1.00
+Circuit[nav_lights] = Switch:Off # PowerSetting:1.00
+Circuit[strobe_lights_tail] = Switch:Off # PowerSetting:1.00
+Circuit[strobe_lights_wings] = Switch:Off # PowerSetting:1.00
+Circuit[beacon_lights_red] = Switch:Off # PowerSetting:1.00
+Circuit[beacon_lights_white] = Switch:Off # PowerSetting:1.00
+Circuit[wing_insp] = Switch:Off # PowerSetting:1.00
+Circuit[logo_lights_1] = Switch:Off # PowerSetting:1.00
+Circuit[logo_lights_2] = Switch:Off # PowerSetting:1.00
+Circuit[nose_landing_lights_1] = Switch:Off # PowerSetting:1.00
+Circuit[nose_landing_lights_2] = Switch:Off # PowerSetting:1.00
+Circuit[wing_landing_lights_1] = Switch:Off # PowerSetting:1.00
+Circuit[wing_landing_lights_2] = Switch:Off # PowerSetting:1.00
+Circuit[taxi_lights_1] = Switch:Off # PowerSetting:1.00
+Circuit[taxi_lights_2] = Switch:Off # PowerSetting:1.00
+Circuit[ems_panel] = Switch:Off # PowerSetting:1.00
+Line[inf_bat_bus_to_gen_1_bus_to_glc_1_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_7_1_to_glc_1_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_4_bus_to_gtc_7_1_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_2_bus_to_gtc_8_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_3_bus_to_gtc_9_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_9_to_gtc_10_2_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_4_bus_to_gtc_10_2_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_1_bus_to_gtc_6_3_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_2_bus_to_glc_2_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_10_2_to_glc_2_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_6_3_to_glc_3_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_3_bus_to_glc_3_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_12_to_gtc_6_3_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_4_bus_to_glc_4_relay] = Connected:Off
+Line[inf_bat_bus_to_gtc_5_4_to_glc_4_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_1_bus_to_gtc_5_4_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_2_bus_to_gtc_12_relay] = Connected:Off
+Line[inf_bat_bus_to_gen_3_bus_to_gtc_11_relay] = Connected:Off
+Line[inf_bat_aux_to_ac_ess_bus_to_ettc_relay] = Connected:Off
+Line[tlc_1_ttc_1_to_dc_bus_1_relay_to_inf_bat_aux_2] = Connected:Off
+Line[tlc_1_ttc_1_to_dc_ess_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[ttc_2_tlc_2_to_dc_bus_1_relay_to_inf_bat_aux_2] = Connected:Off
+Line[ttc_2_tlc_2_to_dc_ess_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[adcpd_box_1_to_adcpd_box_3_relay_to_inf_bat_aux_2] = Connected:Off
+Line[acdpd_box_2_to_adcpd_box_4_relay_to_inf_bat_aux] = Connected:Off
+Line[tlc_3_ttc_3_to_bat_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[tlc_3_ttc_3_to_dc_bus_2_relay_to_inf_bat_aux_2] = Connected:Off
+Line[ttc_4_tlc_4_to_bat_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[ttc_4_tlc_4_to_dc_bus_2_relay_to_inf_bat_aux_2] = Connected:Off
+Line[avionics_bat_direct_bus_to_dc_interbus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[bat_bus_to_dc_emergency_bus_relay_ebbc_1_to_inf_bat_aux_2] = Connected:Off
+Line[dc_interbus_to_dc_ess_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[bat_hot_bus_to_bat_hot_bus_to_bat_1_bus_relay] = Connected:Off
+Line[adcpd_box_3_bottom_to_spdas_1_2_3_4_bus_relay_to_inf_bat_aux_2] = Connected:Off
+Line[adcpd_box_4_to_spdas_1_2_3_4_bus_relay_to_sspcs_bat] = Connected:Off
+Line[ext_pwr_bus_to_epc_bus_relay_to_sspcs_bat] = Connected:Off
+Line[ext_pwr_ac_bus_to_eplc_apulc_relay_to_inf_bat_aux_2] = Connected:Off
+Line[apu_gen_bus_to_eplc_apulc_relay_to_inf_bat_aux_2] = Connected:Off
+Line[ext_pwr_to_ext_pwr_bus_relay_to_sspcs_bat] = Connected:Off
+Line[ext_pwr_ac_to_ext_pwr_ac_bus_relay_to_inf_bat_aux_2] = Connected:Off
+
+
+[PNEUMATIC_SYSTEM_EX1.0]
+Engine[APU] = Bleed: True
+Engine[LEFT_ENGINE_LP] = Bleed: True
+Engine[LEFT_ENGINE_HP] = Bleed: True
+Engine[RIGHT_ENGINE_LP] = Bleed: True
+Engine[RIGHT_ENGINE_HP] = Bleed: True
+Pack[LeftPack] = Active: False #Switch: True #Flow: 1.000 #Mode: Norm #Auto: False
+Pack[RightPack] = Active: False #Switch: True #Flow: 1.000 #Mode: Norm #Auto: False
+Valve[OutflowValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Auto
+Valve[CrossbleedValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[HotAirValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Open
+Valve[CockpitHotAirValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Auto
+Valve[FrontCabinHotAirValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Auto
+Valve[BackCabinHotAirValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Auto
+Valve[RamAirValve] = Status: 0.000 #TargetStatus: 0.000 #Mode: Auto
+Valve[LEFT_ENGINE_HP_VALVE] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[LEFT_PRV] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[APU_VALVE] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[STARTER_1_VALVE] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[RIGHT_ENGINE_HP_VALVE] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[STARTER_2_VALVE] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+Valve[RIGHT_PRV] = Status: 0.000 #TargetStatus: 0.000 #Mode: Manual
+PacksOnDefaultValues=False
+AircraftTargetAltitude_ft=0
+
+Area[Cockpit] = TargetTemperature: 24 #Temperature: 24 #Pressure: 101
+Area[FrontCabin] = TargetTemperature: 24 #Temperature: 24 #Pressure: 101
+Area[BackCabin] = TargetTemperature: 24 #Temperature: 24 #Pressure: 101
+
+[FuelSystem.0]
+;Tank[LEFT_MAIN] = LevelPct:0.499235
+;Tank[RIGHT_MAIN] = LevelPct:0.499118
+;Tank[CENTER_TANK] = LevelPct:0.499114
+;Tank[AFT_TANK] = LevelPct:0.500000
+Valve[LEFT_TRANSFER_SOV] = IsOpen:False
+Valve[RIGHT_TRANSFER_SOV] = IsOpen:False
+Valve[CROSSFEED_SOV] = IsOpen:False
+Pump[LEFT_AC_PUMP_1] = Active:True
+Pump[LEFT_AC_PUMP_2] = Active:True
+Pump[RIGHT_AC_PUMP_1] = Active:True
+Pump[RIGHT_AC_PUMP_2] = Active:True
+Pump[CENTER_PUMP_1] = Active:True
+Pump[CENTER_PUMP_2] = Active:True
+Pump[AFT_PUMP_1] = Active:True
+Pump[AFT_PUMP_2] = Active:True
+Pump[LEFT_DC_PUMP] = Active:True
+Pump[RIGHT_DC_PUMP] = Active:True
+Pump[LEFT_ENGINE_PUMP] = Active:True
+Pump[RIGHT_ENGINE_PUMP] = Active:True
+
+[HYDRAULICS_SYSTEM_EX1.0]
+Reservoir[RESERVOIR_1] = FillRatio:0.744
+Reservoir[RESERVOIR_2] = FillRatio:0.735
+Reservoir[RESERVOIR_3] = FillRatio:0.613
+Pump[ENG_1_PUMP] = FillRatio:0.616 #Pressure:14.500 #Active:False
+Pump[ENG_2_PUMP] = FillRatio:0.455 #Pressure:14.500 #Active:False
+Pump[ACMP_3A] = FillRatio:0.692 #Pressure:14.500 #Active:False
+Pump[ACMP_3B] = FillRatio:0.692 #Pressure:14.500 #Active:False
+Pump[HYD_PUMP_1B] = FillRatio:0.635 #Pressure:14.500 #Active:False
+Pump[HYD_PUMP_2B] = FillRatio:0.478 #Pressure:14.500 #Active:False
+Pump[RAT_PUMP] = FillRatio:0.692 #Pressure:14.500 #Active:False
+Pump[ACMP_3A_DUMMY] = FillRatio:1.000 #Pressure:14.500 #Active:False
+Pump[ACMP_3B_DUMMY] = FillRatio:1.000 #Pressure:14.500 #Active:False
+Pump[HYD_PUMP_1B_DUMMY] = FillRatio:1.000 #Pressure:14.500 #Active:False
+Pump[HYD_PUMP_2B_DUMMY] = FillRatio:1.000 #Pressure:14.500 #Active:False
+Actuator[LANDING_GEAR_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[LANDING_GEAR_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[Brakes_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[Brakes_2] = FillRatio:1.000 #Pressure:500.000
+Actuator[RUDDER_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[RUDDER_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[RUDDER_3] = FillRatio:1.000 #Pressure:14.500
+Actuator[L_AILERON_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[L_AILERON_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[R_AILERON_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[R_AILERON_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[ELEVATOR_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[ELEVATOR_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[ELEVATOR_3] = FillRatio:1.000 #Pressure:14.500
+Actuator[SPOILERS_1] = FillRatio:1.000 #Pressure:14.500
+Actuator[SPOILERS_2] = FillRatio:1.000 #Pressure:14.500
+Actuator[SPOILERS_3] = FillRatio:1.000 #Pressure:14.500
+Actuator[SYSTEM_1_CHECKER] = FillRatio:1.000 #Pressure:14.500
+Actuator[SYSTEM_2_CHECKER] = FillRatio:1.000 #Pressure:14.500
+Actuator[SYSTEM_3_CHECKER] = FillRatio:1.000 #Pressure:14.500
+Junction[RESERVOIR_1_JUNCTION] = FillRatio:0.636 #Pressure:14.493
+Junction[SYSTEM_JUNCTION_1] = FillRatio:0.634 #Pressure:14.500
+Junction[RESERVOIR_2_JUNCTION] = FillRatio:0.479 #Pressure:14.500
+Junction[SYSTEM_JUNCTION_2] = FillRatio:0.478 #Pressure:14.500
+Junction[RESERVOIR_3_JUNCTION] = FillRatio:0.692 #Pressure:14.500
+Junction[SYSTEM_JUNCTION_3] = FillRatio:0.692 #Pressure:14.500
+Accumulator[BRAKES_ACCUMULATOR] = FillRatio:0.200 #Pressure:500.000
+Line[LINE_1] = InputFillRatio:0.656 #InputPressure:14.500 #OutputFillRatio:0.656 #OutputPressure:14.500
+Line[LINE_2] = InputFillRatio:0.616 #InputPressure:14.500 #OutputFillRatio:0.616 #OutputPressure:14.500
+Line[LINE_3] = InputFillRatio:0.634 #InputPressure:14.258 #OutputFillRatio:0.634 #OutputPressure:14.258
+Line[LINE_4] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_7] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_8] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_9] = InputFillRatio:0.504 #InputPressure:14.500 #OutputFillRatio:0.504 #OutputPressure:14.500
+Line[LINE_11] = InputFillRatio:0.456 #InputPressure:14.500 #OutputFillRatio:0.456 #OutputPressure:14.500
+Line[LINE_10] = InputFillRatio:0.478 #InputPressure:14.500 #OutputFillRatio:0.478 #OutputPressure:14.500
+Line[LINE_12] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_19] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_20] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_21] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_22] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_23] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_24] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_25] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_26] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_27] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_28] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_29] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_30] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_31] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_32] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_33] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_34] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_35] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_36] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_38] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_37] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_39] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_40] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_41] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_42] = InputFillRatio:0.635 #InputPressure:14.258 #OutputFillRatio:0.635 #OutputPressure:14.258
+Line[LINE_43] = InputFillRatio:0.478 #InputPressure:14.500 #OutputFillRatio:0.478 #OutputPressure:14.500
+Line[LINE_44] = InputFillRatio:0.478 #InputPressure:14.258 #OutputFillRatio:0.478 #OutputPressure:14.258
+Line[LINE_45] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_46] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_47] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_48] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_49] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_50] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_51] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_52] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_53] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_54] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_55] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_56] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_57] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_58] = InputFillRatio:0.635 #InputPressure:14.500 #OutputFillRatio:0.635 #OutputPressure:14.500
+Line[LINE_59] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_60] = InputFillRatio:0.479 #InputPressure:14.500 #OutputFillRatio:0.479 #OutputPressure:14.500
+Line[LINE_61] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_62] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_63] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_64] = InputFillRatio:0.692 #InputPressure:14.500 #OutputFillRatio:0.692 #OutputPressure:14.500
+Line[LINE_65] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_66] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_67] = InputFillRatio:1.000 #InputPressure:500.000 #OutputFillRatio:1.000 #OutputPressure:500.000
+Line[LINE_68] = InputFillRatio:0.692 #InputPressure:14.258 #OutputFillRatio:0.692 #OutputPressure:14.258
+Line[LINE_69] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_70] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_71] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_72] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_73] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_74] = InputFillRatio:1.000 #InputPressure:14.258 #OutputFillRatio:1.000 #OutputPressure:14.258
+Line[LINE_75] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[LINE_76] = InputFillRatio:1.000 #InputPressure:14.258 #OutputFillRatio:1.000 #OutputPressure:14.258
+Line[ENG_1_PUMPToRESERVOIR_1(Auto)] = InputFillRatio:0.676 #InputPressure:14.500 #OutputFillRatio:0.676 #OutputPressure:14.500
+Line[ENG_2_PUMPToRESERVOIR_2(Auto)] = InputFillRatio:0.529 #InputPressure:14.500 #OutputFillRatio:0.529 #OutputPressure:14.500
+Line[ACMP_3AToRESERVOIR_3(Auto)] = InputFillRatio:0.688 #InputPressure:14.500 #OutputFillRatio:0.688 #OutputPressure:14.500
+Line[ACMP_3BToRESERVOIR_3(Auto)] = InputFillRatio:0.689 #InputPressure:14.500 #OutputFillRatio:0.689 #OutputPressure:14.500
+Line[HYD_PUMP_1BToRESERVOIR_1(Auto)] = InputFillRatio:0.676 #InputPressure:14.500 #OutputFillRatio:0.676 #OutputPressure:14.500
+Line[HYD_PUMP_2BToRESERVOIR_2(Auto)] = InputFillRatio:0.529 #InputPressure:14.500 #OutputFillRatio:0.529 #OutputPressure:14.500
+Line[RAT_PUMPToRESERVOIR_3(Auto)] = InputFillRatio:0.688 #InputPressure:14.500 #OutputFillRatio:0.688 #OutputPressure:14.500
+Line[ACMP_3A_DUMMYToRESERVOIR_3(Auto)] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[ACMP_3B_DUMMYToRESERVOIR_3(Auto)] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[HYD_PUMP_1B_DUMMYToRESERVOIR_1(Auto)] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Line[HYD_PUMP_2B_DUMMYToRESERVOIR_2(Auto)] = InputFillRatio:1.000 #InputPressure:14.500 #OutputFillRatio:1.000 #OutputPressure:14.500
+Valve[ENG_1_HYD_SOV] = Status:1.000
+Valve[ENG_2_HYD_SOV] = Status:1.000
+
+
+[Covers]
+chock=0
+pitot=0
+engine=0
+generic.0=0
+generic.1=0

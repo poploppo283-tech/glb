@@ -1,0 +1,53 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_APU_PANEL">
+		<Component ID="G6000_APU_PANEL_TEST_LOOP">
+			<Update>
+				222 (&gt;L:TEST_APU)
+			</Update>
+		</Component>
+		<Component ID="APU_SWITCH">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_APU</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<MOMENTARY_SWITCH/>
+				<STATE_MAX_TIMER>3</STATE_MAX_TIMER>
+				<STATE0_TIMER>0</STATE0_TIMER>
+				<TT_VALUE>
+					(L:KNOB_APU) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_APU</H_EVENT>
+				<WWISE_EVENT>apu_main_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="APU_BLEED">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>KNOB_APU_BLEED</NODE_ID>
+				<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+				<ARROW_TYPE>Curved</ARROW_TYPE>
+				<TT_VALUE>
+					(L:KNOB_APU_BLEED) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU_BLEED.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU_BLEED.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_APU_BLEED.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>KNOB_APU_BLEED</H_EVENT>
+				<WWISE_EVENT>bleed_med_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

@@ -1,0 +1,652 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_HANDLING">
+		<Component ID="YOKES">
+			<UseTemplate Name="ASOBO_HANDLING_Yoke_Hideable_Template">
+				<ID>1</ID>
+				<NODE_ID>SKEL_CONTROL_COLUMN_1</NODE_ID>
+				<YOKE_NODE_ID>SKEL_CONTROL_COLUMN_1</YOKE_NODE_ID>
+				<YOKE_HIDER_NODE_ID>YOKE_BASE_1</YOKE_HIDER_NODE_ID>
+				<ONLY_HIDEABLE>True</ONLY_HIDEABLE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_HANDLING_Yoke_Hideable_Template">
+				<ID>2</ID>
+				<NODE_ID>SKEL_CONTROL_COLUMN_2</NODE_ID>
+				<YOKE_NODE_ID>SKEL_CONTROL_COLUMN_2</YOKE_NODE_ID>
+				<YOKE_HIDER_NODE_ID>YOKE_BASE_2</YOKE_HIDER_NODE_ID>
+				<ONLY_HIDEABLE>True</ONLY_HIDEABLE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_VISIBILITY_LOD1_1" Node="SKEL_CONTROL_COLUMN_1_LOD1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:XMLVAR_YokeHidden1) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_VISIBILITY_LOD1_2" Node="SKEL_CONTROL_COLUMN_2_LOD1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:XMLVAR_YokeHidden2) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_VISIBILITY_LOD2_1" Node="SKEL_CONTROL_COLUMN_1_LOD2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:XMLVAR_YokeHidden1) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_VISIBILITY_LOD2_2" Node="SKEL_CONTROL_COLUMN_2_LOD2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:XMLVAR_YokeHidden2) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_ANIM_1">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>YOKE_1</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_YOKE_X_F2) 100 + 0 max 200 min</ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>CONTROL_COLUMN_1</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_YOKE_Y_F2) (L:INI_YOKE_SHAKE_1) (E:SIMULATION TIME, seconds) 125.66 * sin * 3 * + 100 + 0 max 200 min</ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_FILTER_1">
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>120</FREQUENCY>
+				<UPDATE_CODE>
+					(E:SIMULATION TIME, seconds) s1 (L:INI_YOKE_Y_ANIM_T) - 0 max 0.25 min sp2
+					l1 (&gt;L:INI_YOKE_Y_ANIM_T)
+					(L:INI_YOKE_Y) (L:INI_YOKE_Y_F2) - abs 15 / 1 min 35 * 60 r -
+					l2 * -1 * exp 1 r - sp0
+					(L:INI_YOKE_Y) (L:INI_YOKE_Y_F1) - l0 * (L:INI_YOKE_Y_F1) + d (&gt;L:INI_YOKE_Y_F1)
+					(L:INI_YOKE_Y_F2) - l0 * (L:INI_YOKE_Y_F2) + (&gt;L:INI_YOKE_Y_F2)
+					(L:INI_YOKE_X) (L:INI_YOKE_X_F2) - abs 15 / 1 min 35 * 60 r -
+					l2 * -1 * exp 1 r - sp0
+					(L:INI_YOKE_X) (L:INI_YOKE_X_F1) - l0 * (L:INI_YOKE_X_F1) + d (&gt;L:INI_YOKE_X_F1)
+					(L:INI_YOKE_X_F2) - l0 * (L:INI_YOKE_X_F2) + (&gt;L:INI_YOKE_X_F2)
+					(L:INI_YOKE_Y_2) (L:INI_YOKE_Y_2_F2) - abs 15 / 1 min 35 * 60 r -
+					l2 * -1 * exp 1 r - sp0
+					(L:INI_YOKE_Y_2) (L:INI_YOKE_Y_2_F1) - l0 * (L:INI_YOKE_Y_2_F1) + d (&gt;L:INI_YOKE_Y_2_F1)
+					(L:INI_YOKE_Y_2_F2) - l0 * (L:INI_YOKE_Y_2_F2) + (&gt;L:INI_YOKE_Y_2_F2)
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="YOKE_ANIM_2">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>YOKE_2</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_YOKE_X_F2) 100 + 0 max 200 min</ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>CONTROL_COLUMN_2</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_YOKE_Y_2_F2) (L:INI_YOKE_SHAKE_2) (E:SIMULATION TIME, seconds) 125.66 * sin * 3 * + 100 + 0 max 200 min</ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="ELEC_PITCH_TRIM">
+			<UseTemplate Name="ASOBO_HANDLING_Switch_ElevatorTrim_Template">
+				<ID>1</ID>
+				<NODE_ID>SWITCH_YOKE_1_TRIM</NODE_ID>
+				<ANIM_NAME>SWITCH_YOKE_1_TRIM</ANIM_NAME>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_HANDLING_Switch_ElevatorTrim_Template">
+				<ID>2</ID>
+				<NODE_ID>SWITCH_YOKE_2_TRIM</NODE_ID>
+				<ANIM_NAME>SWITCH_YOKE_2_TRIM</ANIM_NAME>
+			</UseTemplate>
+		</Component>
+		<Component ID="MSTR_DISC">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>SKEL_MASTER_DISCO_003</NODE_ID>
+				<ANIM_NAME>MASTER_DISCO_1</ANIM_NAME>
+				<H_EVENT>INI_PUSH_MSTR_DISC_1</H_EVENT>
+				<HOLD_SIMVAR>L:MASTER_DISCO_003</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_MSTR_DISC.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_MSTR_DISC.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:MASTER_DISCO_003) (&gt;H:INI_PUSH_MSTR_DISC_1)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:MASTER_DISCO_003)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>pilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>MASTER_DISCO_2</NODE_ID>
+				<ANIM_NAME>MASTER_DISCO_2</ANIM_NAME>
+				<H_EVENT>INI_PUSH_MSTR_DISC_2</H_EVENT>
+				<HOLD_SIMVAR>L:MASTER_DISCO_2</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_MSTR_DISC.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_MSTR_DISC.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:MASTER_DISCO_2) (&gt;H:INI_PUSH_MSTR_DISC_2)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:MASTER_DISCO_2)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>copilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>copilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="FPV_CAGE">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>SWITCH_YOKE_FPV_1</NODE_ID>
+				<ANIM_NAME>SWITCH_YOKE_FPV_1</ANIM_NAME>
+				<H_EVENT>INI_PUSH_FPV_CAGE_1</H_EVENT>
+				<HOLD_SIMVAR>L:SWITCH_YOKE_FPV_1</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.SWITCH_YOKE_FPV.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.SWITCH_YOKE_FPV.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>
+					1 (&gt;L:SWITCH_YOKE_FPV_1)
+					(L:INI_FPV_CAGE_SWITCH) ! (&gt;L:INI_FPV_CAGE_SWITCH)
+					(&gt;H:INI_PUSH_FPV_CAGE_1)
+				</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:SWITCH_YOKE_FPV_1)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>pilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>SWITCH_YOKE_FPV_2</NODE_ID>
+				<ANIM_NAME>SWITCH_YOKE_FPV_2</ANIM_NAME>
+				<H_EVENT>INI_PUSH_FPV_CAGE_2</H_EVENT>
+				<HOLD_SIMVAR>L:SWITCH_YOKE_FPV_2</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.SWITCH_YOKE_FPV.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.SWITCH_YOKE_FPV.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>
+					1 (&gt;L:SWITCH_YOKE_FPV_2)
+					(L:INI_FPV_CAGE_SWITCH) ! (&gt;L:INI_FPV_CAGE_SWITCH)
+					(&gt;H:INI_PUSH_FPV_CAGE_2)
+				</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:SWITCH_YOKE_FPV_2)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>copilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>copilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="TCS">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>YOKE_TCS_1</NODE_ID>
+				<ANIM_NAME>YOKE_TCS_1</ANIM_NAME>
+				<HOLD_SIMVAR>L:YOKE_TCS_1</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.YOKE_TCS.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.YOKE_TCS.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:YOKE_TCS_1)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:YOKE_TCS_1)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>pilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>YOKE_TCS_2</NODE_ID>
+				<ANIM_NAME>YOKE_TCS_2</ANIM_NAME>
+				<HOLD_SIMVAR>L:YOKE_TCS_2</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.YOKE_TCS.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.YOKE_TCS.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:YOKE_TCS_2)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:YOKE_TCS_2)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>copilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>copilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="RUDDER_PEDALS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>PEDAL_L_1</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_RUDDER_PEDALS) 100 + 0 max 200 min</ANIM_CODE>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>PEDAL_R_1</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_RUDDER_PEDALS) 100 + 0 max 200 min</ANIM_CODE>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>PEDAL_L_2</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_RUDDER_PEDALS) 100 + 0 max 200 min</ANIM_CODE>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>PEDAL_R_2</ANIM_NAME>
+				<ANIM_LENGTH>200</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_RUDDER_PEDALS) 100 + 0 max 200 min</ANIM_CODE>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>BRAKE_L_1</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_BRAKE_PEDAL_L, Number) 50 * 0 max 50 min</ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>BRAKE_R_1</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_BRAKE_PEDAL_R, Number) 50 * 0 max 50 min</ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>BRAKE_L_2</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_BRAKE_PEDAL_L, Number) 50 * 0 max 50 min</ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>BRAKE_R_2</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_CODE>(L:INI_BRAKE_PEDAL_R, Number) 50 * 0 max 50 min</ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="THROTTLES">
+			<UseTemplate Name="G6000_THROTTLE_DETENT">
+				<NODE_ID>THROTTLE_ENG_1</NODE_ID>
+				<INDEX>1</INDEX>
+				<ANIM_NAME_REVERSE_LOCK>REV_THRUST_1</ANIM_NAME_REVERSE_LOCK>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.THROTTLE_ENG.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION_IS_DYNAMIC>True</TT_DESCRIPTION_IS_DYNAMIC>
+				<TT_DESCRIPTION>&apos;SET THROTTLE&apos;</TT_DESCRIPTION>
+				<TT_Value RPN="True">
+					(L:INI_AT_VISIBLE_LEVER_POS_1, number) 100 * &apos;%d%%&apos; (F:Format)
+				</TT_Value>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<WWISE_EVENT>NoSound</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_THROTTLE_DETENT">
+				<NODE_ID>THROTTLE_ENG_2</NODE_ID>
+				<INDEX>2</INDEX>
+				<ANIM_NAME_REVERSE_LOCK>REV_THRUST_2</ANIM_NAME_REVERSE_LOCK>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.THROTTLE_ENG.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION_IS_DYNAMIC>True</TT_DESCRIPTION_IS_DYNAMIC>
+				<TT_DESCRIPTION>&apos;SET THROTTLE&apos;</TT_DESCRIPTION>
+				<TT_Value RPN="True">
+					(L:INI_AT_VISIBLE_LEVER_POS_2, number) 100 * &apos;%d%%&apos; (F:Format)
+				</TT_Value>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<WWISE_EVENT>NoSound</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="G6000_REVERSE_LIFT">
+				<NODE_ID>REV_THRUST_1</NODE_ID>
+				<INDEX>1</INDEX>
+			</UseTemplate>
+			<UseTemplate Name="G6000_REVERSE_LIFT">
+				<NODE_ID>REV_THRUST_2</NODE_ID>
+				<INDEX>2</INDEX>
+			</UseTemplate>
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>AT_DISCO_ENG_1</NODE_ID>
+				<ANIM_NAME>AT_DISCO_ENG_1</ANIM_NAME>
+				<H_EVENT>INI_PUSH_AT_DISC_1</H_EVENT>
+				<HOLD_SIMVAR>L:AT_DISCO_ENG_1</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.AT_DISCO_ENG.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.AT_DISCO_ENG.ACTION</TT_DESCRIPTION>
+				<WWISE_EVENT_1>pilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>pilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>AT_DISCO_ENG_2</NODE_ID>
+				<ANIM_NAME>AT_DISCO_ENG_2</ANIM_NAME>
+				<H_EVENT>INI_PUSH_AT_DISC_2</H_EVENT>
+				<HOLD_SIMVAR>L:AT_DISCO_ENG_2</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.AT_DISCO_ENG.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.AT_DISCO_ENG.ACTION</TT_DESCRIPTION>
+				<WWISE_EVENT_1>copilot_yoke_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>copilot_yoke_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<Component ID="AT_TOGGLE_ENG_1" Node="AT_TOGGLE_ENG_1">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>AT_TOGGLE_ENG_1</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Push_Button_Held">
+					<NODE_ID>AT_TOGGLE_ENG_1</NODE_ID>
+					<PART_ID>AT_TOGGLE_ENG_1</PART_ID>
+					<ANIM_NAME>AT_TOGGLE_ENG_1</ANIM_NAME>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_AT_TOGGLE_1)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_AT_TOGGLE_ENG_1_TT</TOOLTIP_ENTRY_0>
+				</UseTemplate>
+			</Component>
+			<Component ID="AT_TOGGLE_ENG_2" Node="AT_TOGGLE_ENG_2">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>AT_TOGGLE_ENG_2</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Push_Button_Held">
+					<NODE_ID>AT_TOGGLE_ENG_2</NODE_ID>
+					<PART_ID>AT_TOGGLE_ENG_2</PART_ID>
+					<ANIM_NAME>AT_TOGGLE_ENG_2</ANIM_NAME>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_AT_TOGGLE_2)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_AT_TOGGLE_ENG_2_TT</TOOLTIP_ENTRY_0>
+				</UseTemplate>
+			</Component>
+			<Component ID="TOGA_ENG_1" Node="TOGA_ENG_1">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>TOGA_ENG_1</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGA_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Push_Button_Held">
+					<NODE_ID>TOGA_ENG_1</NODE_ID>
+					<PART_ID>TOGA_ENG_1</PART_ID>
+					<ANIM_NAME>TOGA_ENG_1</ANIM_NAME>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_TOGA_1) 0 (&gt;K:AUTO_THROTTLE_TO_GA)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGA_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_TOGA_ENG_1_TT</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT_1>toga_button_press</WWISE_EVENT_1>
+					<WWISE_EVENT_2>toga_button_release</WWISE_EVENT_2>
+				</UseTemplate>
+			</Component>
+			<Component ID="TOGA_ENG_2" Node="TOGA_ENG_2">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>TOGA_ENG_2</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGA_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Push_Button_Held">
+					<NODE_ID>TOGA_ENG_2</NODE_ID>
+					<PART_ID>TOGA_ENG_2</PART_ID>
+					<ANIM_NAME>TOGA_ENG_2</ANIM_NAME>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_TOGA_2) 0 (&gt;K:AUTO_THROTTLE_TO_GA)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGA_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_TOGA_ENG_2_TT</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT_1>toga_button_press</WWISE_EVENT_1>
+					<WWISE_EVENT_2>toga_button_release</WWISE_EVENT_2>
+				</UseTemplate>
+			</Component>
+			<Component ID="TOGA_ENG" Node="TOGA_ENG">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>TOGA_ENG</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+					<PART_ID>TOGA_ENG</PART_ID>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_AT_TOGGLE_1)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.AT_TOGGLE_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_TOGA_ENG_TT</TOOLTIP_ENTRY_0>
+				</UseTemplate>
+			</Component>
+			<Component ID="TOGA_FD" Node="TOGA_FD">
+				<UseTemplate Name="G6000_TT_IE">
+					<TT_IE_ID>TOGA_FD</TT_IE_ID>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.TOGA_ENG.ACTION</TT_DESCRIPTION>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+					<PART_ID>TOGA_FD</PART_ID>
+					<LEFT_SINGLE_CODE>(&gt;H:INI_PUSH_TOGA_1) 0 (&gt;K:AUTO_THROTTLE_TO_GA)</LEFT_SINGLE_CODE>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.TOGA_ENG.TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>INSTRUMENT_TOGA_FD_TT</TOOLTIP_ENTRY_0>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="FLAPS">
+			<UseTemplate Name="ASOBO_HANDLING_Lever_With_Button_Flaps_Template">
+				<NODE_ID>LEVER_FLAPS</NODE_ID>
+				<ANIM_NAME_LEVER>LEVER_FLAPS</ANIM_NAME_LEVER>
+				<ANIM_NAME_BUTTON>LEVER_FLAPS_LATCH</ANIM_NAME_BUTTON>
+				<MAX_HANDLE_INDEX>4</MAX_HANDLE_INDEX>
+			</UseTemplate>
+		</Component>
+		<Component ID="PARK_BRAKE">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>LEVER_PARK_BRAKE</NODE_ID>
+				<ANIM_NAME>LEVER_PARK_BRAKE</ANIM_NAME>
+				<ANIM_SIMVAR>L:INI_PARKING_BRAKE</ANIM_SIMVAR>
+				<ANIM_CODE>(L:INI_PARKING_BRAKE) 100 *</ANIM_CODE>
+				<H_EVENT>INI_PARKING_BRAKE</H_EVENT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.LEVER_PARK_BRAKE.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.LEVER_PARK_BRAKE.ACTION</TT_DESCRIPTION>
+				<WWISE_EVENT_1>parking_brake_lever_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>parking_brake_lever_off</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="LDG_GEAR">
+			<Component ID="GEAR_LEVER" Node="GEAR_LEVER">
+				<UseInputEvent ID="LANDING_GEAR">
+					<GEAR_ID>1</GEAR_ID>
+				</UseInputEvent>
+				<UseTemplate Name="ASOBO_GT_Lever_DraggingYAxis_Code">
+					<ANIM_NAME>GEAR_LEVER</ANIM_NAME>
+					<PART_ID>GEAR_LEVER</PART_ID>
+					<ANIM_LAG>400</ANIM_LAG>
+					<DRAG_SCALAR>10</DRAG_SCALAR>
+					<INVERT_ANIM>True</INVERT_ANIM>
+					<ALWAYS_USE_ANIM_LAG>True</ALWAYS_USE_ANIM_LAG>
+					<TOOLTIP_TITLE>@TT_Package.LANDING_GEAR_LEVER_GEAR_TITLE</TOOLTIP_TITLE>
+					<TOOLTIP_ENTRY_0>LANDING_GEAR_Gear</TOOLTIP_ENTRY_0>
+					<WWISE_EVENT>gear_lever</WWISE_EVENT>
+					<WWISE_EVENT_1>gear_lever_on</WWISE_EVENT_1>
+					<WWISE_EVENT_2>gear_lever_off</WWISE_EVENT_2>
+					<ANIM_CODE>(B:LANDING_GEAR_Gear) 100 *</ANIM_CODE>
+					<UP_CODE>
+						(A:SIM ON GROUND, Bool) !
+						(L:SWITCH_GEAR_DOWN_LOCK) or
+						if{ (&gt;B:LANDING_GEAR_Gear_Inc) }
+					</UP_CODE>
+					<DOWN_CODE>(&gt;B:LANDING_GEAR_Gear_Dec)</DOWN_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="DN_LOCK_RELEASE">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>SWITCH_GEAR_DOWN_LOCK</NODE_ID>
+				<H_EVENT>SWITCH_GEAR_DOWN_LOCK</H_EVENT>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.STATE.RELEASED</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.STATE.NORMAL</TT_STATE_OFF>
+				<WWISE_EVENT_1>gear_lock_small_switch_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>gear_lock_small_switch_off</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="AUTOBRAKE">
+			<UseTemplate Name="G6000_X_STATES_KNOB_H_EVENT">
+				<NODE_ID>KNOB_AUTOBRAKE_SEL</NODE_ID>
+				<ANIM_NAME>KNOB_AUTOBRAKE_SEL</ANIM_NAME>
+				<NUM_STATES>4</NUM_STATES>
+				<STR_STATE_0>OFF</STR_STATE_0>
+				<STR_STATE_1>LO</STR_STATE_1>
+				<STR_STATE_2>MED</STR_STATE_2>
+				<STR_STATE_3>HI</STR_STATE_3>
+				<SET_STATE_0>0 (&gt;L:KNOB_AUTOBRAKE_SEL) 1 (&gt;K:SET_AUTOBRAKE_CONTROL) 1 (&gt;H:KNOB_AUTOBRAKE_SEL_0)</SET_STATE_0>
+				<SET_STATE_1>1 (&gt;L:KNOB_AUTOBRAKE_SEL) 2 (&gt;K:SET_AUTOBRAKE_CONTROL) 1 (&gt;H:KNOB_AUTOBRAKE_SEL_1)</SET_STATE_1>
+				<SET_STATE_2>2 (&gt;L:KNOB_AUTOBRAKE_SEL) 3 (&gt;K:SET_AUTOBRAKE_CONTROL) 1 (&gt;H:KNOB_AUTOBRAKE_SEL_2)</SET_STATE_2>
+				<SET_STATE_3>3 (&gt;L:KNOB_AUTOBRAKE_SEL) 4 (&gt;K:SET_AUTOBRAKE_CONTROL) 1 (&gt;H:KNOB_AUTOBRAKE_SEL_3)</SET_STATE_3>
+				<TT_VALUE>
+					(L:KNOB_AUTOBRAKE_SEL) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_AUTOBRAKE_SEL.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_AUTOBRAKE_SEL.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_AUTOBRAKE_SEL.ACTION.2) quit }
+					l0 3 == if{ (R:1:GLOBAL.TOOLTIPS.KNOB_AUTOBRAKE_SEL.ACTION.3) quit }
+				</TT_VALUE>
+				<WWISE_EVENT>auto_brake_med_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="NOSE_STEER">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_NOSE_STEER</NODE_ID>
+				<H_EVENT>TOGGLE_NOSE_STEER</H_EVENT>
+				<WWISE_EVENT_1>nose_steer_small_switch</WWISE_EVENT_1>
+				<WWISE_EVENT_2>nose_steer_small_switch</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="TILLER">
+			<UseTemplate Name="ASOBO_HANDLING_Steering_Tiller_Template">
+				<NODE_ID>TILLER</NODE_ID>
+				<ANIM_NAME>TILLER</ANIM_NAME>
+			</UseTemplate>
+		</Component>
+		<Component ID="BTMS_OVHT_RESET">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_BTMS_RESET</NODE_ID>
+				<H_EVENT>BUTTON_BTMS_RESET</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_BTMS_RESET</HOLD_SIMVAR>
+				<WWISE_EVENT_1>btms_small_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>btms_small_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="GEAR_MANUAL_RELEASE_COVER">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>CENTRAL_PEDESTAL_374</NODE_ID>
+				<ANIM_NAME>PEDESTAL_COVER</ANIM_NAME>
+				<ANIM_SIMVAR>L:GEAR_MANUAL_RELEASE_COVER</ANIM_SIMVAR>
+				<ANIM_CODE>(L:GEAR_MANUAL_RELEASE_COVER) 100 *</ANIM_CODE>
+				<H_EVENT>GEAR_MANUAL_RELEASE_COVER</H_EVENT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.GEAR_MANUAL_RELEASE_COVER.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.GEAR_MANUAL_RELEASE_COVER.ACTION</TT_DESCRIPTION>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.STATE.OPEN</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.STATE.CLOSED</TT_STATE_OFF>
+				<WWISE_EVENT_1>afcs_generic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>afcs_generic_push_button_backward</WWISE_EVENT_2>
+				<LEFT_SINGLE_CODE>(A:GEAR EMERGENCY HANDLE POSITION, Bool) (L:RAT_MAN_DEPLOY) or if{ 1 (&gt;L:GEAR_MANUAL_RELEASE_COVER) }</LEFT_SINGLE_CODE>
+			</UseTemplate>
+			<Update>
+				(A:GEAR EMERGENCY HANDLE POSITION, Bool) (L:RAT_MAN_DEPLOY) or if{ 1 (&gt;L:GEAR_MANUAL_RELEASE_COVER) }
+			</Update>
+		</Component>
+		<Component ID="GEAR_MANUAL_RELEASE">
+			<UseTemplate Name="ASOBO_LANDING_GEAR_Lever_Gear_Emergency_Template">
+				<NODE_ID>GEAR_MANUAL_RELEASE</NODE_ID>
+				<ANIM_NAME>GEAR_MANUAL_RELEASE</ANIM_NAME>
+			</UseTemplate>
+			<Update>
+				(A:GEAR EMERGENCY HANDLE POSITION, Bool) (&gt;L:GEAR_MANUAL_RELEASE)
+			</Update>
+		</Component>
+		<Component ID="RAT_MAN_DEPLOY">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>RAT_HANDLE</NODE_ID>
+				<ANIM_NAME>RAT_HANDLE</ANIM_NAME>
+				<ANIM_SIMVAR>L:RAT_MAN_DEPLOY</ANIM_SIMVAR>
+				<ANIM_CODE>(L:RAT_MAN_DEPLOY) 100 *</ANIM_CODE>
+				<H_EVENT>RAT_MAN_DEPLOY</H_EVENT>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.RAT_MAN_DEPLOY.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.RAT_MAN_DEPLOY.ACTION</TT_DESCRIPTION>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.STATE.DEPLOYED</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.STATE.STOWED</TT_STATE_OFF>
+				<WWISE_EVENT_1>afcs_generic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>afcs_generic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="SPOILERS">
+			<UseTemplate Name="ASOBO_HANDLING_Lever_Spoilers_Template">
+				<NODE_ID>LEVER_SPOILER</NODE_ID>
+				<ANIM_NAME>LEVER_SPOILER</ANIM_NAME>
+				<OVERRIDE_DRAG_ANIM_CODE>(L:INI_FSCL_LEVER_PCT, percent)</OVERRIDE_DRAG_ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="SPOILER_LATCH" Node="LEVER_SPOILER_LATCH">
+			<UseInputEvent ID="INSTRUMENT">
+				<BTN_ID>LEVER_SPOILER_LATCH_IE_ID</BTN_ID>
+				<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+				<NUM_STATES>2</NUM_STATES>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.FSCL_UNLATCH.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.FSCL_UNLATCH.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>
+					(L:INI_FSCL_UNLATCH, Bool)
+						if{ (R:1:GLOBAL.TOOLTIPS.STATE.RELEASED) }
+						els{ (R:1:GLOBAL.TOOLTIPS.STATE.LOCKED) }
+				</TT_VALUE>
+				<SET_STATE_ON>1 (&gt;L:INI_FSCL_UNLATCH, Bool)</SET_STATE_ON>
+				<SET_STATE_OFF>0 (&gt;L:INI_FSCL_UNLATCH, Bool)</SET_STATE_OFF>
+				<GET_STATE_EXTERNAL>(L:INI_FSCL_UNLATCH, Bool) sp0</GET_STATE_EXTERNAL>
+				<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+			</UseInputEvent>
+			<UseTemplate Name="ASOBO_GT_Push_Button">
+				<TOOLTIP_ENTRY_0>INSTRUMENT_LEVER_SPOILER_LATCH_IE_ID</TOOLTIP_ENTRY_0>
+				<NODE_ID>LEVER_SPOILER_LATCH</NODE_ID>
+				<PART_ID>LEVER_SPOILER_LATCH_Mesh</PART_ID>
+				<ANIM_NAME>LEVER_SPOILER_LATCH</ANIM_NAME>
+				<LEFT_SINGLE_CODE>
+					(L:INI_FSCL_UNLATCH, Bool) ! (&gt;L:INI_FSCL_UNLATCH, Bool)
+					(&gt;H:LEVER_SPOILER_LATCH)
+					(L:INI_FSCL_UNLATCH, Bool) if{ (&gt;H:LEVER_SPOILER_LATCH_1) } els{ (&gt;H:LEVER_SPOILER_LATCH_0) }
+				</LEFT_SINGLE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.FSCL_UNLATCH.TITLE</TOOLTIP_TITLE>
+				<WWISE_EVENT_1>afcs_generic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>afcs_generic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="GND_LIFT_DUMP">
+			<UseTemplate Name="INI_3STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_GND_LIFT</NODE_ID>
+				<SWITCH_POSITION_VAR>INI_GLD_SWITCH_POS</SWITCH_POSITION_VAR>
+				<ANIM_SIMVAR>L:INI_GLD_SWITCH_POS</ANIM_SIMVAR>
+				<OVERRIDE_ANIM_CODE>(L:TOGGLE_GND_LIFT, Number) 100 *</OVERRIDE_ANIM_CODE>
+				<TT_VALUE>
+					(L:TOGGLE_GND_LIFT) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_GND_LIFT.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_GND_LIFT.ACTION.1) quit }
+					l0 2 == if{ (R:1:GLOBAL.TOOLTIPS.TOGGLE_GND_LIFT.ACTION.2) quit }
+				</TT_VALUE>
+				<H_EVENT>TOGGLE_GND_LIFT</H_EVENT>
+				<WWISE_EVENT>ground_lift_med_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>10</FREQUENCY>
+				<UPDATE_CODE>
+					(L:INI_GLD_SWITCH_INIT, Bool) ! if{
+						2 (L:TOGGLE_GND_LIFT, Number) - 0 max 2 min (&gt;L:INI_GLD_SWITCH_POS, Number)
+						1 (&gt;L:INI_GLD_SWITCH_INIT, Bool)
+					} els{
+						2 (L:INI_GLD_SWITCH_POS, Number) - sp0
+						l0 (L:TOGGLE_GND_LIFT, Number) != if{ l0 (&gt;L:TOGGLE_GND_LIFT, Number) }
+					}
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="FDR_EVENT">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_EVENT</NODE_ID>
+				<H_EVENT>BUTTON_EVENT</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_EVENT</HOLD_SIMVAR>
+			</UseTemplate>
+		</Component>
+		<Component ID="AIL_TRIM">
+			<UseTemplate Name="ASOBO_HANDLING_Switch_AileronTrim_Template">
+				<NODE_ID>KNOB_AIL_TRIM</NODE_ID>
+				<ANIM_NAME>KNOB_AIL_TRIM</ANIM_NAME>
+				<NO_RESET_PUSH>True</NO_RESET_PUSH>
+				<WWISE_EVENT>aileron_trim_knob_01</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="RUD_TRIM">
+			<UseTemplate Name="ASOBO_HANDLING_Switch_RudderTrim_Template">
+				<NODE_ID>KNOB_RUD_TRIM</NODE_ID>
+				<ANIM_NAME>KNOB_RUD_TRIM</ANIM_NAME>
+				<NO_RESET_PUSH>True</NO_RESET_PUSH>
+				<NOT_DISABLED_BY_AP>True</NOT_DISABLED_BY_AP>
+				<WWISE_EVENT>rudder_trim_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="STAB_CH">
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_STAB_CH1</NODE_ID>
+				<H_EVENT>SWITCH_STAB_CH1</H_EVENT>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_OFF>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_STAB_CH1, bool)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>stab_channel_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>stab_channel_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+				<NODE_ID>SWITCH_STAB_CH2</NODE_ID>
+				<H_EVENT>SWITCH_STAB_CH2</H_EVENT>
+				<TT_STATE_ON>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_ON>
+				<TT_STATE_OFF>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_OFF>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_STAB_CH2, bool)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>stab_channel_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>stab_channel_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="STALL_PUSHER">
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_STALL_PUSHER_1</NODE_ID>
+				<ANIM_CODE>1 (L:TOGGLE_STALL_PUSHER_1) - 100 *</ANIM_CODE>
+				<H_EVENT>TOGGLE_STALL_PUSHER_1</H_EVENT>
+				<WWISE_EVENT_1>stall_pusher_med_switch_off</WWISE_EVENT_1>
+				<WWISE_EVENT_2>stall_pusher_med_switch_on</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_2STATE_SWITCH_H_EVENT">
+				<NODE_ID>TOGGLE_STALL_PUSHER_2</NODE_ID>
+				<ANIM_CODE>1 (L:TOGGLE_STALL_PUSHER_2) - 100 *</ANIM_CODE>
+				<H_EVENT>TOGGLE_STALL_PUSHER_2</H_EVENT>
+				<WWISE_EVENT_1>copilot_stall_pusher_med_switch_off</WWISE_EVENT_1>
+				<WWISE_EVENT_2>copilot_stall_pusher_med_switch_on</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

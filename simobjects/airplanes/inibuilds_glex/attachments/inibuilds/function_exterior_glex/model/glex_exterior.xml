@@ -1,0 +1,16 @@
+<ModelInfo>
+	<LODS>
+		<LOD minSize="7" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="6" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="5" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="4" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="3" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="2" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="1" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="0" ModelFile="ATTACH_POINT.gltf"/>
+		<LOD minSize="0" ModelFile="../../Part_Friends/model/Friend_100.gltf"/>
+	</LODS>
+	<Behaviors Compiled="True" Version="2" Revision="1">
+		<IncludeBase RelativeFile="glex_EXTERIOR.behavior.xml"/>
+	</Behaviors>
+</ModelInfo>

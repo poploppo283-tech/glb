@@ -1,0 +1,1114 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\Part_Interior_Cabin_fut">
+		<Action Name="COMMON_CAB_BLIND_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_3_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_3_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_3_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_3_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_3_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_3_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_3_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_3_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_3_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_4_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_4_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_4_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_4_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_4_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_4_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_4_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_4_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_4_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_5_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_5_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_5_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_5_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_5_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_5_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_5_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_5_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_5_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_6_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_6_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_6_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_6_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_6_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_6_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_6_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_6_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_6_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_7_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_7_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_7_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_7_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_7_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_7_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_7_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_7_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_7_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_8_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_8_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_8_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_8_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_8_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_8_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_8_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_8_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_8_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_9_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_9_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_9_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_9_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_9_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_9_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_9_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_9_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_9_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_10_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_10_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_10_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_10_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_10_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_10_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_10_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_10_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_10_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_11_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_11_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_11_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_11_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_11_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_11_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_11_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_11_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_11_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_12_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_12_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_12_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_12_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_12_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_12_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_12_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_12_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_12_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_13_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_13_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_13_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_13_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_13_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_13_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_13_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_13_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_13_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_14_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_14_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_14_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_14_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_14_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_14_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_14_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_14_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_14_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_15_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_15_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_15_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_15_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_15_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_15_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_15_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_15_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_15_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_16_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_16_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_16_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_16_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_16_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_16_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_16_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_16_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_16_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_17_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_17_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_17_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_17_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_17_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_17_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_17_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_17_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_17_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_18_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_18_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_18_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_18_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_18_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_18_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_18_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_18_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_18_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_19_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_19_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_19_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_19_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_19_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_19_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_19_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_19_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_19_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_20_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_20_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_20_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_20_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_20_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_20_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_20_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_20_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_20_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_21_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_21_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_21_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_21_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_21_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_21_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_21_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_21_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_21_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_22_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_22_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_22_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_22_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_22_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_22_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_22_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_22_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_22_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_23_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_23_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_23_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_23_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_23_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_23_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_23_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_23_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_23_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_24_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_24_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_24_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_24_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_24_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_24_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_BLIND_24_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_BLIND_24_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_BLIND_24_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_3_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_3_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_3_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_3_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_3_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_3_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_3_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_3_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_3_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_4_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_4_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_4_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_4_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_4_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_4_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_4_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_4_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_4_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_5_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_5_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_5_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_5_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_5_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_5_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_5_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_5_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_5_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_6_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_6_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_6_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_6_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_6_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_6_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_6_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_6_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_6_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_7_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_7_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_7_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_7_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_7_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_7_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_A_7_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_A_7_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_A_7_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_DRAWER_B_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_DRAWER_B_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_DRAWER_B_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_A_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_A_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_A_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_A_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_A_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_A_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_A_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_A_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_A_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_3_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_3_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_3_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_3_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_3_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_3_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_B_3_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_B_3_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_B_3_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

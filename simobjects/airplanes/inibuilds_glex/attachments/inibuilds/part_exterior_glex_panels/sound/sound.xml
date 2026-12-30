@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<SoundInfo Version="0.1">
+
+	<WwisePackages>
+		<MainPackage Name="ini_global"/>
+	</WwisePackages>
+
+    
+  <AnimationSounds>
+  
+  <Sound WwiseData="true" WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07" />
+  <Sound WwiseData="true" WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_FORWARD" />
+  <Sound WwiseData="true" WwiseEvent="KNOB_COMMON_EXT_FAIRING_ACCESS_SWITCH_07_BACKWARD" />
+  
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05" />
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_FORWARD" />
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_05_BACKWARD" />
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06" />
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_FORWARD" />
+  <Sound WwiseData="true" WwiseEvent="SWITCH_COMMON_EXT_FAIRING_ACCESS_SWITCH_06_BACKWARD" />
+
+  </AnimationSounds> 
+  
+</SoundInfo>

@@ -1,0 +1,9 @@
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="glex_Collision.gltf"/>
+		<LOD minSize="0" ModelFile="glex_Collision.gltf"/>
+	</LODS>
+	<Behaviors Compiled="True" Version="1" Revision="2">
+		<IncludeBase RelativeFile="glex_Collision.behavior.xml"/>
+	</Behaviors>
+</ModelInfo>

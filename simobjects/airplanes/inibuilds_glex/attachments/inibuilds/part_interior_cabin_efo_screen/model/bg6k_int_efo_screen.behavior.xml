@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="3">
+    <Component ID="CABIN_EFO_SCREEN">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_EFO_1" Node="CAB_EFO_1" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_EFO_1" Node="CAB_EFO_1" OwnerID="1">
+      <Materials Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Materials Count="1">
+    <Material OwnerID="2">
+      <EmissiveFactor>
+        <Parameter>
+          <Code StringID="7889103405359381753"/>
+        </Parameter>
+      </EmissiveFactor>
+    </Material>
+  </Materials>
+  <Strings Count="1">
+    <7889103405359381753>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) 0.15 - 0.99 * 0.85 / 0.01 + 0.01 max 1 min 5 (L:INI_SH_CAB_DAYNIGHT) pow *</7889103405359381753>
+  </Strings>
+</ModelBehaviors>

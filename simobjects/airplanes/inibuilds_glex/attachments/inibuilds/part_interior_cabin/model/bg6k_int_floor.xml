@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="BG6k_INT_Floor_LOD00.gltf"/>
+		<LOD minSize="0" ModelFile="BG6k_INT_Floor_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>
+

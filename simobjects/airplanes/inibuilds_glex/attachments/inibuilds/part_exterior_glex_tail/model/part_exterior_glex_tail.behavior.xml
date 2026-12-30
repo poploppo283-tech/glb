@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="22">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="6"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_HANDLING_TAIL" OwnerID="0">
+      <Animations Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_INTERACTIONS_TAIL" OwnerID="0">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="TAIL_RUDDER" Node="TAIL_RUDDER" OwnerID="3">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <TAIL_RUDDER/>
+      </PartIDs>
+    </Component>
+    <Component ID="REGULAR_DIRT" OwnerID="0">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_TAIL" Node="INSECTS_TAIL" OwnerID="5">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_TAIL_THS_L" Node="INSECTS_TAIL_THS_L" OwnerID="5">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="INSECTS_TAIL_THS_R" Node="INSECTS_TAIL_THS_R" OwnerID="5">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="ICE_TAIL" OwnerID="0">
+      <Components Count="7"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_019_VIS" Node="GLEX_EXT_ICE_019" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_020_VIS" Node="GLEX_EXT_ICE_020" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_021_VIS" Node="GLEX_EXT_ICE_021" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_022_VIS" Node="GLEX_EXT_ICE_022" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_023_VIS" Node="GLEX_EXT_ICE_023" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_024_VIS" Node="GLEX_EXT_ICE_024" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_ICE_025_VIS" Node="GLEX_EXT_ICE_025" OwnerID="9">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SNOW_TAIL" OwnerID="0">
+      <Components Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_011_VIS" Node="GLEX_EXT_SNOW_011" OwnerID="17">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_012_VIS" Node="GLEX_EXT_SNOW_012" OwnerID="17">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_013_VIS" Node="GLEX_EXT_SNOW_013" OwnerID="17">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GLEX_EXT_SNOW_014_VIS" Node="GLEX_EXT_SNOW_014" OwnerID="17">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="1">
+    <MouseRect OwnerID="4" HighlightNodeId="TAIL_RUDDER" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="11204244977868680705"/>
+          <IMDrag StringID="13047633452959483986"/>
+        </IMCodeInstances>
+        <DragData DragMode="Trajectory" DragAnimName="TAIL_RUDDER" DragAxis="X" DragScalar="0.010000"/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Grab</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Grab</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+LeftDrag+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <WearAndTearElements>
+            <WearAndTearElement>RUDDER</WearAndTearElement>
+          </WearAndTearElements>
+          <TTTitle>COCKPIT.TOOLTIPSV3.TITLE.RUDDER</TTTitle>
+          <TooltipEntries>
+            <TooltipEntry>UNKNOWN_EXT_TAIL_RUDDER</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="4">
+    <Animation OwnerID="2" Name="TAIL_L_ELEVATOR" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="13159201416736749701"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="TAIL_R_ELEVATOR" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="13159201416736749701"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="TAIL_THS" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="16393697255114055607"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="TAIL_RUDDER" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="6782586754560879906"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="14">
+    <Visibility OwnerID="6">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="7">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="8">
+      <Parameter>
+        <Code StringID="15476619070729609933"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="10">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="13">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="1290888660468069306"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="20">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="21">
+      <Parameter>
+        <Code StringID="16659176456089494876"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <InputEvents>
+    <Instances Count="1">
+      <InputEvent OwnerID="4" ID="UNKNOWN_EXT_TAIL_RUDDER">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.CHECK</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN+X_AXIS</Interaction>
+          <Icon>MOVE_AXIS_X</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteraction>
+          <InteractionLockable>X_AXIS</InteractionLockable>
+          <IconLockable>MOVE_AXIS_X</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_DEFAULT</TTInteractionLockable>
+        </Tooltip>
+        <Value>
+          <Code StringID="13717167300077254304"/>
+          <WatchVars>
+            <Simvar ID="RUDDER PEDAL POSITION"/>
+          </WatchVars>
+        </Value>
+        <Inc>
+          <Code StringID="17178625391450151930"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code StringID="215092104400134106"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="17876550642165670479"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="13">
+    <11204244977868680705>(M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Inc) g3 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Dec) g3 } (M:Event) 'LeftDrag' scmi 0 == if{ (M:DragPercent) (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Set) g3 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) g3 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g3 } :3</11204244977868680705>
+    <6782586754560879906>(A:RUDDER DEFLECTION PCT, percent) 100 + 2 /</6782586754560879906>
+    <10992749366997106479>p0</10992749366997106479>
+    <17876550642165670479>p0 0 1 -100 100 (F:MapRange) (&gt;A:RUDDER PEDAL POSITION, percent) (O:XMLVAR_MinReached) (A:RUDDER PEDAL POSITION, percent) &gt; if{ (A:RUDDER PEDAL POSITION, percent) (&gt;O:XMLVAR_MinReached) } (O:XMLVAR_MaxReached) (A:RUDDER PEDAL POSITION, percent) &lt; if{ (A:RUDDER PEDAL POSITION, percent) (&gt;O:XMLVAR_MaxReached) } (O:XMLVAR_MaxReached) (O:XMLVAR_MinReached) - 190.000000 / 1 min d (&gt;A:WEAR AND TEAR CHECK PROGRESSION:19, percent over 100) p</17876550642165670479>
+    <13047633452959483986>(M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Inc) g2 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Dec) g2 } (M:Event) 'LeftDrag' scmi 0 == if{ (M:DragPercent) (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Set) g2 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;O:_Interaction_Is_Locked) g2 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;O:_Interaction_Is_Locked) g2 } :2</13047633452959483986>
+    <16659176456089494876>(L:SNOW_HEAVY_VISIBILITY)</16659176456089494876>
+    <13159201416736749701>(A:ELEVATOR DEFLECTION PCT, percent) 100 + 2 /</13159201416736749701>
+    <13717167300077254304>(A:RUDDER PEDAL POSITION, percent)</13717167300077254304>
+    <16393697255114055607>(A:ELEVATOR TRIM PCT EX1, percent)</16393697255114055607>
+    <1290888660468069306>(L:SNOW_VISIBILITY)</1290888660468069306>
+    <15476619070729609933>(A:REGULAR DIRT PCT, Percent over 100)</15476619070729609933>
+    <215092104400134106>(A:RUDDER PEDAL POSITION, percent) p0 1 * - (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Set)</215092104400134106>
+    <17178625391450151930>(A:RUDDER PEDAL POSITION, percent) p0 1 * + (&gt;B:UNKNOWN_EXT_TAIL_RUDDER_Set)</17178625391450151930>
+  </Strings>
+</ModelBehaviors>

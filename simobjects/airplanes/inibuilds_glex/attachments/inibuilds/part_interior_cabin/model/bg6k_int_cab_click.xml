@@ -1,0 +1,9 @@
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="BG6k_INT_Cab_CLICK.gltf"/>
+		<LOD minSize="0" ModelFile="BG6k_INT_Cab_CLICK.gltf"/>
+	</LODS>
+	<Behaviors Compiled="True" Version="2" Revision="1">
+		<IncludeBase RelativeFile="BG6k_INT_Cab_CLICK.behavior.xml"/>
+	</Behaviors>
+</ModelInfo>

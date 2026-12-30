@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="1" Revision="2">
+  <Components Count="9">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CABIN_DOORS" OwnerID="0">
+      <Components Count="6"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_PAX_DOOR_POSE" UpdateFrequencyPreset="GLEX_PaxDoor_FullRate" OwnerID="1">
+      <Components Count="1"/>
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_DOORPAX_CLICK_1" Node="CAB_DOORPAX_CLICK_1" UpdateFrequencyPreset="GLEX_PaxDoor_FullRate" OwnerID="2">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <CAB_DOORPAX_CLICK_1/>
+      </PartIDs>
+    </Component>
+    <Component ID="CAB_PAX_HANDLE_POSE" UpdateFrequencyPreset="GLEX_PaxDoor_FullRate" OwnerID="1">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_DOORCARGO_CLICK_1" Node="CAB_DOORCARGO_CLICK_1" OwnerID="1">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <CAB_DOORCARGO_CLICK_1/>
+      </PartIDs>
+    </Component>
+    <Component ID="SKEL_CARGO_RUG_OUTSIDE" Node="SKEL_CARGO_RUG_OUTSIDE" OwnerID="1">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_CARGO_RUG_INSIDE" Node="SKEL_CARGO_RUG_INSIDE" OwnerID="1">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CAB_DOOREMEREXIT_CLICK_1" Node="CAB_DOOREMEREXIT_CLICK_1" OwnerID="1">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <CAB_DOOREMEREXIT_CLICK_1/>
+      </PartIDs>
+    </Component>
+  </Components>
+  <Mouserects Count="3">
+    <MouseRect OwnerID="3" Lock="False" HighlightNodeId="CAB_DOORPAX_CLICK_1" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="11067152729887434234"/>
+          <IMDrag StringID="11956962289357796524"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="13781079498005081965"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_CAB_PAX_DOOR</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="5" Lock="False" HighlightNodeId="CAB_DOORCARGO_CLICK_1" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="14611513421610639074"/>
+          <IMDrag StringID="18188770730778523203"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="13717114310386323809"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_CAB_CARGO_DOOR</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="8" Lock="False" HighlightNodeId="CAB_DOOREMEREXIT_CLICK_1" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="1992794085365181740"/>
+          <IMDrag StringID="11695465981895512041"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="13994840944925638528"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_CAB_EMER_EXIT</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="4">
+    <Animation OwnerID="2" Name="CAB_DOORPAX_CLICK_1" Guid="{4711EE80-392B-00FB-0037-EF6F005C447E}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="7877850855684676913"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="4" Name="CAB_DOORPAX_HANDLE" Guid="{BD029A00-C200-9CFD-00E3-2ADE802B7933}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="11229704268364474945"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="1" Name="CAB_DOORCARGO_CLICK_1" Guid="{A3C89E00-2180-4F9F-00FF-937BA050370A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="3847294350521089290"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="1" Name="CAB_DOOREMEREXIT_CLICK_1" Guid="{0B529D90-0A00-3E99-00C0-096FE0E2A113}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="17088935087366402718"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="2">
+    <Visibility OwnerID="6">
+      <Parameter>
+        <Code StringID="2898920502047072643"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="7">
+      <Parameter>
+        <Code StringID="8376223146645481639"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <InputEvents>
+    <Instances Count="3">
+      <InputEvent OwnerID="3" ID="COMMON_CAB_PAX_DOOR">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue StringID="307610187368947107"/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="1748652828876908821"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="5" ID="COMMON_CAB_CARGO_DOOR">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue StringID="15394374710833226981"/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="11058999168517200698"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="8" ID="COMMON_CAB_EMER_EXIT">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue StringID="17251261525713044315"/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="12937398484620962713"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="22">
+    <3847294350521089290>(A:INTERACTIVE POINT OPEN:5, Percent)</3847294350521089290>
+    <1748652828876908821>p0 if{ (A:INTERACTIVE POINT GOAL:0, Percent) ! 100 * (&gt;A:INTERACTIVE POINT GOAL:0, Percent) }</1748652828876908821>
+    <1992794085365181740>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_EMER_EXIT_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Dec) g1 } :1</1992794085365181740>
+    <10992749366997106479>p0</10992749366997106479>
+    <7877850855684676913>(A:SIM ON GROUND, Bool) if{ (L:INI_PAX_DOOR_POSE_COORD_VERSION, Number) 3 == if{ (L:INI_PAX_DOOR_SNAPSHOT_VALID, Bool) (L:INI_PAX_DOOR_POSE_PUBLISH_TIME, seconds) (E:SIMULATION TIME, seconds) == and if{ (L:INI_PAX_DOOR_PREVIOUS_MAIN_CURSOR, Number) } els{ (L:INI_PAX_DOOR_MAIN_CURSOR, Number) } } els{ (A:INTERACTIVE POINT OPEN:0, Percent) } } els{ 0 }</7877850855684676913>
+    <11058999168517200698>p0 if{ (A:INTERACTIVE POINT GOAL:5, Percent) ! 100 * (&gt;A:INTERACTIVE POINT GOAL:5, Percent) }</11058999168517200698>
+    <11229704268364474945>(A:SIM ON GROUND, Bool) if{ (L:INI_PAX_DOOR_POSE_COORD_VERSION, Number) 3 == if{ (L:INI_PAX_DOOR_SNAPSHOT_VALID, Bool) (L:INI_PAX_DOOR_POSE_PUBLISH_TIME, seconds) (E:SIMULATION TIME, seconds) == and if{ (L:INI_PAX_DOOR_PREVIOUS_HANDLE_CURSOR, Number) } els{ (L:INI_PAX_DOOR_HANDLE_CURSOR, Number) } } els{ (A:INTERACTIVE POINT OPEN:0, Percent) } } els{ 0 }</11229704268364474945>
+    <18188770730778523203>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_CARGO_DOOR_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Dec) g0 } :0</18188770730778523203>
+    <17251261525713044315>(A:INTERACTIVE POINT OPEN:4, Percent) sp0 l0 99 &gt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.OPEN) quit } l0 1 &lt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.CLOSED) quit } l0 '%.0f%%' (F:Format)</17251261525713044315>
+    <13717114310386323809>'BAGGAGE DOOR'</13717114310386323809>
+    <13781079498005081965>'PASSENGER DOOR'</13781079498005081965>
+    <13994840944925638528>'EMERGENCY EXIT'</13994840944925638528>
+    <2898920502047072643>(A:INTERACTIVE POINT OPEN:5, percent) 99 &gt;=</2898920502047072643>
+    <12937398484620962713>p0 if{ (A:INTERACTIVE POINT GOAL:4, Percent) ! 100 * (&gt;A:INTERACTIVE POINT GOAL:4, Percent) }</12937398484620962713>
+    <17088935087366402718>(A:INTERACTIVE POINT OPEN:4, Percent)</17088935087366402718>
+    <307610187368947107>(A:INTERACTIVE POINT OPEN:0, Percent) sp0 l0 99 &gt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.OPEN) quit } l0 1 &lt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.CLOSED) quit } l0 '%.0f%%' (F:Format)</307610187368947107>
+    <8376223146645481639>(A:INTERACTIVE POINT OPEN:5, percent) 99 &lt;</8376223146645481639>
+    <11956962289357796524>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_PAX_DOOR_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Dec) g0 } :0</11956962289357796524>
+    <14611513421610639074>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_CARGO_DOOR_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_CARGO_DOOR_Dec) g1 } :1</14611513421610639074>
+    <15394374710833226981>(A:INTERACTIVE POINT OPEN:5, Percent) sp0 l0 99 &gt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.OPEN) quit } l0 1 &lt; if{ (R:1:GLOBAL.TOOLTIPS.STATE.CLOSED) quit } l0 '%.0f%%' (F:Format)</15394374710833226981>
+    <11695465981895512041>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_EMER_EXIT_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_EMER_EXIT_Dec) g0 } :0</11695465981895512041>
+    <11067152729887434234>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_CAB_PAX_DOOR_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_CAB_PAX_DOOR_Dec) g1 } :1</11067152729887434234>
+  </Strings>
+</ModelBehaviors>

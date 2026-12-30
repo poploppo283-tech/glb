@@ -1,0 +1,10 @@
+<ModelInfo>
+	<LODS>
+		<LOD minSize="2" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_Seating_LOD00.gltf"/>
+		<LOD minSize="1" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_Seating_LOD01.gltf"/>
+		<LOD minSize="0" ModelFile="../../Part_Interior_Cabin/model/BG6k_INT_Seating_LOD02.gltf"/>
+	</LODS>
+	<Behaviors Compiled="True" Version="2" Revision="1">
+		<IncludeBase RelativeFile="BG6k_INT_Seating.behavior.xml"/>
+	</Behaviors>
+</ModelInfo>

@@ -1,0 +1,64 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_WING_L">
+		<Action Name="UNKNOWN_EXT_WING_L_AILERON_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_WING_L_AILERON_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_WING_L_AILERON_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="UNKNOWN_EXT_WING_L_AILERON_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_WING_L_AILERON_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_WING_L_AILERON_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="UNKNOWN_EXT_WING_L_AILERON_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>AXIS</Type>
+			<TT_Name>TT:INPUT.UNKNOWN_EXT_WING_L_AILERON_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_UNKNOWN_EXT_WING_L_AILERON_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WING_L_FUEL_CAP_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WING_L_FUEL_CAP_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WING_L_FUEL_CAP_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WING_L_FUEL_CAP_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WING_L_FUEL_CAP_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WING_L_FUEL_CAP_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_WING_L_FUEL_CAP_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_WING_L_FUEL_CAP_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_WING_L_FUEL_CAP_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

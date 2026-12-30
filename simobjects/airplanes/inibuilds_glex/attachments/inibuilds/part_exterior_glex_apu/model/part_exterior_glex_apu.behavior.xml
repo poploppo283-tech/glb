@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="24">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="3"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_DOORS_APU" OwnerID="0">
+      <Components Count="9"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_L" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_L_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_L_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_L_LATCH_3" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_L_LATCH_4" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_R" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_R_LATCH_1" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_R_LATCH_2" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DOOR_APU_R_LATCH_3" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_BAYS_APU" OwnerID="0">
+      <Components Count="11"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="BAY_APU_OPEN" OwnerID="12">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_APU_INT_BAY_VIS" Node="EXT_APU_INT" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_APU_INT_A_BAY_VIS" Node="DECALS_PANEL_APU_INT_A" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_PANEL_APU_INT_N_BAY_VIS" Node="DECALS_PANEL_APU_INT_N" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_APU_DOOR_L_INT_BAY_VIS" Node="EXT_APU_DOOR_L_INT" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_APU_DOOR_L_INT_BAY_VIS" Node="DECALS_RIVET_APU_DOOR_L_INT" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_APU_DOOR_R_INT_BAY_VIS" Node="EXT_APU_DOOR_R_INT" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="DECALS_RIVET_APU_DOOR_R_INT_BAY_VIS" Node="DECALS_RIVET_APU_DOOR_R_INT" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_APU_03_BAY_VIS" Node="SKEL_EXT_APU_03" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_APU_05_BAY_VIS" Node="SKEL_EXT_APU_05" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="SKEL_EXT_APU_25_BAY_VIS" Node="SKEL_EXT_APU_25" OwnerID="12">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Animations Count="9">
+    <Animation OwnerID="3" Name="DOOR_APU_L" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="14863990721397954157"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="4" Name="DOOR_APU_L_LATCH_1" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="14863990721397954157"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="DOOR_APU_L_LATCH_2" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="14863990721397954157"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="6" Name="DOOR_APU_L_LATCH_3" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="14863990721397954157"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="7" Name="DOOR_APU_L_LATCH_4" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="14863990721397954157"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="8" Name="DOOR_APU_R" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="80">
+        <Code StringID="6779905428711880187"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="9" Name="DOOR_APU_R_LATCH_1" Guid="{3431DB00-E600-5CE9-0099-5E6650BD3001}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="6779905428711880187"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="10" Name="DOOR_APU_R_LATCH_2" Guid="{196388E0-3D00-3AC8-00D0-0B2B80E09578}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="6779905428711880187"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="11" Name="DOOR_APU_R_LATCH_3" Guid="{2A3E9A80-7400-8147-008A-4A9800358482}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="240">
+        <Code StringID="6779905428711880187"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="10">
+    <Visibility OwnerID="14">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="15">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="16">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="19">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="20">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="21">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="22">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="23">
+      <Parameter>
+        <Code StringID="79962614485445537"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="1">
+    <Update OwnerID="13" StringID="6692111769395212892" Frequency="30.000000"/>
+  </UpdateCodes>
+  <Strings Count="4">
+    <6692111769395212892>(L:1:Anim_EXT_APU_L_Position) 0 &gt; (L:1:Anim_EXT_APU_R_Position) 0 &gt; or if{ (E:SIMULATION TIME, seconds) 3 + (&gt;L:INI_BAY_APU_UNTIL, seconds) }</6692111769395212892>
+    <14863990721397954157>(L:1:Anim_EXT_APU_L_Position) 100 * 0 max 100 min</14863990721397954157>
+    <79962614485445537>(E:SIMULATION TIME, seconds) (L:INI_BAY_APU_UNTIL, seconds) &lt;</79962614485445537>
+    <6779905428711880187>(L:1:Anim_EXT_APU_R_Position) 100 * 0 max 100 min</6779905428711880187>
+  </Strings>
+</ModelBehaviors>

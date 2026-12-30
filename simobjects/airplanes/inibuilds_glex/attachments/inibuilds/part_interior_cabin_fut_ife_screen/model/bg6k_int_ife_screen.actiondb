@@ -1,0 +1,424 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\Part_Interior_Cabin_fut_IFE_Screen">
+		<Action Name="COMMON_CAB_INT_DOOR_A_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_A_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_A_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_A_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_A_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_A_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_A_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_A_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_A_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_B_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_B_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_B_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_B_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_B_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_B_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_B_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_B_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_B_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_C_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_C_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_C_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_C_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_C_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_C_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_DOOR_C_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_DOOR_C_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_DOOR_C_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_2_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_2_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_2_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_2_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_2_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_2_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_INT_SLIDINGDOOR_2_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_INT_SLIDINGDOOR_2_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_INT_SLIDINGDOOR_2_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_PAX_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_PAX_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_PAX_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_PAX_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_PAX_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_PAX_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_PAX_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_PAX_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_PAX_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_COCKPIT_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_COCKPIT_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_COCKPIT_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_COCKPIT_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_COCKPIT_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_COCKPIT_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_CURTAIN_COCKPIT_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_CURTAIN_COCKPIT_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_CURTAIN_COCKPIT_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_MONITOR_1_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_MONITOR_1_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_MONITOR_1_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_MONITOR_1_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_MONITOR_1_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_MONITOR_1_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_MONITOR_1_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_MONITOR_1_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_MONITOR_1_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_C_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_C_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_C_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_C_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_C_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_C_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TABLE_C_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TABLE_C_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TABLE_C_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_AIRSTAIR_DOOR_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_AIRSTAIR_DOOR_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_AIRSTAIR_DOOR_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_AIRSTAIR_DOOR_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_AIRSTAIR_DOOR_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_AIRSTAIR_DOOR_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_AIRSTAIR_DOOR_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_AIRSTAIR_DOOR_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_AIRSTAIR_DOOR_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_BOARD_LIGHTS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_BOARD_LIGHTS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_BOARD_LIGHTS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_BOARD_LIGHTS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_BOARD_LIGHTS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_BOARD_LIGHTS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_BOARD_LIGHTS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_BOARD_LIGHTS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_BOARD_LIGHTS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_DOME_LIGHTS_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_DOME_LIGHTS_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_DOME_LIGHTS_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_DOME_LIGHTS_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_DOME_LIGHTS_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_DOME_LIGHTS_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_ENTRY_DOME_LIGHTS_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_ENTRY_DOME_LIGHTS_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_ENTRY_DOME_LIGHTS_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_1_FLUSH_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_1_FLUSH_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_1_FLUSH_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_1_FLUSH_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_1_FLUSH_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_1_FLUSH_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_1_FLUSH_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_1_FLUSH_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_1_FLUSH_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_2_FLUSH_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_2_FLUSH_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_2_FLUSH_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_2_FLUSH_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_2_FLUSH_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_2_FLUSH_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_CAB_TOILET_2_FLUSH_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_CAB_TOILET_2_FLUSH_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_CAB_TOILET_2_FLUSH_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

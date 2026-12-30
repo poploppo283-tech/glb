@@ -1,0 +1,64 @@
+<ActionDefinition>
+	<Actions Source="SimObjects\Airplanes\inibuilds_glex\attachments\inibuilds\PART_EXTERIOR_GLEX_ENGINE_01">
+		<Action Name="COMMON_EXT_ENG_1_COWL_UPPER_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_UPPER_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_UPPER_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENG_1_COWL_UPPER_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_UPPER_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_UPPER_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENG_1_COWL_UPPER_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_UPPER_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_UPPER_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENG_1_COWL_LOWER_INC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_LOWER_INC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_LOWER_INC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_INCREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENG_1_COWL_LOWER_DEC">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_LOWER_DEC</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_LOWER_DEC_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_DECREASE</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+		<Action Name="COMMON_EXT_ENG_1_COWL_LOWER_SET">
+			<Context>INPUT_EVENTS</Context>
+			<Type>DIGITAL</Type>
+			<TT_Name>TT:INPUT.COMMON_EXT_ENG_1_COWL_LOWER_SET</TT_Name>
+			<TT_Description>TT:INPUT.KEY_COMMON_EXT_ENG_1_COWL_LOWER_SET_DESC</TT_Description>
+			<TT_Function>TT:INPUT.FUNCTION_SET</TT_Function>
+			<TT_Category_Main/>
+			<TT_Category_Sub/>
+			<TT_Tag/>
+		</Action>
+	</Actions>
+</ActionDefinition>

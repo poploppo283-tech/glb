@@ -1,0 +1,70 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_HYDRAULICS">
+		<Component ID="HYDRAULIC_VALVES">
+			<Component ID="WearTearBridge" Node="WearTearBridge">
+				<Update Frequency="1">
+
+					1 (A:1:WEAR AND TEAR LEVEL:24, percent) (&gt;L:WEAR_TEAR_HYDRAULIC_ACTUATOR_1, percent)
+					2 (A:1:WEAR AND TEAR LEVEL:24, percent) (&gt;L:WEAR_TEAR_HYDRAULIC_ACTUATOR_2, percent)
+					3 (A:1:WEAR AND TEAR LEVEL:24, percent) (&gt;L:WEAR_TEAR_HYDRAULIC_ACTUATOR_3, percent)
+					4 (A:1:WEAR AND TEAR LEVEL:24, percent) (&gt;L:WEAR_TEAR_HYDRAULIC_ACTUATOR_4, percent)
+					5 (A:1:WEAR AND TEAR LEVEL:24, percent) (&gt;L:WEAR_TEAR_HYDRAULIC_ACTUATOR_5, percent)
+
+				</Update>
+			</Component>
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>SWITCH_L_HYD_SOV</NODE_ID>
+				<COVERED>True</COVERED>
+				<COVER_NODE_ID>GUARD_L_HYD_SOV</COVER_NODE_ID>
+				<TT_STATE_0>GLOBAL.TOOLTIPS.STATE.OPEN</TT_STATE_0>
+				<TT_STATE_1>GLOBAL.TOOLTIPS.STATE.CLOSED</TT_STATE_1>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_L_HYD_SOV, bool)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>fe_slat_lock_small_cover_button_down</WWISE_EVENT_1>
+				<WWISE_EVENT_2>fe_slat_lock_small_cover_button_up</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>SWITCH_R_HYD_SOV</NODE_ID>
+				<COVERED>True</COVERED>
+				<COVER_NODE_ID>GUARD_R_HYD_SOV</COVER_NODE_ID>
+				<TT_STATE_0>GLOBAL.TOOLTIPS.STATE.OPEN</TT_STATE_0>
+				<TT_STATE_1>GLOBAL.TOOLTIPS.STATE.CLOSED</TT_STATE_1>
+				<SEQ1_EMISSIVE_CODE>(L:SWITCH_R_HYD_SOV, bool)</SEQ1_EMISSIVE_CODE>
+				<WWISE_EVENT_1>fe_slat_lock_small_cover_button_down</WWISE_EVENT_1>
+				<WWISE_EVENT_2>fe_slat_lock_small_cover_button_up</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="HYDRAULIC_PUMPS_SWITCHES">
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>TOGGLE_HYDRAULIC_1B</NODE_ID>
+				<NUM_STATES>3</NUM_STATES>
+				<WWISE_EVENT>hydraulic_small_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>TOGGLE_HYDRAULIC_3A</NODE_ID>
+				<WWISE_EVENT_1>hydraulic_small_switch</WWISE_EVENT_1>
+				<WWISE_EVENT_2>hydraulic_small_switch</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>TOGGLE_HYDRAULIC_3B</NODE_ID>
+				<NUM_STATES>3</NUM_STATES>
+				<WWISE_EVENT>hydraulic_small_switch</WWISE_EVENT>
+			</UseTemplate>
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>TOGGLE_HYDRAULIC_2B</NODE_ID>
+				<NUM_STATES>3</NUM_STATES>
+				<WWISE_EVENT>hydraulic_small_switch</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

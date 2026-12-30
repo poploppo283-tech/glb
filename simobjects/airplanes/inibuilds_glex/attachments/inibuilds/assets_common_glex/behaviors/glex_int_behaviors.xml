@@ -1,0 +1,92 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\Generic.xml"/>
+	<Include ModelBehaviorFile="Asobo\Common\Aircraft.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Common\Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\Generic\Complex\Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\GlassCockpit.xml"/>
+	<Include ModelBehaviorFile="Asobo\Common\Pressurization.xml"/>
+	<Include ModelBehaviorFile="Asobo\Common\Passenger.xml"/>
+	<Include RelativeFile="Interior/Templates/INTERIOR_TEMPLATES.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_ELEC_PANEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_APU_PANEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_ENGINE_PANEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_PNEUMATICS.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_HYDRAULICS.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_MKP.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_EMS.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_RSP.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_ACP.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_CTP.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_FIRE.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_FUEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_HANDLING.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_AP_PANEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_LIGHTING.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_MISC.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_OXYGEN.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_HUD.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_CB_PANEL.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_SEATS.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_EFB.xml"/>
+	<Include RelativeFile="Interior/Components/G6000_OIL_REPLENISHMENT.xml"/>
+	<Template Name="GLEX_Interior_Template">
+		<Component ID="SYSTEMS">
+			<UseTemplate Name="G6000_SHARED_LIGHT_VALUES"/>
+			<UseTemplate Name="G6000_ELEC_PANEL"/>
+			<UseTemplate Name="G6000_APU_PANEL"/>
+			<UseTemplate Name="G6000_ENGINE_PANEL"/>
+			<UseTemplate Name="G6000_PNEUMATICS"/>
+			<UseTemplate Name="G6000_HYDRAULICS"/>
+			<UseTemplate Name="G6000_MKP">
+				<ID>1</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_MKP">
+				<ID>2</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CCP">
+				<ID>1</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_CCP">
+				<ID>2</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_EMS">
+				<ID>1</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_EMS">
+				<ID>2</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_RSP"/>
+			<UseTemplate Name="G6000_ACP"/>
+			<UseTemplate Name="G6000_CTP"/>
+			<UseTemplate Name="G6000_FIRE"/>
+			<UseTemplate Name="G6000_FUEL"/>
+			<UseTemplate Name="G6000_HANDLING"/>
+			<UseTemplate Name="G6000_AP_PANEL"/>
+			<UseTemplate Name="G6000_LIGHTING"/>
+			<UseTemplate Name="G6000_MISC"/>
+			<UseTemplate Name="G6000_OXYGEN"/>
+			<UseTemplate Name="G6000_HUD"/>
+			<UseTemplate Name="G6000_CB_PANEL"/>
+			<UseTemplate Name="G6000_SEATS"/>
+			<UseTemplate Name="G6000_EFB"/>
+			<UseTemplate Name="G6000_OIL_REPLENISHMENT"/>
+		</Component>
+		<Component ID="OVERHEAD">
+			<Component ID="ELECTRICAL">
+				<UseTemplate Name="ASOBO_ELECTRICAL_Switch_APU_Generator_Template">
+					<NODE_ID>SWITCH_OVH_APU_GEN</NODE_ID>
+				</UseTemplate>
+				<UseTemplate Name="ASOBO_ELECTRICAL_Battery_Template">
+					<IS_AIRLINER>True</IS_AIRLINER>
+					<ID>1</ID>
+					<INTERACTION_TYPE>Switch</INTERACTION_TYPE>
+					<NODE_ID>SWITCH_OVH_BATT</NODE_ID>
+				</UseTemplate>
+			</Component>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

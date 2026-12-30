@@ -1,0 +1,2101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--                        
+                                      
+██████  ▄▄▄▄ ▄▄ ▄▄  ▄▄▄    ▄██ ▄█▀▀█▄ 
+██▄▄   ██▀▀▀ ██▄██ ██▀██    ██  ▀▀▀██ 
+██▄▄▄▄ ▀████ ██ ██ ▀███▀    ██  ▄▄██▀
+
+2026 Echo 19 Audio Production, LLC - All Rights Reserved.
+www.echo19audio.com
+
+-->
+
+
+<SoundInfo Version="0.98">
+	<WwisePackages>
+		<MainPackage Name="ini_global"/>
+		<SharedPackage Name="Asobo_Preflight"/>
+	</WwisePackages>
+
+  <AcousticParameters>
+	<Parameter Name="ReverberationPreset" ShareSetInside="rev_inside_tbm930" />
+    <Parameter Name="Insulation_ExitClosed" Value="-20"/>
+    <Parameter Name="Insulation_ExitOpen" Value="-6"/>
+  </AcousticParameters>
+
+
+	<GroundSounds>
+
+    <Sound WwiseEvent="CENTER_TOUCHDOWN" FadeOutType="2" FadeOutTime="0.5" WwiseData="true" >
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+	</Sound>
+
+	<Sound WwiseEvent="LEFT_TOUCHDOWN" FadeOutType="2" FadeOutTime="0.5" WwiseData="true" >
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="1" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+	</Sound>
+
+    <Sound WwiseEvent="RIGHT_TOUCHDOWN" FadeOutType="2" FadeOutTime="0.5" WwiseData="true" >
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="2" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+	</Sound>
+
+    <Sound WwiseEvent="RIGHT_WING_SCRAPE" ContinuousStopDelay="0.25" FadeOutType="2" FadeOutTime="0.25"  WwiseData="true" NodeName="WING_RIGHT_AILERON"/>
+    <Sound WwiseEvent="LEFT_WING_SCRAPE" ContinuousStopDelay="0.25" FadeOutType="2" FadeOutTime="0.25"  WwiseData="true" NodeName="WING_LEFT_AILERON" />
+    <Sound WwiseEvent="FUSELAGE_SCRAPE" ContinuousStopDelay="0.5" FadeOutType="1" FadeOutTime="0.1" WwiseData="true" />
+
+  	</GroundSounds>
+
+	<AlwaysPlaySounds>
+
+    <Sound WwiseData="true" WwiseEvent="YOKE_MOVEMENT" NodeName="YOKE_BASE_1" ViewPoint="Inside" >
+     <WwiseRTPC SimVar="YOKE X POSITION" Units="PERCENT" Index="0" Derived="true" RTPCName="SIMVAR_YOKE_X_POSITION_DERIVED"/>
+	 <WwiseRTPC SimVar="YOKE Y POSITION" Units="PERCENT" Index="0" Derived="true" RTPCName="SIMVAR_YOKE_Y_POSITION_DERIVED"/>
+	 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	
+	 <Sound WwiseData="true" WwiseEvent="pedal_movement" NodeName="SWITCH_TAWS_TERRAIN" ViewPoint="Inside" ContinuousStopDelay="1" >
+		<WwiseRTPC SimVar="RUDDER PEDAL POSITION" Units="PERCENT" Index="0" Derived="true" RTPCName="SIMVAR_RUDDER_PEDAL_POSITION_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+    <Sound WwiseData="true" WwiseEvent="rattle_kinematic">
+      <WwiseRTPC SimVar="ROTATION VELOCITY BODY X" Units="PERCENT" Index="0" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X"/>
+      <WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="PERCENT" Index="0" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_Y"/>
+      <WwiseRTPC SimVar="ROTATION VELOCITY BODY Z" Units="PERCENT" Index="0" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_Z"/>
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="spoiler_movement" LocalVar="WING_L_SPOILER_3" >
+		 <WwiseRTPC LocalVar="WING_L_SPOILER_3" RTPCAttackTime="0.4" RTPCReleaseTime="0.4" Derived="true" RTPCName="WING_SPOILER_DERIVED" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_movement" LocalVar="WING_L_SPOILER_5" >
+		 <WwiseRTPC LocalVar="WING_L_SPOILER_5" RTPCAttackTime="0.4" RTPCReleaseTime="0.4" Derived="true" RTPCName="WING_SPOILER_DERIVED" />
+	</Sound>
+
+	</AlwaysPlaySounds>
+
+
+<EngineSoundPresets>
+
+	<Sound WwiseEvent="Shutdown" WwiseData="True" EngineIndex="1" >
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="EXIT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	</Sound>
+
+	<Sound WwiseEvent="Shutdown" WwiseData="True" EngineIndex="2" >
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="EXIT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	</Sound>
+
+	<Sound WwiseEvent="CombustionStart" ConeHeading="0" WwiseData="true" EngineIndex="1"  >   
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION SOUND PERCENT" Units="PERCENT OVER 100" RTPCReleaseTime="0.5" Index="1" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION_SOUND_PERCENT" />
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+	<Sound WwiseEvent="CombustionStart" ConeHeading="0" WwiseData="true" EngineIndex="2" >   
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION SOUND PERCENT" Units="PERCENT OVER 100" RTPCReleaseTime="0.5" Index="2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION_SOUND_PERCENT" />
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+	<Sound WwiseEvent="CombustionStart" CustomSuffix="rear" ConeHeading="180" WwiseData="true" EngineIndex="1"  >   
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION SOUND PERCENT" Units="PERCENT OVER 100" RTPCReleaseTime="0.5" Index="1" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION_SOUND_PERCENT" />
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+	<Sound WwiseEvent="CombustionStart" CustomSuffix="rear" ConeHeading="180" WwiseData="true" EngineIndex="2"  >   
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION SOUND PERCENT" Units="PERCENT OVER 100" RTPCReleaseTime="0.5" Index="2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION_SOUND_PERCENT" />
+		<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+
+
+</EngineSoundPresets>
+
+
+
+  <EngineSoundTransitions>
+      <!-- sound will play on Engines, when the engine goes from Start to Off (Failed Start) -->
+      <Sound WwiseEvent="eng_failed_start" WwiseData="true" StateFrom="Start" StateTo="Off" ConeHeading="0" EngineIndex="1" NodeName="SOUND_FX_G6_ENG_L_IN"/>
+      <Sound WwiseEvent="eng_failed_start" WwiseData="true" StateFrom="Start" StateTo="Off" ConeHeading="0" EngineIndex="2" NodeName="SOUND_FX_G6_ENG_R_IN"/>
+  	</EngineSoundTransitions>
+
+<!--
+
+   _____ _       __      __
+  / ____(_)      \ \    / /
+ | (___  _ _ __ __\ \  / __ _ _ __ ___
+  \___ \| | '_ ` _ \ \/ / _` | '__/ __|
+  ____) | | | | | | \  | (_| | |  \__ \
+ |_____/|_|_| |_| |_|\/ \__,_|_|  |___/
+
+
+-->
+
+
+<SimVarSounds>
+
+	<Sound WwiseEvent="eng1_starter" WwiseData="true" FadeOutType="2" FadeOutTime="3" LocalVar="STARTER_RUNNING_1" Units="BOOL" ConeHeading="0" Index="0" NodeName="SOUND_FX_G6_ENG_L_IN" >
+		<Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="0" RTPCName="INI_VOL_INTERIOR_ENGINES" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	  <WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N2" />
+	</Sound>
+
+    <Sound WwiseEvent="eng2_starter" WwiseData="true" FadeOutType="2" FadeOutTime="3" LocalVar="STARTER_RUNNING_2" Units="BOOL" ConeHeading="0" Index="0" NodeName="SOUND_FX_G6_ENG_R_IN" >
+		<Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="0" RTPCName="INI_VOL_INTERIOR_ENGINES" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	  <WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N2" />
+	</Sound>
+
+	<!-- ~~~ ENGINE 1 ~~~ -->
+	<Sound WwiseEvent="eng1front" WwiseData="true" ConeHeading="0" SimVar="TURB ENG N2"  Units="percent" Index="1" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_L_IN" >
+			<Range LowerBound="1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N2" />
+		<WwiseRTPC SimVar="PLANE ALT ABOVE GROUND" Units="feet" Index="1" RTPCName="SIMVAR_PLANE_ALT_ABOVE_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION" />
+		<WwiseRTPC SimVar="GENERAL ENG STARTER ACTIVE" Units="Bool" Index="1" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_STARTER" />
+		<WwiseRTPC SimVar="GENERAL ENG RPM" Units="RPM" Index="1" WwiseData="true" RTPCName="SIMVAR_GENERAL_ENG_RPM" />
+		<WwiseRTPC SimVar="TURB ENG REVERSE NOZZLE PERCENT" Units="percent" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="1" RTPCName="SIMVAR_TURB_ENG_REVERSE_NOZZLE_PERCENT" />
+		<WwiseRTPC LocalVar="INI_BLEED_PSI_L" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="BLEED_AIR_PSI" />
+		<WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+		<WwiseRTPC SimVar="DRONE CAMERA FOLLOW" Units="BOOL" Index="0" RTPCName="DRONE_CAMERA_IS_FOLLLOW" />
+		<WwiseRTPC SimVar="CAMERA STATE" Units="ENUM" Index="0" RTPCName="CAMERA_STATE" /> <!-- 3 = external, 4 = drone. Flyby effects only in drone / showcase mode-->
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	</Sound>
+
+	<Sound WwiseEvent="eng1_blade_rattle" WwiseData="true" ConeHeading="0" SimVar="TURB ENG N1"  Units="percent" Index="1" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_L_IN" >
+			<Range LowerBound="0.01" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+
+	<Sound WwiseEvent="eng1rear" ConeHeading="180" WwiseData="true" SimVar="TURB ENG N2"  Units="percent" Index="1" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_L_EX" >
+			<Range LowerBound="1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N2" />
+		<WwiseRTPC SimVar="DRONE CAMERA FOLLOW" Units="BOOL" Index="0" RTPCName="DRONE_CAMERA_IS_FOLLLOW" />
+		<WwiseRTPC SimVar="PLANE ALT ABOVE GROUND" Units="feet" Index="1" RTPCName="SIMVAR_PLANE_ALT_ABOVE_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION" />
+		<WwiseRTPC SimVar="GENERAL ENG STARTER ACTIVE" Units="Bool" Index="1" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_STARTER" />
+		<WwiseRTPC SimVar="GENERAL ENG RPM" Units="RPM" Index="1" WwiseData="true" RTPCName="SIMVAR_GENERAL_ENG_RPM" />
+		<WwiseRTPC SimVar="CAMERA STATE" Units="ENUM" Index="0" RTPCName="CAMERA_STATE" /> <!-- 3 = external, 4 = drone. Flyby effects only in drone / showcase mode-->
+		<WwiseRTPC SimVar="TURB ENG REVERSE NOZZLE PERCENT" Units="percent" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="1" RTPCName="SIMVAR_TURB_ENG_REVERSE_NOZZLE_PERCENT" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- ~~~ ENGINE 2 ~~~ -->
+	<Sound WwiseEvent="eng2front" WwiseData="true" ConeHeading="0" SimVar="TURB ENG N2"  Units="percent" Index="2" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_R_IN">
+			<Range LowerBound="1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N2" />
+		<WwiseRTPC SimVar="PLANE ALT ABOVE GROUND" Units="feet" Index="1" RTPCName="SIMVAR_PLANE_ALT_ABOVE_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="2" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION" />
+		<WwiseRTPC SimVar="GENERAL ENG STARTER ACTIVE" Units="Bool" Index="2" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_STARTER" />
+		<WwiseRTPC SimVar="GENERAL ENG RPM" Units="RPM" Index="2" WwiseData="true" RTPCName="SIMVAR_GENERAL_ENG_RPM" />
+		<WwiseRTPC LocalVar="INI_BLEED_PSI_R" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="BLEED_AIR_PSI" />
+		<WwiseRTPC SimVar="TURB ENG REVERSE NOZZLE PERCENT" Units="percent" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="2" RTPCName="SIMVAR_TURB_ENG_REVERSE_NOZZLE_PERCENT" />
+		<WwiseRTPC SimVar="DRONE CAMERA FOLLOW" Units="BOOL" Index="0" RTPCName="DRONE_CAMERA_IS_FOLLLOW" />
+		<WwiseRTPC SimVar="CAMERA STATE" Units="ENUM" Index="0" RTPCName="CAMERA_STATE" /> <!-- 3 = external, 4 = drone. Flyby effects only in drone / showcase mode-->
+		<WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	</Sound>
+
+	<Sound WwiseEvent="eng2_blade_rattle" WwiseData="true" ConeHeading="0" SimVar="TURB ENG N1"  Units="percent" Index="2" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_R_IN" >
+			<Range LowerBound="0.01" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+	</Sound>
+
+	<Sound WwiseEvent="eng2rear" ConeHeading="180" WwiseData="true"  SimVar="TURB ENG N2"  Units="percent" Index="2" CancelConeHeadingWhenInside="false" NodeName="SOUND_FX_G6_ENG_R_EX" >
+			<Range LowerBound="1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N2" Units="percent" Index="2" RTPCName="SIMVAR_TURB_ENG_N2" />
+		<WwiseRTPC SimVar="PLANE ALT ABOVE GROUND" Units="feet" Index="1" RTPCName="SIMVAR_PLANE_ALT_ABOVE_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="2" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+		<WwiseRTPC SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_COMBUSTION" />
+		<WwiseRTPC SimVar="GENERAL ENG STARTER ACTIVE" Units="Bool" Index="2" RTPCAttackTime="0.2" RTPCReleaseTime="0.2" RTPCName="SIMVAR_GENERAL_ENG_STARTER" />
+		<WwiseRTPC SimVar="GENERAL ENG RPM" Units="RPM" Index="2" WwiseData="true" RTPCName="SIMVAR_GENERAL_ENG_RPM" />
+		<WwiseRTPC SimVar="TURB ENG REVERSE NOZZLE PERCENT" Units="percent" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" Index="2" RTPCName="SIMVAR_TURB_ENG_REVERSE_NOZZLE_PERCENT" />
+		<WwiseRTPC SimVar="DRONE CAMERA FOLLOW" Units="BOOL" Index="0" RTPCName="DRONE_CAMERA_IS_FOLLLOW" />
+		<WwiseRTPC SimVar="CAMERA STATE" Units="ENUM" Index="0" RTPCName="CAMERA_STATE" /> <!-- 3 = external, 4 = drone. Flyby effects only in drone / showcase mode-->
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- ~~~ Rain and Wind Ambiences ~~~ -->
+	<Sound WwiseData="true" WwiseEvent="rain_sound" SimVar="AMBIENT PRECIP RATE" Units="millimeters of water" Index="0">
+		<Range LowerBound="0.1" />
+		<WwiseRTPC SimVar="AMBIENT PRECIP RATE" Units="millimeters of water" Index="0" RTPCName="SIMVAR_AMBIENT_PRECIP_RATE" />
+		<WwiseRTPC SimVar="AMBIENT PRECIP STATE" Units="ENUM" Index="0" RTPCName="precip_selection" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<Sound WwiseEvent="wind_sound" SimVar="AIRSPEED TRUE" Units="KNOTS" Continuous="True" WwiseData="true">
+		<Range LowerBound="10" UpperBound="1500" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="1" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+		<WwiseRTPC SimVar="PLANE ALT ABOVE GROUND" Units="feet" Index="1" RTPCName="SIMVAR_PLANE_ALT_ABOVE_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_INDICATED" />
+		<WwiseRTPC SimVar="RELATIVE WIND VELOCITY BODY X" Units="feet" Index="1" RTPCName="WIND_VELOCITY_X" /> <!-- Yaw Rotational Wind-->
+		<WwiseRTPC SimVar="RELATIVE WIND VELOCITY BODY Y" Units="feet" Index="1" RTPCName="WIND_VELOCITY_Y" /> <!-- Pitch Axis Wind-->
+		<WwiseRTPC SimVar="INCIDENCE ALPHA" Units="DEGREE" Index="1" RTPCName="SIMVAR_INCIDENCE_ALPHA" /> <!-- Angle of Attack Wind -->
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+    <Sound WwiseEvent="airframe_strain" WwiseData="true" SimVar="G FORCE" Units="G FORCE" Index="0" FadeOutType="2" FadeOutTime="1" Continuous="true" >
+      <WwiseRTPC SimVar="G FORCE" Units="G FORCE" Index="0" RTPCName="SIMVAR_G_FORCE" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+	  <WwiseRTPC SimVar="INCIDENCE ALPHA" Units="DEGREE" Index="0" RTPCName="SIMVAR_INCIDENCE_ALPHA"/>
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<!-- GSE -->
+	
+	<Sound WwiseEvent="ASU_ON" WwiseData="true" BreakOnStop="false" SimVar="INTERACTIVE POINT OPEN" Units="BOOL" Index="9" NodeName="ASU_LOW" FadeOutType="2" FadeOutTime="0.5"><Range LowerBound="0.9" />
+	 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<Sound WwiseEvent="GPU_ON" WwiseData="true" BreakOnStop="false" LocalVar="INI_GSE_GPU_CONNECTED" Units="BOOL" Index="0" Continuous="true" NodeName="SKEL_GPU" FadeOutType="2" FadeOutTime="0.5">
+	<Range LowerBound="0.9" />
+	 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+	<Sound WwiseEvent="GPU_OFF" WwiseData="true" BreakOnStop="false" LocalVar="INI_GSE_GPU_CONNECTED" Units="BOOL" Index="0" Continuous="false" NodeName="SKEL_GPU" FadeOutType="2" FadeOutTime="0.5">
+	<Range UpperBound="0" />
+	 <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+
+	<Sound WwiseEvent="AIRCON_ON" WwiseData="true" BreakOnStop="false" SimVar="INTERACTIVE POINT OPEN" Units="BOOL" Index="12" NodeName="ACU_LOW"  FadeOutType="2" FadeOutTime="0.5"><Range LowerBound="0.9" />
+	<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+	<!-- ~~~ APU ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="apu_doors" LocalVar="APU_DOORS_OPENING" NodeName="SOUND_FX_G6_APU_EXHAUST" FadeOutType="1" FadeOutTime="0.5" Units="BOOL" Index="0" ConeHeading="180" Continuous="false">
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC SimVar="TURB ENG N1" Units="percent" Index="0" RTPCName="SIMVAR_TURB_ENG_N1" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="apu_doors" LocalVar="APU_DOORS_CLOSING" NodeName="SOUND_FX_G6_APU_EXHAUST" FadeOutType="1" FadeOutTime="0.5" Units="BOOL" Index="0" ConeHeading="180" Continuous="false">
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC SimVar="TURB ENG N1" Units="percent" Index="0" RTPCName="SIMVAR_TURB_ENG_N1" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="eng_apu_run" LocalVar="INI_APU_STATE" Units="ENUM" NodeName="SOUND_FX_G6_APU_EXHAUST" FadeOutType="1" FadeOutTime="2" Index="0" ConeHeading="180" Continuous="true">
+      <WwiseRTPC LocalVar="INI_APU_RPM_PCT" Units="PERCENT" Index="0" RTPCName="SIMVAR_PCT_RPM" />
+      <Range LowerBound="2" UpperBound="3.1" />
+		<Requires LocalVar="INI_APU_RPM_PCT" Units="PERCENT" Index="0">
+			<Range LowerBound="60" />
+		</Requires>
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC SimVar="TURB ENG N1" Units="percent" Index="0" RTPCName="SIMVAR_TURB_ENG_N1" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="eng_apu_start" NodeName="SOUND_FX_G6_APU_EXHAUST" Continuous="true" BreakOnStop="true" FadeOutTime="8" LocalVar="INI_APU_STATE" Units="ENUM" Index="0" ConeHeading="180">
+      <Range LowerBound="1" />
+		<Requires LocalVar="INI_APU_RPM_PCT" Units="PERCENT" Index="0">
+			<Range LowerBound="1"  />
+		</Requires>
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+	  <WwiseRTPC LocalVar="INI_APU_RPM_PCT" Units="PERCENT" Index="0" RTPCName="SIMVAR_APU_PCT_RPM" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="eng_apu_shutdown" NodeName="SOUND_FX_G6_APU_EXHAUST" BreakOnStop="true" LocalVar="INI_APU_STATE" Units="ENUM" Index="0" Continuous="False" ConeHeading="180" >
+		<Range LowerBound="4" />
+      <WwiseRTPC LocalVar="INI_APU_RPM_PCT" Units="PERCENT" Index="0" RTPCName="SIMVAR_APU_PCT_RPM_SLOW" RTPCAttackTime="1" RTPCReleaseTime="2" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENGINES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENGINES" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT" Index="0" RTPCName="SIMVAR_CANOPY_OPEN" />
+    </Sound>
+
+
+	<!-- ~~~ Flaps & Spoiler Wind Fx ~~~ -->
+
+
+    <Sound WwiseEvent="FLAPS_WIND" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="TRAILING EDGE FLAPS LEFT PERCENT" Units="PERCENT" Continuous="True">
+	<Range LowerBound="0.1" />
+      <WwiseRTPC SimVar="TRAILING EDGE FLAPS LEFT PERCENT" Units="PERCENT" Index="0" RTPCName="flaps_wind" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+    <Sound WwiseEvent="FLAPS_WIND" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="TRAILING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Continuous="True">
+	<Range LowerBound="0.1" />
+      <WwiseRTPC SimVar="TRAILING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Index="0" RTPCName="flaps_wind" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseEvent="SPOILERS_WIND" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="SPOILERS LEFT POSITION" Units="PERCENT" Continuous="True">
+	<Range LowerBound="0.1" />
+      <WwiseRTPC SimVar="SPOILERS LEFT POSITION" Units="PERCENT" Index="0" RTPCName="speedbrake" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseEvent="SPOILERS_WIND" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="SPOILERS RIGHT POSITION" Units="PERCENT" Continuous="True">
+	<Range LowerBound="0.1" />
+      <WwiseRTPC SimVar="SPOILERS RIGHT POSITION" Units="PERCENT" Index="0" RTPCName="speedbrake" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	
+    <Sound WwiseEvent="SLATS_WIND" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="LEADING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Continuous="True" NodeName="SOUND_FX_G6_CABIN">
+	<Range LowerBound="1" />
+      <WwiseRTPC SimVar="LEADING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Index="0" RTPCName="slats_wind" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" RTPCName="SIMVAR_AIRSPEED_TRUE" />
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+
+   <!-- ~~~ Foley ~~~ -->
+   
+	
+	<!-- Throttle 1 -->
+	<Sound WwiseEvent="lever_throttle_1" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1" NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5">
+         <WwiseRTPC SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1" Derived="true" RTPCName="SIMVAR_GENERAL_ENG_THROTTLE_LEVER_POSITION_DERIVED" RTPCAttackTime="0.1" />
+    </Sound>
+
+	<Sound WwiseEvent="lever_throttle_stop_1" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="100"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_1" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_1" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_1" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="1"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="-15"/>
+    </Sound>
+	
+	<Sound WwiseEvent="lever_throttle_rev_thrust_1_on" WwiseData="true" LocalVar="REV_THRUST_1" NodeName="REV_THRUST_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_rev_thrust_1_off" WwiseData="true" LocalVar="REV_THRUST_1" NodeName="REV_THRUST_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="0"/>
+    </Sound>
+	
+	<!-- Throttle 2 -->
+	<Sound WwiseEvent="lever_throttle_2" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2" NodeName="THROTTLE_ENG_2" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" >
+         <WwiseRTPC SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2" Derived="true" RTPCName="SIMVAR_GENERAL_ENG_THROTTLE_LEVER_POSITION_DERIVED" RTPCAttackTime="0.1" />
+    </Sound>
+	
+	<Sound WwiseEvent="lever_throttle_stop_2" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="100"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_2" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_2" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_stop_2" WwiseData="true" SimVar="GENERAL ENG THROTTLE LEVER POSITION" Units="PERCENT" Index="2"  NodeName="THROTTLE_ENG_1" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="-15"/>
+    </Sound>
+	
+	<Sound WwiseEvent="lever_throttle_rev_thrust_2_on" WwiseData="true" LocalVar="REV_THRUST_2" NodeName="REV_THRUST_2" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="lever_throttle_rev_thrust_2_off" WwiseData="true" LocalVar="REV_THRUST_2" NodeName="REV_THRUST_2" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <Range UpperBound="0"/>
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="speedbrake_lever_movement" SimVar="SPOILERS HANDLE POSITION" Index="0" Units="PERCENT OVER 100" ViewPoint="Inside" NodeName="LEVER_SPOILER" ContinuousStopDelay="1" Continuous="false" >
+		<WwiseRTPC SimVar="SPOILERS HANDLE POSITION" Index="0" Units="PERCENT OVER 100" Derived="true" RTPCName="SIMVAR_SPOILERS_HANDLE_POSITION_DERIVED" RTPCAttackTime="0.1" />
+	</Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="speedbrake_lever_stop" SimVar="SPOILERS HANDLE POSITION" Index="0" Units="PERCENT OVER 100" ViewPoint="Inside" NodeName="LEVER_SPOILER" ContinuousStopDelay="1" Continuous="false" >
+		<Range LowerBound="1" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="speedbrake_lever_stop" SimVar="SPOILERS HANDLE POSITION" Index="0" Units="PERCENT OVER 100" ViewPoint="Inside" NodeName="LEVER_SPOILER" ContinuousStopDelay="1" Continuous="false" >
+		<Range UpperBound="0" />
+	</Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="spoiler_1_open" LocalVar="WING_L_SPOILER_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="100" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_1_close" LocalVar="WING_L_SPOILER_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range UpperBound="0" />
+	</Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="100" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range UpperBound="0" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range UpperBound="99" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range UpperBound="0" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="100" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="spoiler_stop" LocalVar="WING_L_SPOILER_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range UpperBound="0.110" />
+	</Sound>
+
+	<Sound WwiseData="true" WwiseEvent="flaps_lever" SimVar="FLAPS HANDLE PERCENT" Index="0" Units="PERCENT OVER 100" ViewPoint="Inside" NodeName="LEVER_FLAPS" Continuous="false" />
+	
+	<Sound WwiseData="true" WwiseEvent="left_brake_movement"  NodeName="CPT_PEDAL_L" FadeOutType="2" FadeOutTime="0.5" ViewPoint="Inside"  ContinuousStopDelay="0.3" LocalVar="INI_BRAKE_PEDAL_L" Units="PERCENT" Index="0">
+      <WwiseRTPC LocalVar="INI_BRAKE_PEDAL_L" Units="PERCENT" Index="0" Derived="true" RTPCName="SIMVAR_BRAKE_LEFT_POSITION_DERIVED" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="right_brake_movement"  NodeName="CPT_PEDAL_R" FadeOutType="2" FadeOutTime="0.5" ViewPoint="Inside"  ContinuousStopDelay="0.3" LocalVar="INI_BRAKE_PEDAL_R" Units="PERCENT" Index="0">
+      <WwiseRTPC LocalVar="INI_BRAKE_PEDAL_R" Units="PERCENT" Index="0" Derived="true" RTPCName="SIMVAR_BRAKE_RIGHT_POSITION_DERIVED" />
+    </Sound>
+
+    <Sound WwiseData="true" WwiseEvent="rudder" NodeName="CPT_PEDAL_L" ContinuousStopDelay="1.0" SimVar="RUDDER POSITION" Units="PERCENT" Index="0">
+      <WwiseRTPC SimVar="RUDDER POSITION" Units="PERCENT" Index="0" RTPCName="SIMVAR_RUDDER_POSITION" />
+    </Sound>
+
+    <Sound WwiseData="true" WwiseEvent="elevator" ContinuousStopDelay="1.0" SimVar="ELEVATOR POSITION" Units="PERCENT" Index="0">
+      <WwiseRTPC SimVar="ELEVATOR POSITION" Units="PERCENT" Index="0" RTPCName="SIMVAR_ELEVATOR_POSITION" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="aileron_left_wind"  ContinuousStopDelay="1.0" SimVar="AILERON POSITION" Units="PERCENT" Index="1">
+      <WwiseRTPC SimVar="AILERON POSITION" Units="PERCENT" Index="1" RTPCName="SIMVAR_AILERON_POSITION" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+    </Sound>
+
+    <Sound WwiseData="true" WwiseEvent="aileron_right_wind" ContinuousStopDelay="1.0" SimVar="AILERON POSITION" Units="PERCENT" Index="1">
+      <WwiseRTPC SimVar="AILERON POSITION" Units="PERCENT" Index="2" RTPCName="SIMVAR_AILERON_POSITION" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+	  <WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+    </Sound>
+
+    <Sound WwiseData="true" WwiseEvent="gear_drag" ContinuousStopDelay="1.0" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0">
+		<Range LowerBound="0.1" />
+		<Requires SimVar="GROUND VELOCITY" Units="KNOTS" Index="0">
+		  <Range LowerBound="10" />
+		</Requires>
+		<WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="SIMVAR_GEAR_TOTAL_PCT_EXTENDED" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+
+	<Sound WwiseData="true" WwiseEvent="slats_movement" FadeOutType="2" FadeOutTime="0.2" NodeName="SOUND_FX_G6_CABIN" LocalVar="SLATS_MOVING" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true" >
+      <Range LowerBound="1" />
+	    <WwiseRTPC LocalVar="INI_AUDIO_FLAPS_VOL_TOGGLE" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_VOL_FLAPS" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="slats_movement_stop" FadeOutType="2" FadeOutTime="0.1" NodeName="SOUND_FX_G6_CABIN" LocalVar="SLATS_MOVING" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range UpperBound="0" />
+	    <WwiseRTPC LocalVar="INI_AUDIO_FLAPS_VOL_TOGGLE" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_VOL_FLAPS" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="flaps_movement" FadeOutType="2" FadeOutTime="0.2" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="FLAPS_MOVING" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true" >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC LocalVar="INI_AUDIO_FLAPS_VOL_TOGGLE" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_VOL_FLAPS" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="flaps_movement_stop" FadeOutType="2" FadeOutTime="0.1" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="FLAPS_MOVING" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range UpperBound="0" />
+	    <WwiseRTPC LocalVar="INI_AUDIO_FLAPS_VOL_TOGGLE" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_VOL_FLAPS" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+    <Sound WwiseEvent="GEAR_MOVEMENT_DOWN" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT">
+      <WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="SIMVAR_GEAR_TOTAL_PCT_EXTENDED" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseEvent="GEAR_MOVEMENT_UP" WwiseData="true" FadeOutType="2" FadeOutTime="0.1" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT">
+      <WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="SIMVAR_GEAR_TOTAL_PCT_EXTENDED" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="wheel_brake"  FadeOutType="2" FadeOutTime="0.2" ViewPoint="Inside" ContinuousStopDelay="0.5" SimVar="BRAKE LEFT POSITION" Units="PERCENT" Index="0">
+		<Range LowerBound="10" />
+	  <Requires SimVar="SIM ON GROUND" Units="BOOL" Index="0">
+		<Range LowerBound="1" />
+	  </Requires>
+      <WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="PERCENT" Index="0" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+	  <WwiseRTPC SimVar="GROUND VELOCITY" Units="Knots" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+<!-- Ground Roll Front Wheel -->
+	<Sound WwiseEvent="ground_roll_fd_front_center" WwiseData="true" NodeName="ROTARY_FCP_HDG_SEL" SimVar="GROUND VELOCITY" Index="0" Units="KNOTS" BreakOnStop="false" Continuous="true" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="2">
+		<Range LowerBound="1" />
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="INI_RWY_CENTERLINE_OFFSET" Units="number" Index="0" RTPCName="INI_RWY_OFFSET" /> 
+	</Sound>
+	<Sound WwiseEvent="ground_roll_fd_front_left" WwiseData="true" NodeName="MAP_LIGHT_1" SimVar="GROUND VELOCITY" Index="0" Units="KNOTS" BreakOnStop="false" Continuous="true" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="2">
+		<Range LowerBound="1" />
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="INI_RWY_CENTRELINE_OFFSET" Units="ENUM" Index="0" RTPCName="INI_RWY_OFFSET" /> 
+	</Sound>
+	<Sound WwiseEvent="ground_roll_fd_front_right" WwiseData="true" NodeName="MAP_LIGHT_2" SimVar="GROUND VELOCITY" Index="0" Units="KNOTS" BreakOnStop="false" Continuous="true" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="2">
+		<Range LowerBound="1" />
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="INI_RWY_CENTRELINE_OFFSET" Units="ENUM" Index="0" RTPCName="INI_RWY_OFFSET" /> 
+	</Sound>
+	<Sound WwiseEvent="ground_roll_fd_back_left" WwiseData="true" NodeName="BUTTON_OXY_MASK_TEST_1" SimVar="GROUND VELOCITY" Index="0" Units="KNOTS" BreakOnStop="false" Continuous="true" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="2">
+		<Range LowerBound="1" />
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="INI_RWY_CENTRELINE_OFFSET" Units="ENUM" Index="0" RTPCName="INI_RWY_OFFSET" /> 
+	</Sound>
+	<Sound WwiseEvent="ground_roll_fd_back_right" WwiseData="true" NodeName="BUTTON_CVR_TEST" SimVar="GROUND VELOCITY" Index="0" Units="KNOTS" BreakOnStop="false" Continuous="true" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="2">
+		<Range LowerBound="1" />
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="0" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_X" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="INI_RWY_CENTRELINE_OFFSET" Units="ENUM" Index="0" RTPCName="INI_RWY_OFFSET" /> 
+	</Sound>
+
+<!-- Ground Roll Main Wheel -->
+	<Sound WwiseEvent="ground_roll_fd_main" WwiseData="true" SimVar="GROUND VELOCITY" Units="KNOTS" Index="1" ContinuousStopDelay="2" FadeOutTime="1.0" FadeOutType="1">
+		<Requires SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<Requires SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="1">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOL" Index="1" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	</Sound>
+	
+	<Sound WwiseEvent="GROUND_ROLL_FD_LIFTOFF" WwiseData="true" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="1" Continuous="false" FadeOutTime="1" ContinuousStopDelay="2.0" FadeOutType="3">
+		<Range UpperBound="0" />
+		<WwiseRTPC SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="1" RTPCName="SIMVAR_CONTACT_POINT_IS_ON_GROUND" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+	</Sound>
+
+	<Sound WwiseEvent="GROUND_ROLL_CABIN" WwiseData="true" SimVar="GEAR ANIMATION POSITION" Units="percent" Index="1" Continuous="true" FadeOutTime="1" FadeOutType="1">
+		<Range LowerBound="55" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_Y" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+	
+	<Sound WwiseEvent="debris_shifting" WwiseData="true" SimVar="GEAR ANIMATION POSITION" Units="percent" Index="1" NodeName="SOUND_FX_G6_CABIN" Continuous="true" FadeOutTime="1" FadeOutType="2">
+		<Range LowerBound="55" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_Y" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" Derived="true" RTPCAttackTime="0.1" RTPCReleaseTime="3" RTPCName="GROUND_VELOCITY_DERIVED" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+	<Sound WwiseEvent="debris_shifting_2" WwiseData="true" SimVar="GEAR ANIMATION POSITION" Units="percent" Index="1" NodeName="SOUND_FX_G6_HYDRAULICS" Continuous="true" FadeOutTime="1" FadeOutType="2">
+		<Range LowerBound="55" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="enum" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="ON ANY RUNWAY" Units="Bool" Index="0" RTPCAttackTime="0.5" RTPCReleaseTime="0.5" RTPCName="SIMVAR_ON_RUNWAY" />
+		<WwiseRTPC SimVar="BRAKE LEFT POSITION" Units="percent" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_BRAKE_LEFT_POSITION" />
+		<WwiseRTPC SimVar="ROTATION VELOCITY BODY Y" Units="degrees per second" Index="0" RTPCAttackTime="0.1" RTPCReleaseTime="0.1" RTPCName="SIMVAR_ROTATION_VELOCITY_BODY_Y" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" Derived="true" RTPCAttackTime="0.1" RTPCReleaseTime="3" RTPCName="GROUND_VELOCITY_DERIVED" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+
+	<!-- 2. quick brake application: one-shot tick/creak on the onset edge -->
+	<Sound WwiseData="true" WwiseEvent="cabin_stress_creak_onset" Continuous="false" ViewPoint="Inside" NodeName="SOUND_FX_G6_CABIN"
+		SimVar="ACCELERATION BODY Z" Units="FEET PER SECOND SQUARED" Index="0">
+		<TriggerValue Value="-5" Downward="true"/>
+		<Requires SimVar="SIM ON GROUND" Units="BOOL" Index="0"> <Range LowerBound="1" /> </Requires>
+		<WwiseRTPC SimVar="ACCELERATION BODY Z" Units="FEET PER SECOND SQUARED" Index="0" Derived="true" RTPCName="DECEL_JERK"/>
+	</Sound>
+
+		
+	<Sound WwiseData="true" WwiseEvent="flightdeck_stress_creak_onset" Continuous="false" ViewPoint="Inside" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"
+		SimVar="ACCELERATION BODY Z" Units="FEET PER SECOND SQUARED" Index="0">
+		<TriggerValue Value="-5" Downward="true"/>
+		<Requires SimVar="SIM ON GROUND" Units="BOOL" Index="0"> <Range LowerBound="1" /> </Requires>
+		<WwiseRTPC SimVar="ACCELERATION BODY Z" Units="FEET PER SECOND SQUARED" Index="0" Derived="true" RTPCName="DECEL_JERK"/>
+	</Sound>
+
+
+	<!-- Touchdown -->
+		<!-- Front_wheel -->
+	 <Sound WwiseData="true" WwiseEvent="touchdown_front_wheel_impact_center_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="0" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="touchdown_front_wheel_impact_left_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="0" NodeName="BUTTON_OXY_TEST_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="touchdown_front_wheel_impact_right_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="0" NodeName="BUTTON_CVR_TEST" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="touchdown_front_wheel_rattles_rear_left_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="0" NodeName="CAB_PAX_DOOR_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="touchdown_front_wheel_rattles_rear_right_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="0" NodeName="CB_ESS_TRU_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+	
+	<!-- Main_wheel -->
+	<Sound WwiseData="true" WwiseEvent="touchdown_main_wheel_inside" SimVar="CONTACT POINT IS ON GROUND" Units="BOOLEAN" Index="1" NodeName="SOUND_FX_G6_CABIN" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<Range LowerBound="1" />
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="WHEEL RPM" Units="RPM" Index="0" Derived="true" RTPCName="SIMVAR_WHEEL_RPM_DERIVED"/>
+		<WwiseRTPC SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Derived="true" Index="0" RTPCName="SIMVAR_VERTICAL_SPEED_DERIVED" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" /> 
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+	</Sound>
+
+	<!-- ~~~ Rattles ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="rattle_ground" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" ContinuousStopDelay="1" SimVar="SIM ON GROUND" Units="BOOLEAN" Index="0">
+		<Range LowerBound="1.0" />
+		<Requires SimVar="GROUND VELOCITY" Units="METERS PER SECOND" Index="0">
+			<Range LowerBound="1" />
+		</Requires>
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="METERS PER SECOND" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+		<WwiseRTPC SimVar="SURFACE TYPE" Units="ENUM" Index="0" RTPCName="SIMVAR_SURFACE_TYPE" />
+		<WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="SIMVAR_GEAR_TOTAL_PCT_EXTENDED" />
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- NOSE GEAR WIND - begins when the bay doors crack open, persists while the gear is exposed -->
+	<Sound WwiseEvent="nose_gear_wind" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" NodeName="SOUND_FX_G6_NOSE_GEAR" Continuous="true" FadeOutType="2" FadeOutTime="2">
+		<Range LowerBound="0.02"/>
+		<Requires SimVar="GROUND VELOCITY" Units="KNOTS" Index="0"> <Range LowerBound="40"/> </Requires>
+		<WwiseRTPC SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" RTPCName="NOSE_GEAR_POS"/>
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE" RTPCAttackTime="0.3" RTPCReleaseTime="0.3"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- GEAR BAY DOORS OPEN - only sound on extension, fires as the doors break open at the start of travel -->
+	<Sound WwiseEvent="nose_gear_doors_open" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" NodeName="SOUND_FX_G6_NOSE_GEAR" Continuous="false">
+		<TriggerValue Value="0.02" Upward="True"/>
+				<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- UPLOCK THUD - only sound on retraction, fires as the gear seats and the doors close behind it -->
+	<Sound WwiseEvent="nose_gear_uplock_thud" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" NodeName="SOUND_FX_G6_NOSE_GEAR" Continuous="false">
+		<TriggerValue Value="0.02" Downward="True"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- NOSE WHEEL SCRUB - spinning wheel meets the snubber entering the bay; retraction only, wheel still spinning -->
+	<Sound WwiseEvent="nose_gear_wheel_scrub" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" NodeName="SOUND_FX_G6_NOSE_GEAR" Continuous="true">
+		<Range LowerBound="0"/>
+		<WwiseRTPC SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" RTPCName="NOSE_GEAR_POS"/>
+		<WwiseRTPC SimVar="CENTER WHEEL RPM" Units="RPM" Index="0" RTPCAttackTime="1" RTPCReleaseTime="25" RTPCName="NOSE_GEAR_SPEED"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+
+		<!-- MAIN GEAR WIND - begins when the bay doors crack open, persists while the gear is exposed -->
+	<Sound WwiseEvent="main_gear_wind" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="2" NodeName="SOUND_FX_G6_CABIN" Continuous="true" FadeOutType="2" FadeOutTime="2">
+		<Range LowerBound="0.02"/>
+		<Requires SimVar="GROUND VELOCITY" Units="KNOTS" Index="0"> <Range LowerBound="40"/> </Requires>
+		<WwiseRTPC SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="0" RTPCName="NOSE_GEAR_POS"/>
+		<WwiseRTPC SimVar="GROUND VELOCITY" Units="KNOTS" Index="0" RTPCName="SIMVAR_AIRSPEED_TRUE" RTPCAttackTime="0.3" RTPCReleaseTime="0.3"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- GEAR BAY DOORS OPEN - only sound on extension, fires as the doors break open at the start of travel -->
+	<Sound WwiseEvent="main_gear_doors_open" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="2" NodeName="SOUND_FX_G6_CABIN" Continuous="false">
+		<TriggerValue Value="0.02" Upward="True"/>
+				<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+	<!-- UPLOCK THUD - only sound on retraction, fires as the gear seats and the doors close behind it -->
+	<Sound WwiseEvent="main_gear_uplock_thud" WwiseData="true" SimVar="GEAR CENTER POSITION" Units="PERCENT OVER 100" Index="2" NodeName="SOUND_FX_G6_CABIN" Continuous="false">
+		<TriggerValue Value="0.02" Downward="True"/>
+		<WwiseRTPC LocalVar="GLOBAL_VOLUME_ENVIRONMENT" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_ENVIRONMENT" />
+		<WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	</Sound>
+
+
+    <Sound WwiseEvent="INI_IFE_MUSIC_TRACK_1" WwiseData="true" LocalVar="INI_CABIN_MUSIC_TRACK" NodeName="SOUND_FX_G6_CABIN" Units="NUMBER" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="true" >
+        <Range LowerBound="1" UpperBound="1.9" />
+        <Requires LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER"><Range LowerBound="1" /></Requires>
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+    </Sound>
+    <Sound WwiseEvent="INI_IFE_MUSIC_TRACK_2" WwiseData="true" LocalVar="INI_CABIN_MUSIC_TRACK" NodeName="SOUND_FX_G6_CABIN" Units="NUMBER" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="true" >
+        <Range LowerBound="2" UpperBound="2.9" />
+        <Requires LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER"><Range LowerBound="1" /></Requires>
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+    </Sound>
+    <Sound WwiseEvent="INI_IFE_MUSIC_TRACK_3" WwiseData="true" LocalVar="INI_CABIN_MUSIC_TRACK" NodeName="SOUND_FX_G6_CABIN" Units="NUMBER" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="true" >
+        <Range LowerBound="3" UpperBound="3.9" />
+        <Requires LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER"><Range LowerBound="1" /></Requires>
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+    </Sound>
+    <Sound WwiseEvent="INI_IFE_MUSIC_TRACK_4" WwiseData="true" LocalVar="INI_CABIN_MUSIC_TRACK" NodeName="SOUND_FX_G6_CABIN" Units="NUMBER" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="true" >
+        <Range LowerBound="4" UpperBound="4.9" />
+        <Requires LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER"><Range LowerBound="1" /></Requires>
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+    </Sound>
+    <Sound WwiseEvent="INI_IFE_MUSIC_TRACK_5" WwiseData="true" LocalVar="INI_CABIN_MUSIC_TRACK" NodeName="SOUND_FX_G6_CABIN" Units="NUMBER" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="true" >
+        <Range LowerBound="5" UpperBound="5.9" />
+        <Requires LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER"><Range LowerBound="1" /></Requires>
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+    </Sound>
+	
+	<Sound WwiseEvent="speaker_hiss" WwiseData="true" LocalVar="INI_AC_POWER_AVAILABLE" NodeName="SOUND_FX_G6_CABIN" Units="BOOL" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0" Continuous="true" >
+        <Range LowerBound="1" />
+        <WwiseRTPC LocalVar="INI_CABIN_MUSIC_VOLUME" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_MUSIC" />
+		<WwiseRTPC LocalVar="INI_CABIN_MUSIC_PLAYING" Units="NUMBER" Index="0" RTPCName="INI_CABIN_MUSIC" />
+    </Sound>
+	
+
+	 <Sound WwiseEvent="pilot_reading_light_body_move" WwiseData="true" Animation="READING_CPT_BODY" NodeName="READING_CPT_KNOB" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC Animation="READING_CPT_BODY" SimAttachmentAlias="Interior" Derived="true" RTPCName="READING_CPT_BODY_DERIVED" />
+    </Sound>
+	<Sound WwiseEvent="pilot_reading_light_head_move" WwiseData="true" Animation="READING_CPT_HEAD" NodeName="READING_CPT_KNOB" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC Animation="READING_CPT_HEAD" SimAttachmentAlias="Interior" Derived="true" RTPCName="READING_CPT_HEAD_DERIVED" />
+    </Sound>
+
+    <Sound WwiseEvent="copilot_reading_light_body_move" WwiseData="true" Animation="READING_FO_BODY" NodeName="READING_FO_KNOB" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC Animation="READING_FO_BODY" SimAttachmentAlias="Interior" Derived="true" RTPCName="READING_FO_BODY_DERIVED" />
+    </Sound>
+	<Sound WwiseEvent="copilot_reading_light_head_move" WwiseData="true" Animation="READING_FO_HEAD" NodeName="READING_FO_KNOB" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC Animation="READING_FO_HEAD" SimAttachmentAlias="Interior" Derived="true" RTPCName="READING_FO_HEAD_DERIVED" />
+    </Sound>
+	
+	<Sound WwiseEvent="sunvisor_left_movement" WwiseData="true" LocalVar="CPT_VISOR" NodeName="SUNSHADE_CPT" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC LocalVar="CPT_VISOR" SimAttachmentAlias="Interior" Derived="true" RTPCName="CPT_VISOR_DERIVED" RTPCReleaseTime="0.1" />
+    </Sound>
+	<Sound WwiseEvent="sunvisor_left_stop" WwiseData="true" Animation="CPT_VISOR" NodeName="SUNSHADE_CPT" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="sunvisor_left_stop" WwiseData="true" Animation="CPT_VISOR" NodeName="SUNSHADE_CPT" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="sunvisor_right_movement" WwiseData="true" LocalVar="FO_VISOR" NodeName="VC_069" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+         <WwiseRTPC LocalVar="FO_VISOR" Derived="true" RTPCName="FO_VISOR_DERIVED" RTPCReleaseTime="0.1" />
+    </Sound>
+	<Sound WwiseEvent="sunvisor_right_stop" WwiseData="true" Animation="FO_VISOR" NodeName="VC_069" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="sunvisor_right_stop" WwiseData="true" Animation="FO_VISOR" NodeName="VC_069" SimAttachmentAlias="Interior" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<!-- MISC Interactives -->
+	
+		<!-- Cockpit Seats -->
+	<Sound WwiseEvent="arm_rest_up" WwiseData="true" LocalVar="SEAT_ARMREST_OUTBD_1" NodeName="LEFT_CHAIR_028" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_down" WwiseData="true" LocalVar="SEAT_ARMREST_OUTBD_1" NodeName="LEFT_CHAIR_028" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_up" WwiseData="true" LocalVar="SEAT_ARMREST_INBD_1" NodeName="LEFT_CHAIR_032" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+      <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_down" WwiseData="true" LocalVar="SEAT_ARMREST_INBD_1" NodeName="LEFT_CHAIR_032" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_up" WwiseData="true" LocalVar="SEAT_ARMREST_OUTBD_2" NodeName="RIGHT_CHAIR_011" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+      <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_down" WwiseData="true" LocalVar="SEAT_ARMREST_OUTBD_2" NodeName="RIGHT_CHAIR_011" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+        <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_up" WwiseData="true" LocalVar="SEAT_ARMREST_INBD_2" NodeName="RIGHT_CHAIR_007" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+      <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="arm_rest_down" WwiseData="true" LocalVar="SEAT_ARMREST_INBD_2" NodeName="RIGHT_CHAIR_007" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	
+	<Sound WwiseEvent="seat_headrest_adjust" WwiseData="true" LocalVar="SEAT_HEADREST_1" NodeName="LEFT_CHAIR_041" FadeOutType="2" FadeOutTime="0.5" />
+	<Sound WwiseEvent="seat_headrest_adjust" WwiseData="true" LocalVar="SEAT_HEADREST_2" NodeName="RIGHT_CHAIR_020" FadeOutType="2" FadeOutTime="0.5" />
+	
+	<Sound WwiseEvent="cockpit_pilot_seat_slide_adjust" WwiseData="true" LocalVar="SEAT_TRACK_1" NodeName="LEFT_CHAIR_051" FadeOutType="2" FadeOutTime="0.5" >
+		 <WwiseRTPC LocalVar="SEAT_TRACK_1" Derived="true" RTPCName="SEAT_TRACK_1_DERIVED" RTPCReleaseTime="0.1" />
+	</Sound>
+	<Sound WwiseEvent="cockpit_copilot_seat_slide_adjust" WwiseData="true" LocalVar="SEAT_TRACK_2" NodeName="RIGHT_CHAIR_063" FadeOutType="2" FadeOutTime="0.5" >
+		 <WwiseRTPC LocalVar="SEAT_TRACK_2" Derived="true" RTPCName="SEAT_TRACK_2_DERIVED" RTPCReleaseTime="0.1" />
+	</Sound>
+	
+		<!-- CABIN SEATS -->
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_1_POSITION" NodeName="CAB_SEATA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_1_POSITION" NodeName="CAB_SEATA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_1_POSITION" NodeName="CAB_SEATB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_1_POSITION" NodeName="CAB_SEATB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_3_POSITION" NodeName="CAB_SEATB_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_3_POSITION" NodeName="CAB_SEATB_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_4_POSITION" NodeName="CAB_SEATB_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_4_POSITION" NodeName="CAB_SEATB_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_2_POSITION" NodeName="CAB_SEATB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_B_2_POSITION" NodeName="CAB_SEATB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_6_POSITION" NodeName="CAB_SEATA_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_simple_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_6_POSITION" NodeName="CAB_SEATA_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="cabin_seat_rotate_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_2_POSITION" NodeName="CAB_SEATA_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_2_POSITION" NodeName="CAB_SEATA_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_4_POSITION" NodeName="CAB_SEATA_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_4_POSITION" NodeName="CAB_SEATA_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_5_POSITION" NodeName="CAB_SEATA_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_5_POSITION" NodeName="CAB_SEATA_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_3_POSITION" NodeName="CAB_SEATA_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_3_POSITION" NodeName="CAB_SEATA_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_open" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_7_POSITION" NodeName="CAB_SEATA_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_seat_rotate_close" WwiseData="true" LocalVarEX1="ANIM_CAB_SEAT_A_7_POSITION" NodeName="CAB_SEATA_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+
+		<!-- TABLE -->
+	<Sound WwiseEvent="table_open" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_A_1_POSITION" NodeName="CAB_SIDEW_TABLEA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="table_close" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_A_1_POSITION" NodeName="CAB_SIDEW_TABLEA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="table_open" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_1_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="table_close" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_1_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="table_open" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_3_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="table_close" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_3_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="table_open" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_2_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="table_close" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_B_2_POSITION" NodeName="CAB_SIDEW_TABLEB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	
+	<Sound WwiseEvent="big_table_open" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_C_POSITION" NodeName="CAB_FURN_TABLEC_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="big_table_close" WwiseData="true" LocalVarEX1="ANIM_CAB_TABLE_C_POSITION" NodeName="CAB_FURN_TABLEC_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+		<!-- DRAWER -->
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_1_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_1_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_2_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_2_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_4_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_4_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_B_1_POSITION" NodeName="CAB_SIDEW_DRAWERB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_B_1_POSITION" NodeName="CAB_SIDEW_DRAWERB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_B_2_POSITION" NodeName="CAB_SIDEW_DRAWERB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_B_2_POSITION" NodeName="CAB_SIDEW_DRAWERB_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_6_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_6_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_7_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_7_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_3_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_3_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_open" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_5_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="drawer_close" WwiseData="true" LocalVarEX1="ANIM_CAB_DRAWER_A_5_POSITION" NodeName="CAB_SIDEW_DRAWERA_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+<!-- CURTAINS -->
+	<Sound WwiseEvent="curtains_cockpit_open" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_COCKPIT_POSITION" Model="Interior" NodeName="CAB_COC_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="curtains_cockpit_close" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_COCKPIT_POSITION" Model="Interior" NodeName="CAB_COC_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="curtains_cabin_open" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_PAX_POSITION" NodeName="CAB_PAX_DOOR_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="curtains_cabin_close" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_PAX_POSITION" NodeName="CAB_PAX_DOOR_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="curtains_door_compartment_open" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_PAX_POSITION" NodeName="CAB_PAX_DOOR_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="curtains_door_compartment_close" WwiseData="true" LocalVarEX1="ANIM_CAB_CURTAIN_PAX_POSITION" NodeName="CAB_PAX_DOOR_CURTAIN_HIT_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	
+	<!-- GEARS MANUAL -->
+	
+	<Sound WwiseEvent="emerg_gear_lever_on" WwiseData="true" LocalVar="GEAR_MANUAL_RELEASE" NodeName="GEAR_MANUAL_RELEASE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="emerg_gear_lever_off" WwiseData="true" LocalVar="GEAR_MANUAL_RELEASE" NodeName="GEAR_MANUAL_RELEASE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="gear_manual_cover_open" WwiseData="true" LocalVar="GEAR_MANUAL_RELEASE_COVER" NodeName="CENTRAL_PEDESTAL_374" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="gear_manual_cover_close" WwiseData="true" LocalVar="GEAR_MANUAL_RELEASE_COVER" NodeName="CENTRAL_PEDESTAL_374" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="rat_handle_on" WwiseData="true" LocalVar="RAT_MAN_DEPLOY" NodeName="RAT_HANDLE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="rat_handle_off" WwiseData="true" LocalVar="RAT_MAN_DEPLOY" NodeName="RAT_HANDLE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<!-- Monitor -->
+	<Sound WwiseEvent="monitor_move_forward" WwiseData="true" LocalVarEX1="ANIM_CAB_MONITOR_1_POSITION" NodeName="CAB_SIDEW_MONITOR_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="monitor_move_backward" WwiseData="true" LocalVarEX1="ANIM_CAB_MONITOR_1_POSITION" NodeName="CAB_SIDEW_MONITOR_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<!-- Tablet Holder -->
+	
+	<Sound WwiseEvent="tablet_holder_open" WwiseData="true" LocalVar="SWITCH_TABLET_HOLDER_1" NodeName="TABLET_HOLDER_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="tablet_holder_close" WwiseData="true" LocalVar="SWITCH_TABLET_HOLDER_1" NodeName="TABLET_HOLDER_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="tablet_holder_open" WwiseData="true" LocalVar="SWITCH_TABLET_HOLDER_2" NodeName="TABLET_HOLDER_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="tablet_holder_close" WwiseData="true" LocalVar="SWITCH_TABLET_HOLDER_2" NodeName="TABLET_HOLDER_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<!-- WINDOWS BLINDS -->
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_1_POSITION" NodeName="CAB_BLINDS_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_1_POSITION" NodeName="CAB_BLINDS_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_2_POSITION" NodeName="CAB_BLINDS_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_2_POSITION" NodeName="CAB_BLINDS_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_3_POSITION" NodeName="CAB_BLINDS_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_3_POSITION" NodeName="CAB_BLINDS_CLICK_3" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_4_POSITION" NodeName="CAB_BLINDS_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_4_POSITION" NodeName="CAB_BLINDS_CLICK_4" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_5_POSITION" NodeName="CAB_BLINDS_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_5_POSITION" NodeName="CAB_BLINDS_CLICK_5" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_6_POSITION" NodeName="CAB_BLINDS_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_6_POSITION" NodeName="CAB_BLINDS_CLICK_6" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_7_POSITION" NodeName="CAB_BLINDS_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_7_POSITION" NodeName="CAB_BLINDS_CLICK_7" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_8_POSITION" NodeName="CAB_BLINDS_CLICK_8" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_8_POSITION" NodeName="CAB_BLINDS_CLICK_8" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_9_POSITION" NodeName="CAB_BLINDS_CLICK_9" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_9_POSITION" NodeName="CAB_BLINDS_CLICK_9" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_10_POSITION" NodeName="CAB_BLINDS_CLICK_10" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_10_POSITION" NodeName="CAB_BLINDS_CLICK_10" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_11_POSITION" NodeName="CAB_BLINDS_CLICK_11" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_11_POSITION" NodeName="CAB_BLINDS_CLICK_11" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_12_POSITION" NodeName="CAB_BLINDS_CLICK_12" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_12_POSITION" NodeName="CAB_BLINDS_CLICK_12" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_13_POSITION" NodeName="CAB_BLINDS_CLICK_13" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_13_POSITION" NodeName="CAB_BLINDS_CLICK_13" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_14_POSITION" NodeName="CAB_BLINDS_CLICK_14" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_14_POSITION" NodeName="CAB_BLINDS_CLICK_14" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_15_POSITION" NodeName="CAB_BLINDS_CLICK_15" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_15_POSITION" NodeName="CAB_BLINDS_CLICK_15" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_16_POSITION" NodeName="CAB_BLINDS_CLICK_16" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_16_POSITION" NodeName="CAB_BLINDS_CLICK_16" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_17_POSITION" NodeName="CAB_BLINDS_CLICK_17" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_17_POSITION" NodeName="CAB_BLINDS_CLICK_17" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_18_POSITION" NodeName="CAB_BLINDS_CLICK_18" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_18_POSITION" NodeName="CAB_BLINDS_CLICK_18" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_19_POSITION" NodeName="CAB_BLINDS_CLICK_19" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_19_POSITION" NodeName="CAB_BLINDS_CLICK_19" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_20_POSITION" NodeName="CAB_BLINDS_CLICK_20" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_20_POSITION" NodeName="CAB_BLINDS_CLICK_20" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_21_POSITION" NodeName="CAB_BLINDS_CLICK_21" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_21_POSITION" NodeName="CAB_BLINDS_CLICK_21" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_22_POSITION" NodeName="CAB_BLINDS_CLICK_22" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_22_POSITION" NodeName="CAB_BLINDS_CLICK_22" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_23_POSITION" NodeName="CAB_BLINDS_CLICK_23" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_23_POSITION" NodeName="CAB_BLINDS_CLICK_23" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="window_blind_open" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_24_POSITION" NodeName="CAB_BLINDS_CLICK_24" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="window_blind_close" WwiseData="true" LocalVarEX1="ANIM_CAB_BLIND_24_POSITION" NodeName="CAB_BLINDS_CLICK_24" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	
+	<!-- DOORS -->
+	
+	<Sound WwiseEvent="cabin_door_open" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_A_POSITION" NodeName="CAB_FURNLAVS_DOORA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_door_close" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_A_POSITION" NodeName="CAB_FURNLAVS_DOORA_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_door_open" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_B_POSITION" NodeName="CAB_FURNLAVS_DOORB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_door_close" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_B_POSITION" NodeName="CAB_FURNLAVS_DOORB_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_door_open" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_C_POSITION" NodeName="CAB_FURNLAVS_DOORC_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_door_close" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_DOOR_C_POSITION" NodeName="CAB_FURNLAVS_DOORC_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_sliding_door_open" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_SLIDINGDOOR_POSITION" NodeName="CAB_FURNLAVS_SLIDINGDOOR_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+      <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_sliding_door_close" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_SLIDINGDOOR_POSITION" NodeName="CAB_FURNLAVS_SLIDINGDOOR_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+        <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_sliding_door_open" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_SLIDINGDOOR_2_POSITION" NodeName="CAB_FURNLAVS_SLIDINGDOOR_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="cabin_sliding_door_close" WwiseData="true" LocalVarEX1="ANIM_CAB_INT_SLIDINGDOOR_2_POSITION" NodeName="CAB_FURNLAVS_SLIDINGDOOR_CLICK_2" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+        <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="baggage_door_open" WwiseData="true" SimVar="INTERACTIVE POINT OPEN" Index="5" Units="PERCENT OVER 100" NodeName="CAB_DOORCARGO_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<TriggerValue Value="0.001" Upward="true"/>
+	</Sound>
+	<Sound WwiseEvent="baggage_door_close" WwiseData="true" SimVar="INTERACTIVE POINT OPEN" Index="5" Units="PERCENT OVER 100" NodeName="CAB_DOORCARGO_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<TriggerValue Value="0.99" Downward="true"/>
+	</Sound>
+
+	<Sound WwiseEvent="main_staircase_door_open" WwiseData="true" SimVar="INTERACTIVE POINT OPEN" Index="0" Units="PERCENT OVER 100" NodeName="CAB_DOORPAX_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<TriggerValue Value="0.001" Upward="true"/>
+	</Sound>
+	<Sound WwiseEvent="main_staircase_door_close" WwiseData="true" SimVar="INTERACTIVE POINT OPEN" Index="0" Units="PERCENT OVER 100" NodeName="CAB_DOORPAX_CLICK_1" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+		<TriggerValue Value="0.99" Downward="true"/>
+	</Sound>
+	
+	<Sound WwiseEvent="door_access_panel_open" WwiseData="true" LocalVarEX1="ANIM_EXT_PAX_DOOR_PANEL_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_OPENING" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="door_access_panel_close" WwiseData="true" LocalVarEX1="ANIM_EXT_PAX_DOOR_PANEL_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_OPENING"  FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="comm_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_COMM_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_COMM" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="comm_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_COMM_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_COMM"  FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="oxy_press_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_OXY_PRESS_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_OXY_PRESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="oxy_press_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_OXY_PRESS_POSITION" NodeName="EXT_FUSE_PANELS_DOOR_OXY_PRESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="avionic_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_AVIONICS_L_POSITION" NodeName="EXT_FUSE_DOOR_NOSE_AVIONICS_L" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="avionic_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_AVIONICS_L_POSITION" NodeName="EXT_FUSE_DOOR_NOSE_AVIONICS_L" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="avionic_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_AVIONICS_R_POSITION" NodeName="EXT_FUSE_DOOR_NOSE_AVIONICS_R" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="avionic_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_AVIONICS_R_POSITION" NodeName="EXT_FUSE_DOOR_NOSE_AVIONICS_R" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="rat_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_NOSE_RAT_POSITION" NodeName="EXT_RAT_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="rat_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_NOSE_RAT_POSITION" NodeName="EXT_RAT_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="fairing_access_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_BELLY_FAIRING_ACCESS_POSITION" NodeName="EXT_WING_BELLY_DOOR_FAIRING_ACCESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="fairing_access_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_BELLY_FAIRING_ACCESS_POSITION" NodeName="EXT_WING_BELLY_DOOR_FAIRING_ACCESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="aft_service_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_AFT_SERVICE_POSITION" NodeName="EXT_WING_BELLY_DOOR_AFT_SERVICE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="aft_service_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_AFT_SERVICE_POSITION" NodeName="EXT_WING_BELLY_DOOR_AFT_SERVICE" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="water_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_WATER_POSITION" NodeName="EXT_WING_BELLY_PANELS_WATER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="water_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_WATER_POSITION" NodeName="EXT_WING_BELLY_PANELS_WATER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="eng_cowl_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_1_COWL_UPPER_POSITION" NodeName="EXT_ENG_1_COWL_UPPER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_1_COWL_UPPER_POSITION" NodeName="EXT_ENG_1_COWL_UPPER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_1_COWL_LOWER_POSITION" NodeName="EXT_ENG_1_COWL_LOWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_1_COWL_LOWER_POSITION" NodeName="EXT_ENG_1_COWL_LOWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_2_COWL_UPPER_POSITION" NodeName="EXT_ENG_2_COWL_UPPER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_2_COWL_UPPER_POSITION" NodeName="EXT_ENG_2_COWL_UPPER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_2_COWL_LOWER_POSITION" NodeName="EXT_ENG_2_COWL_LOWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="eng_cowl_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_ENG_2_COWL_LOWER_POSITION" NodeName="EXT_ENG_2_COWL_LOWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="apu_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_APU_L_POSITION" NodeName="EXT_FUSE_APU_L_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="apu_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_APU_L_POSITION" NodeName="EXT_FUSE_APU_L_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	<Sound WwiseEvent="apu_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_APU_R_POSITION" NodeName="EXT_FUSE_APU_R_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="apu_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_APU_R_POSITION" NodeName="EXT_FUSE_APU_R_DOOR" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="rear_access_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_REAR_ACCESS_POSITION" NodeName="EXT_WING_BELLY_DOOR_REAR_ACCESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="rear_access_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_REAR_ACCESS_POSITION" NodeName="EXT_WING_BELLY_DOOR_REAR_ACCESS" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+	
+	<Sound WwiseEvent="ac_power_door_open" WwiseData="true" LocalVarEX1="ANIM_EXT_AC_POWER_POSITION" NodeName="EXT_WING_BELLY_DOOR_AC_POWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range LowerBound="1"/>
+    </Sound>
+	<Sound WwiseEvent="ac_power_door_close" WwiseData="true" LocalVarEX1="ANIM_EXT_AC_POWER_POSITION" NodeName="EXT_WING_BELLY_DOOR_AC_POWER" FadeOutType="2" FadeOutTime="0.5" Continuous="false" >
+       <Range UpperBound="0"/>
+    </Sound>
+
+ 	<!-- ~~~ Fly Good Don't Suck Meter ~~~ -->
+
+	<Sound WwiseEvent="soft_touch" WwiseData="true" Continuous="false" NodeName="SOUND_FX_G6_CABIN" SimVar="SIM ON GROUND" Units="Bool" Index="1" BreakOnStop="true" ContinuousStopDelay="0.8">
+      <Range LowerBound="1" />
+      <Requires SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Index="0">
+        <Range LowerBound="-9" UpperBound="-2.5" />
+      </Requires>
+      <WwiseRTPC SimVar="GROUND VELOCITY" Units="Knots" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+    </Sound>
+
+    <Sound WwiseEvent="med_touch" WwiseData="true" Continuous="false" NodeName="SOUND_FX_G6_CABIN" SimVar="SIM ON GROUND" Units="Bool" Index="1" BreakOnStop="true" ContinuousStopDelay="0.8">
+      <Range LowerBound="1" />
+      <Requires SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Index="0">
+        <Range LowerBound="-12" UpperBound="-9" />
+      </Requires>
+      <WwiseRTPC SimVar="GROUND VELOCITY" Units="Knots" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+    </Sound>
+
+    <Sound WwiseEvent="hard_touch" WwiseData="true" Continuous="false" NodeName="SOUND_FX_G6_CABIN" SimVar="SIM ON GROUND" Units="Bool" Index="1" BreakOnStop="true" ContinuousStopDelay="0.8">
+      <Range LowerBound="1" />
+      <Requires SimVar="VERTICAL SPEED" Units="FEET PER MINUTE" Index="0">
+        <Range UpperBound="-13" />
+      </Requires>
+      <WwiseRTPC SimVar="GROUND VELOCITY" Units="Knots" Index="0" RTPCName="SIMVAR_GROUND_VELOCITY" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="GLOBAL_VOLUME_RATTLES" Units="PERCENT" Index="0" RTPCName="VOLUME_CONTROL_RATTLES" />
+    </Sound>
+
+
+  	<!-- ~~~ Cockpit Loops ~~~ -->
+
+       <!-- ~~~ Flight Deck ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="avionics_fan_on" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="0.5" LocalVar="AVIONICS_FAN_SPEED" Units="ENUM" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="AVIONICS_FAN_SPEED" Units="ENUM" Index="0" RTPCName="AVIONICS_FAN_SPEED" /> <!-- 0 off, 1 low, 2 high -->
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="avionics_fan_off" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" LocalVar="AVIONICS_FAN_SPEED" Units="ENUM" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="AVIONICS_FAN_SPEED" Units="ENUM" Index="0" RTPCName="AVIONICS_FAN_SPEED" /> <!-- 0 off, 1 low, 2 high -->
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_on_fd" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" LocalVar="INI_AC_POWER_AVAILABLE" Units="BOOL" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="AVIONICS_FAN_SPEED" Units="ENUM" Index="0" RTPCName="AVIONICS_FAN_SPEED" /> <!-- 0 off, 1 low, 2 high -->
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_off_fd" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="0"  LocalVar="INI_AC_POWER_AVAILABLE" Units="BOOL" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_on_cabin" NodeName="SOUND_FX_G6_CABIN" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" LocalVar="INI_AC_POWER_AVAILABLE" Units="BOOL" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_off_cabin" NodeName="SOUND_FX_G6_CABIN" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" LocalVar="INI_AC_POWER_AVAILABLE" Units="BOOL" Index="0">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_on_nose" NodeName="SOUND_FX_G6_AVIONICS" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" SimVar="ELECTRICAL BUS VOLTAGE" Units="ENUM" Index="51">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range LowerBound="18" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="batt_power_on_room" NodeName="SOUND_FX_G6_AVIONICS" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="2" SimVar="ELECTRICAL BUS VOLTAGE" Units="ENUM" Index="51">
+	  <WwiseRTPC SimVar="ELECTRICAL RELAY POWERED" Units="BOOL" Index="39" RTPCName="SIMVAR_ELECTRICAL_MASTER_BATTERY_INTERPOLATION_A20_R40" />
+      <Range LowerBound="8" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cabin_power_on" NodeName="SOUND_FX_G6_CABIN" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="1" SimVar="CIRCUIT ON" Units="BOOL" Index="'CABIN_PWR'_n">
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cabin_power_off" NodeName="SOUND_FX_G6_CABIN" Continuous="false"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="0" SimVar="CIRCUIT ON" Units="BOOL" Index="'CABIN_PWR'_n">
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<!-- Forward Recirc Fan Node-->
+    <Sound WwiseData="true" WwiseEvent="recirc_fan" NodeName="SOUND_FX_G6_CABIN" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="3" SimVar="CIRCUIT ON" Units="BOOL" Index="'L_RECIRC_FAN'_n">
+	  <Range LowerBound="1"/>
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<!-- Mid Cabin Recirc Fan Node-->
+    <Sound WwiseData="true" WwiseEvent="recirc_fan" NodeName="SOUND_FX_G6_CABIN" Continuous="true"  ContinuousStopDelay="0.2" FadeOutType="2" FadeOutTime="3" SimVar="CIRCUIT ON" Units="BOOL" Index="'R_RECIRC_FAN'_n">
+	  <Range LowerBound="1"/>
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+
+	<!-- ~~~ ACMPs ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="acmp_3b" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="26" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="acmp_3b_off" FadeOutType="2" FadeOutTime="1" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="26" ContinuousStopDelay="0.5" Breakonstop="True" Continuous="false" >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+
+	<!-- ~~~ Hydraulics  ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_1a_on" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="41" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true" >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="HYD_PRESS_1" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_1a_off" FadeOutType="2" FadeOutTime="1" NodeName="SOUND_FX_G6_HYDRAULICS"  SimVar="CIRCUIT ON" Units="BOOL" Index="41" ContinuousStopDelay="0.5" Breakonstop="True" Continuous="false" >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="HYD_PRESS_1" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_2a_on" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="42" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true" >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="HYD_PRESS_2" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_2a_off" FadeOutType="2" FadeOutTime="1" NodeName="SOUND_FX_G6_HYDRAULICS"  SimVar="CIRCUIT ON" Units="BOOL" Index="42" ContinuousStopDelay="0.5" Breakonstop="True" Continuous="false" >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="HYD_PRESS_2" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_3a_on" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="25" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true" >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	  <WwiseRTPC LocalVar="HYD_PRESS_3" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_3a_off" FadeOutType="2" FadeOutTime="1" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="25" ContinuousStopDelay="0.5" Breakonstop="True" Continuous="false" >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+	   <WwiseRTPC LocalVar="HYD_PRESS_3" Units="PSI" Index="0" RTPCName="HYDRAULIC_PRESSURE" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_pressure_loaded_L" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="HYDRAULIC ACTUATOR PRESSURE" Units="PSI" Index="'L_AILERON'_n" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range LowerBound="2000" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="hydraulic_pressure_loaded_R" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="HYDRAULIC ACTUATOR PRESSURE" Units="PSI" Index="'R_AILERON'_n" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range LowerBound="2000" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="hydraulic_fluid_transfer_small" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="BRAKE_FLUID_TRANSFER_ACTIVE" Units="NUMBER" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range LowerBound="1" UpperBound="1.1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="hydraulic_fluid_transfer_large" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="BRAKE_FLUID_TRANSFER_ACTIVE" Units="NUMBER" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" >
+      <Range LowerBound="2" UpperBound="2.1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="nws_unlock" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_NOSE_GEAR" LocalVar="TOGGLE_NOSE_STEER" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false"  >
+      <Range LowerBound="1" />
+		<Requires LocalVar="HYD_PRESS_3" Units="PSI" Index="0">
+			<Range LowerBound="1800"  />
+		</Requires>
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="gear_handle_solenoid" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" LocalVar="SWITCH_GEAR_DOWN_LOCK" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false" ChangedOnly="true" >
+    </Sound>
+
+	<!-- SYSTEM -->
+
+	<Sound WwiseData="true" WwiseEvent="bleed_air_flow_l" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" LocalVar="INI_BLEED_PSI_L" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+		<WwiseRTPC LocalVar="INI_BLEED_PSI_L" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="BLEED_AIR_PSI" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="bleed_air_flow_r" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_CABIN" LocalVar="INI_BLEED_PSI_R" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"   >
+      <Range LowerBound="1" />
+		<WwiseRTPC LocalVar="INI_BLEED_PSI_R" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="BLEED_AIR_PSI" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" RTPCName="SIMVAR_TURB_ENG_N1" />
+		<WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cockpit_trim_gaspers" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" LocalVar="INI_TRIM_VLV_CKPT" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC SimVar="TURB ENG N1"  Units="percent" Index="1" Derived="True" RTPCAttackTime="0.5" RTPCReleaseTime="1.5" RTPCName="SIMVAR_TURB_ENG_N1_DERIVED" />
+	  <WwiseRTPC LocalVar="INI_TRIM_VLV_CKPT" Units="PERCENT" Index="0" RTPCAttackTime="0.2" RTPCReleaseTime="1" RTPCName="TRIM_AIR_FLOW" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cabin_fwd_trim_air" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_CAB_GALLEY" LocalVar="INI_TRIM_VLV_FWD" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_TRIM_VLV_FWD" Units="PERCENT" Index="0" RTPCAttackTime="0.2" RTPCReleaseTime="1" RTPCName="TRIM_AIR_FLOW" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cabin_aft_trim_air" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_CABIN" LocalVar="INI_TRIM_VLV_AFT" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_TRIM_VLV_AFT" Units="PERCENT" Index="0" RTPCAttackTime="0.2" RTPCReleaseTime="1" RTPCName="TRIM_AIR_FLOW" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_left_flow" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_PACK_L" LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC  LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_right_flow" FadeOutType="2" FadeOutTime="3" NodeName="SOUND_FX_G6_PACK_R"  LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_ext" FadeOutType="2" FadeOutTime="0.5" NodeName="SOUND_FX_G6_PACK_L"  LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC  LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT OVER 100" Index="0" RTPCName="SIMVAR_EXIT_OPEN" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_ext" FadeOutType="2" FadeOutTime="0.5" NodeName="SOUND_FX_G6_PACK_L" LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT OVER 100" Index="0" RTPCName="SIMVAR_EXIT_OPEN" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_ext_OFF" FadeOutType="2" FadeOutTime="0.2" NodeName="SOUND_FX_G6_PACK_L" LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Continuous="false" Breakonstop="false"  >
+      <Range UpperBound="10" />
+	  <WwiseRTPC LocalVar="INI_PACK_2_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT OVER 100" Index="0" RTPCName="SIMVAR_EXIT_OPEN" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="packs_ext_OFF" FadeOutType="2" FadeOutTime="0.2" NodeName="SOUND_FX_G6_PACK_L" LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Continuous="false" Breakonstop="false"  >
+      <Range UpperBound="10" />
+	  <WwiseRTPC LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT OVER 100" Index="0" RTPCName="SIMVAR_EXIT_OPEN" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="packs_intake" FadeOutType="2" FadeOutTime="1" NodeName="SOUND_FX_G6_TAIL_INTAKE"  LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC  LocalVar="INI_PACK_1_FLOW" Units="PERCENT" Index="0" RTPCAttackTime="1" RTPCReleaseTime="3" RTPCName="PACKS_FLOW" />
+	  <WwiseRTPC SimVar="INTERACTIVE POINT OPEN" Units="PERCENT OVER 100" Index="0" RTPCName="SIMVAR_EXIT_OPEN" />
+    </Sound>
+
+	<!-- Preflight Inspection Foleys ========================================================================================== -->
+	<Sound WwiseData="true" WwiseEvent="wheel_chock_type_1" SharedPackageName="Asobo_Preflight" Continuous="false" SimVar="COVER ON" Units="BOOLEAN" Index="0">
+		<TriggerValue Value="0" Downward="true"/>
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="engine_cover_type_2" SharedPackageName="Asobo_Preflight" Continuous="false" SimVar="COVER ON" Units="BOOLEAN" Index="1">
+		<TriggerValue Value="0" Downward="true"/>
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="pitot_cover_type_1" SharedPackageName="Asobo_Preflight" Continuous="false" SimVar="COVER ON" Units="BOOLEAN" Index="2">
+		<TriggerValue Value="0" Downward="true"/>
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="static_port_cover_type_1" SharedPackageName="Asobo_Preflight" Continuous="false" SimVar="COVER ON" Units="BOOLEAN" Index="3">
+		<TriggerValue Value="0" Downward="true"/>
+	</Sound>
+	<Sound WwiseData="true" WwiseEvent="antenna_cover_type_1" SharedPackageName="Asobo_Preflight" Continuous="false" SimVar="COVER ON" Units="BOOLEAN" Index="5">
+		<TriggerValue Value="0" Downward="true"/>
+	</Sound>
+
+	<!-- ~~~ RAT DEPLOYMENT ~~~ -->
+
+
+	<Sound WwiseData="true" WwiseEvent="RAT_DEPLOYED" FadeOutType="2" FadeOutTime="0.3" NodeName="EXT_RAT_STRUT" LocalVar="RAT_TEST" Units="PERCENT" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="RAT_TEST" Units="BOOL" Index="0" RTPCAttackTime="3" RTPCReleaseTime="1" RTPCName="RAT_RPM" />
+    </Sound>
+
+	<!-- ~~~ FUEL PUMPS ~~~ -->
+
+	<Sound WwiseData="true" WwiseEvent="fuel_pump_resonance_on" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="5" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="fuel_pump_resonance_off" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="5" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false"  >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<Sound WwiseData="true" WwiseEvent="fuel_pump_resonance_on" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="9" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="fuel_pump_resonance_off" FadeOutType="2" FadeOutTime="0.3" NodeName="SOUND_FX_G6_HYDRAULICS" SimVar="CIRCUIT ON" Units="BOOL" Index="9" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false"  >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+	<!-- ~~~ AUX VAC PUMP ~~~ -->
+	<Sound WwiseData="true" WwiseEvent="vac_pump_resonance_on" FadeOutType="2" FadeOutTime="0.1" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="INI_AUX_VAC_PUMP_ACTIVE" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="true"  >
+      <Range LowerBound="1" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="vac_pump_resonance_off" FadeOutType="2" FadeOutTime="0.5" NodeName="SOUND_FX_G6_HYDRAULICS" LocalVar="INI_AUX_VAC_PUMP_ACTIVE" Units="BOOL" Index="0" ContinuousStopDelay="0.5" Breakonstop="false" Continuous="false"  >
+      <Range UpperBound="0" />
+	  <WwiseRTPC LocalVar="INI_SOUND_TOGGLE_NOISE_CANCELLATION" Units="BOOL" Index="0" RTPCName="INI_TOGGLE_NC" />
+    </Sound>
+
+		
+	<!-- Animations -->
+
+	<Sound WwiseData="true" WwiseEvent="MASTER_BATTERY_SWITCH" FadeOutType="2" FadeOutTime="0.2" LocalVar="TOGGLE_BAT_MASTER" NodeName="TOGGLE_BAT_MASTER" Units="ENUM" ChangedOnly="true" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+    </Sound>
+
+
+	<Sound WwiseData="true" WwiseEvent="cover_open" FadeOutType="2" FadeOutTime="0.2" Animation="LDG_ALTN_GEAR_GUARD" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="cover_close" FadeOutType="2" FadeOutTime="0.2" Animation="LDG_ALTN_GEAR_GUARD" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="cover_open" FadeOutType="2" FadeOutTime="0.2" Animation="ALT_FLAP_GUARD" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="cover_close" FadeOutType="2" FadeOutTime="0.2" Animation="ALT_FLAP_GUARD" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="side_table_open" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_CPT" Model="Interior" NodeName="FCU_OUTBD_BRT_1" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="0.001" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="side_table_close" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_CPT" Model="Interior" NodeName="FCU_OUTBD_BRT_1" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="side_table_open" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_FO" Model="Interior" NodeName="FO_TRAY_DUMMY" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="0.001" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="side_table_close" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_FO" Model="Interior" NodeName="FO_TRAY_DUMMY" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="tray_table_open" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_CPT" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="0.001" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="tray_table_close" FadeOutType="2" FadeOutTime="0.2" Animation="TRAY_CPT" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_open" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_1_Door_001" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_close" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_1_Door_001" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_open" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_1_Door_002" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_close" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_1_Door_002" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_open" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_2_Door_001" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_close" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_2_Door_001" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_open" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_2_Door_002" SimAttachmentAlias="Interior" ViewPoint="Inside"  ContinuousStopDelay="0.5" Continuous="false" >
+      <Range LowerBound="1" />
+    </Sound>
+	<Sound WwiseData="true" WwiseEvent="lavatory_door_close" FadeOutType="2" FadeOutTime="0.2" Animation="AFT_Lavatory_2_Door_002" SimAttachmentAlias="Interior" ViewPoint="Inside" ContinuousStopDelay="0.5" Continuous="false" >
+      <Range UpperBound="0" />
+    </Sound>
+
+
+	<!-- Cabin Buttons -->
+
+
+	<Sound WwiseEvent="cabin_table_setting" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="CAB_ACC_SET_HIT_1" ChangedOnly="true"  Units="BOOL" NodeName="KNOB_PAX_OXY_SEL" Continuous="false" >
+	</Sound>
+
+	<Sound WwiseEvent="cabin_table_setting" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="CAB_ACC_SET_HIT_2" Units="BOOL" ChangedOnly="true" NodeName="KNOB_PAX_OXY_SEL" Continuous="false" >
+	</Sound>
+	
+	<Sound WwiseEvent="cabin_table_setting_VIP" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="CAB_ACC_SET_HIT_3" Units="BOOL" NodeName="KNOB_PAX_OXY_SEL" ChangedOnly="true" Continuous="false" >
+	</Sound>
+
+
+	
+	<Sound WwiseEvent="the_most_important_sound" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="INI_TOILET_1" Units="BOOL" NodeName="Cab_FurnLavs_ButtonB_000" Continuous="false">
+	 <Range LowerBound="1" />
+	</Sound>
+		
+	<Sound WwiseEvent="the_most_important_sound" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="INI_TOILET_2" Units="BOOL" NodeName="Cab_FurnLavs_ButtonB_001" Continuous="false">
+	 <Range LowerBound="1" />
+	</Sound>
+
+
+
+	<!-- OXYGEN TEST - AIRFLOW -->
+
+	<Sound WwiseEvent="crew_oxy_test_push" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_TEST_1" Units="BOOL" NodeName="BUTTON_OXY_TEST_1" Continuous="false">
+	 <Range LowerBound="1" />
+	</Sound>
+	<Sound WwiseEvent="crew_oxy_test_release" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_TEST_1" Units="BOOL" NodeName="BUTTON_OXY_TEST_1" Continuous="false">
+	 <Range UpperBound="0" />
+	</Sound>
+
+	<Sound WwiseEvent="crew_oxy_flow" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_MASK_TEST_1" Units="BOOL" NodeName="BUTTON_OXY_TEST_1" Continuous="true">
+	 <Range LowerBound="1" />
+	</Sound>
+
+	<Sound WwiseEvent="crew_oxy_test_push" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_TEST_2" Units="BOOL" NodeName="BUTTON_OXY_MASK_TEST_2" Continuous="false">
+	 <Range LowerBound="1" />
+	</Sound>
+	<Sound WwiseEvent="crew_oxy_test_release" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_TEST_2" Units="BOOL" NodeName="BUTTON_OXY_MASK_TEST_2" Continuous="false">
+	 <Range UpperBound="0" />
+	</Sound>
+
+	<Sound WwiseEvent="crew_oxy_flow" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="BUTTON_OXY_MASK_TEST_2" Units="BOOL" NodeName="BUTTON_OXY_MASK_TEST_2" Continuous="true">
+	 <Range LowerBound="1" />
+	</Sound>
+
+	<Sound WwiseEvent="WINDSHIELD_HEAT_MED_KNOB" WwiseData="true" FadeOutType="2" FadeOutTime="0.2" LocalVar="KNOB_PAX_OXY_SEL" Units="ENUM" NodeName="KNOB_PAX_OXY_SEL" ChangedOnly="true" Continuous="false">
+	</Sound>
+
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_BAT_HOT_BUS_TO_BAT_1_BUS" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_DC_ESS_BUS_TO_BAT_BUS"  NodeName="SOUND_FX_G6_CABIN"  Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_BAT_BUS_TO_DC_EMERGENCY_BUS"  NodeName="SOUND_FX_G6_CABIN"  Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GEN_1_BUS_TO_GLC_1"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GTC_7_1_TO_GLC_1"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GEN_2_BUS_TO_GLC_2"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GTC_10_2_TO_GLC_2"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GEN_3_BUS_TO_GLC_3"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GTC_6_3_TO_GLC_3"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GEN_4_BUS_TO_GLC_4"  NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_GTC_5_4_TO_GLC_4" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_EXT_PWR_AC_BUS_TO_EPLC_APULC" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_APU_GEN_BUS_TO_EPLC_APULC"  NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_EXT_PWR_AC_TO_EXT_PWR_AC_BUS" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_EXT_PWR_TO_EXT_PWR_BUS" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_EXT_PWR_BUS_TO_EPC_BUS" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_APU_BAT_BUS_TO_EPC_BUS" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_AC_BUS_1A_TO_ETTC" NodeName="SOUND_FX_G6_CABIN" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_AC_ESS_BUS_TO_ETTC" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_AC_BUS_4_TO_RATLC" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+	<Sound WwiseData="true" WwiseEvent="relay_click" LocalVar="INI_RELAY_RAT_GEN_BUS_TO_RATLC" NodeName="SOUND_FX_G6_COCKPIT_SCREENS" Continuous="false" ChangedOnly="true" />
+
+
+	<Sound WwiseData="true" WwiseEvent="alert_APdisconnect" FadeOutType="2" FadeOutTime="0" LocalVar="alert_APdisconnect" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_APdisconnect_Loop" FadeOutType="2" FadeOutTime="0" LocalVar="alert_APdisconnect_Loop" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_double_Cchord" FadeOutType="2" FadeOutTime="0" LocalVar="alert_double_Cchord" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_Cchord" FadeOutType="2" FadeOutTime="0" LocalVar="alert_Cchord" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_10ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_10ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_20ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_20ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_30ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_30ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_40ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_40ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_50ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_50ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_100ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_100ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_200ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_200ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_300ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_300ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_400ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_400ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_500ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_500ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_1000ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_1000ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_2500ft" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_2500ft" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_aprmin" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_aprmin" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_bankangle_x2" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_bankangle_x2" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_bapba" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_bapba" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_bnkang" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_bnkang" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_ctntrn" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_ctntrn" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_dspds" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_dspds" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_hardgs" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_hardgs" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_minmin" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_minmin" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_mins" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_mins" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_pup" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_pup" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_sirwsh" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_sirwsh" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_snk" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_snk" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_softgs" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_softgs" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_tlflap" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_tlflap" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_tlgear" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_tlgear" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_tltrn" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_tltrn" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_trn" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_trn" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_trntrn" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_trntrn" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_trntrnpup" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_trntrnpup" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_wwpup" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_wwpup" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_advisory_chime" FadeOutType="2" FadeOutTime="0" LocalVar="alert_global_advisory_chime" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+ 	<Sound WwiseData="true" WwiseEvent="alert_apu_fire" FadeOutType="2" FadeOutTime="0" LocalVar="alert_apu_fire" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_aural_warn_test_1" FadeOutType="2" FadeOutTime="0" LocalVar="alert_aural_warn_test_1" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_emergency_descent_aural" FadeOutType="2" FadeOutTime="0" LocalVar="alert_emergency_descent_aural" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_gear_bay_overheat" FadeOutType="2" FadeOutTime="0" LocalVar="alert_gear_bay_overheat" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_global_stall_tone" FadeOutType="2" FadeOutTime="0" LocalVar="alert_global_stall_tone" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_global_warning" FadeOutType="2" FadeOutTime="0" LocalVar="alert_global_warning" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_l_eng_fire" FadeOutType="2" FadeOutTime="0" LocalVar="alert_l_eng_fire" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_no_takeoff" FadeOutType="2" FadeOutTime="0" LocalVar="alert_no_takeoff" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_r_eng_fire" FadeOutType="2" FadeOutTime="0" LocalVar="alert_r_eng_fire" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_smoke" FadeOutType="2" FadeOutTime="0" LocalVar="alert_smoke" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_stall_aural" FadeOutType="2" FadeOutTime="0" LocalVar="alert_stall_aural" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_trim_in_motion" FadeOutType="2" FadeOutTime="0" LocalVar="alert_trim_in_motion" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="false" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="SINGLE_CHIME" FadeOutType="2" FadeOutTime="0" LocalVar="alert_single_chime" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="DOUBLE_CHIME" FadeOutType="2" FadeOutTime="0" LocalVar="alert_double_chime" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_altitude" FadeOutType="2" FadeOutTime="0" LocalVar="alert_altitude" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_aural_warn_test_2" FadeOutType="2" FadeOutTime="0" LocalVar="alert_aural_warn_test_2" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_appr_dh" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_appr_dh" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_egpws_dh" FadeOutType="2" FadeOutTime="0" LocalVar="alert_egpws_dh" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_acars_message" FadeOutType="2" FadeOutTime="0" LocalVar="alert_acars_message" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_autothrottle" FadeOutType="2" FadeOutTime="0" LocalVar="alert_autothrottle" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_autothrottle_loop" FadeOutType="2" FadeOutTime="0" LocalVar="alert_autothrottle_loop" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_tcas_system_test_ok" FadeOutType="2" FadeOutTime="0" LocalVar="alert_tcas_system_test_ok" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_overspeed" FadeOutType="2" FadeOutTime="0" LocalVar="alert_overspeed" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="alert_gear_warn" FadeOutType="2" FadeOutTime="0" LocalVar="alert_gear_warning" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+
+	<Sound WwiseData="true" WwiseEvent="yoke_stick_shake_L" FadeOutType="2" FadeOutTime="0" LocalVar="yoke_stick_shake_L" NodeName="YOKE_BASE_1"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="yoke_stick_shake_R" FadeOutType="2" FadeOutTime="0" LocalVar="yoke_stick_shake_R" NodeName="YOKE_BASE_2"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="yoke_stick_shake_L_off" FadeOutType="2" FadeOutTime="0" LocalVar="yoke_stick_shake_L" NodeName="YOKE_BASE_1"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range UpperBound="0" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="yoke_stick_shake_R_off" FadeOutType="2" FadeOutTime="0" LocalVar="yoke_stick_shake_R" NodeName="YOKE_BASE_2"  BreakOnStop="true" Units="BOOL" Index="0" Continuous="false" ContinuousStopDelay="1"><Range UpperBound="0" /></Sound>
+
+	<Sound WwiseData="true" WwiseEvent="attendant_welcome" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CAB_GALLEY"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="1" UpperBound="1.9" /><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="attendant_seating" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CABIN"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="2" UpperBound="2.9" /><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="attendant_refreshments" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CABIN"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="3" UpperBound="3.9"/><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="attendant_preparing_for_departure" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CABIN"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="4" UpperBound="4.9" /><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="attendant_after_landing" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CABIN"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="5" UpperBound="5.9"/><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="attendant_farewell" FadeOutType="2" FadeOutTime="0" LocalVar="attendant_narration" NodeName="SOUND_FX_G6_CABIN"  BreakOnStop="true" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="6" UpperBound="6.9"/><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	
+	<Sound WwiseData="true" WwiseEvent="attendant_boarding_complete" FadeOutType="2" FadeOutTime="0" LocalVar="ini_boarding_state" NodeName="SOUND_FX_G6_COCKPIT_SCREENS"  BreakOnStop="false" Units="ENUM" Index="0" Continuous="false" ContinuousStopDelay="1"><Range LowerBound="2"/><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="boarding_effects" FadeOutType="2" FadeOutTime="2" LocalVar="ini_boarding_state" NodeName="SOUND_FX_G6_CAB_GALLEY"  BreakOnStop="false" Units="ENUM" Index="0" Continuous="true" ContinuousStopDelay="1"><Range LowerBound="1" UpperBound="1.9"/><WwiseRTPC LocalVar="INI_CABIN_TIME_OF_DAY" Units="ENUM" Index="0" RTPCName="TIME_OF_DAY" /></Sound>
+	
+
+	<!-- ################# Cabin Dining ################# -->
+	<!-- ~~~ iPad (passenger) - 200 ms pulses, fire on 0->1 ~~~ -->
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_menu_open" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_MENU_OPEN" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_food_confirmed" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_FOOD_CONFIRMED" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_drink_confirmed" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_DRINK_CONFIRMED" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+
+	<!-- ~~~ Cabin service ~~~ -->
+	<Sound WwiseData="true" WwiseEvent="cabin_galley_preparing" FadeOutType="2" FadeOutTime="0.3" LocalVar="INI_CABIN_SND_GALLEY_PREPARING" NodeName="SOUND_FX_G6_CAB_GALLEY" Units="BOOL" Index="0" Continuous="true" ContinuousStopDelay="0.1"><Range LowerBound="1" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_served" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_SERVED" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_cleared" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_CLEARED" NodeName="SOUND_FX_G6_CABIN" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+
+	<Sound WwiseData="true" WwiseEvent="cabin_dining_served_ipad_confirm" FadeOutType="2" FadeOutTime="0" LocalVar="INI_CABIN_SND_GALLEY_PREPARING" NodeName="Cab_FAP_1" BreakOnStop="true" Units="BOOL" Index="0" Continuous="false"><TriggerValue Value="1" Upward="True" /></Sound>
+
+	<Sound WwiseData="true" WwiseEvent="tablet_tap" FadeOutType="2" FadeOutTime="0" LocalVar="SOUND_SCREEN_TAP" NodeName="Cab_FAP_1" BreakOnStop="true" Units="BOOL" Index="0" Continuous="true"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="tablet_tap" FadeOutType="2" FadeOutTime="0" LocalVar="SOUND_SCREEN_TAP" NodeName="Cab_EFO_1" BreakOnStop="true" Units="BOOL" Index="0" Continuous="true"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="tablet_tap" FadeOutType="2" FadeOutTime="0" LocalVar="SOUND_SCREEN_TAP" NodeName="EFB_L" BreakOnStop="true" Units="BOOL" Index="0" Continuous="true"><TriggerValue Value="1" Upward="True" /></Sound>
+	<Sound WwiseData="true" WwiseEvent="tablet_tap" FadeOutType="2" FadeOutTime="0" LocalVar="SOUND_SCREEN_TAP" NodeName="EFB_R" BreakOnStop="true" Units="BOOL" Index="0" Continuous="true"><TriggerValue Value="1" Upward="True" /></Sound>
+
+
+
+
+
+</SimVarSounds>
+
+
+
+</SoundInfo>
+
+
+
+<!--
+                             _       _     _
+                            (_)     | |   | |
+   ___ ___  _ __  _   _ _ __ _  __ _| |__ | |_
+  / __/ _ \| '_ \| | | | '__| |/ _` | '_ \| __|
+ | (_| (_) | |_) | |_| | |  | | (_| | | | | |_
+  \___\___/| .__/ \__, |_|  |_|\__, |_| |_|\__|
+           | |     __/ |        __/ |
+           |_|    |___/        |___/
+
+2026 Echo 19 Audio Production, LLC. All rights reserved.
+
+
+
+-->

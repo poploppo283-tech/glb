@@ -1,0 +1,438 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_FCP_PBA">
+		<DefaultTemplateParameters>
+			<NODE_ID/>
+			<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Heading_Template</ASOBO_TEMPLATE>
+		</DefaultTemplateParameters>
+		<UseTemplate Name="#ASOBO_TEMPLATE#">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<DONT_APPEND_ID>True</DONT_APPEND_ID>
+			<NO_INDICATOR>True</NO_INDICATOR>
+			<NO_TEXT_EMISSIVE>True</NO_TEXT_EMISSIVE>
+		</UseTemplate>
+		<UseTemplate Name="G6000_FCP_LEGEND">
+			<NODE_ID>#NODE_ID#_SEQ1</NODE_ID>
+		</UseTemplate>
+	</Template>
+	<Template Name="G6000_FCP_LEGEND">
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:XMLVAR_LTS_Test) if{ 10 } els{ (L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 * }</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_FCP_LAMP">
+		<DefaultTemplateParameters>
+			<MIN_EMISSIVE>1</MIN_EMISSIVE>
+			<MAX_EMISSIVE>10</MAX_EMISSIVE>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>
+					#LAMP_CODE# (L:XMLVAR_LTS_Test) or
+					(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)
+					(A:LIGHT POTENTIOMETER:5, Percent over 100) *
+					#MAX_EMISSIVE# *
+					#MIN_EMISSIVE# max
+					*
+					(A:CIRCUIT ON:&apos;FCP&apos;_n, Bool) *
+				</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_AP_PANEL">
+		<Component ID="FCP_MODES">
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_FlightDirector_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_FD_1</NODE_ID>
+				<FD_TOGGLE_CONDITION>1</FD_TOGGLE_CONDITION>
+				<ID>1</ID>
+				<ON_WHEN_AP_MODE_TURNED_ON>True</ON_WHEN_AP_MODE_TURNED_ON>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_FlightDirector_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_FD_2</NODE_ID>
+				<FD_TOGGLE_CONDITION>2</FD_TOGGLE_CONDITION>
+				<ID>2</ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Autopilot_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_AP</NODE_ID>
+				<ON_AP_MASTER_SWITCH>YD_ON</ON_AP_MASTER_SWITCH>
+				<WWISE_EVENT>test</WWISE_EVENT>
+				<WWISE_EVENT_1>test</WWISE_EVENT_1>
+				<WWISE_EVENT_2>test</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_YawDamper_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_YD</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Heading_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_HDG</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Navigation_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_NAV</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Approach_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_APPR</NODE_ID>
+				<SIMVAR_TO_WATCH_0>AUTOPILOT APPROACH HOLD</SIMVAR_TO_WATCH_0>
+				<SIMVAR_TO_WATCH_1>AUTOPILOT GLIDESLOPE HOLD</SIMVAR_TO_WATCH_1>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_BackCourse_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_BC</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Bank_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_BANK</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_VerticalSpeed_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_VS</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_AUTOPILOT_Push_Template">
+				<NODE_ID>BUTTON_FCP_FLC</NODE_ID>
+				<ANIM_NAME>BUTTON_FCP_FLC</ANIM_NAME>
+				<DONT_APPEND_ID>True</DONT_APPEND_ID>
+				<NO_INDICATOR>True</NO_INDICATOR>
+				<NO_TEXT_EMISSIVE>True</NO_TEXT_EMISSIVE>
+				<DEFAULT_NAME>FlightLevelChange</DEFAULT_NAME>
+				<TT_DESCRIPTION_ID>@TT_Package.AUTOPILOT_PUSH_FLIGHTLEVELCHANGE_ACTION_SET</TT_DESCRIPTION_ID>
+				<TOOLTIP_TITLE>@TT_Package.AUTOPILOT_PUSH_FLIGHTLEVELCHANGE_TITLE</TOOLTIP_TITLE>
+				<SIMVAR_TO_WATCH_0>AUTOPILOT FLIGHT LEVEL CHANGE</SIMVAR_TO_WATCH_0>
+				<GET_STATE_EXTERNAL>(A:AUTOPILOT FLIGHT LEVEL CHANGE, Bool) sp0</GET_STATE_EXTERNAL>
+				<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+				<SET_STATE_EXTERNAL>(&gt;K:FLIGHT_LEVEL_CHANGE)</SET_STATE_EXTERNAL>
+				<BTN_ID>FLC_Button</BTN_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LEGEND">
+				<NODE_ID>BUTTON_FCP_FLC_SEQ1</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Altitude_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_ALT</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_PBA">
+				<ASOBO_TEMPLATE>ASOBO_AUTOPILOT_Push_Vertical_Navigation_Template</ASOBO_TEMPLATE>
+				<NODE_ID>BUTTON_FCP_VNAV</NODE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_CPL">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_FCP_cpl</NODE_ID>
+				<H_EVENT>INI_PUSH_CPL</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_FCP_cpl</HOLD_SIMVAR>
+				<WWISE_EVENT_1>front_ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>front_ap_plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LEGEND">
+				<NODE_ID>BUTTON_FCP_cpl_SEQ1</NODE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_LEGEND_BACKLIGHT">
+			<UseTemplate Name="G6000_FCP_LEGEND">
+				<NODE_ID>PUSH_FCP_HDG_SYNC_SEQ1</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LEGEND">
+				<NODE_ID>PUSH_FCP_SPEED_SEL_SEQ1</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LEGEND">
+				<NODE_ID>PUSH_FCP_ALT_SYNC_SEQ1</NODE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_SEQ2_LAMPS">
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_AP_L_SEQ2</NODE_ID>
+				<LAMP_CODE>(A:AUTOPILOT MASTER, Bool) (L:INI_AFCS_SWITCH, number) 1 == and</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_AP_R_SEQ2</NODE_ID>
+				<LAMP_CODE>(A:AUTOPILOT MASTER, Bool) (L:INI_AFCS_SWITCH, number) 2 == and</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_YD_L_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:INI_YD_1_ACTIVE, Bool) 1 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_YD_R_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:INI_YD_2_ACTIVE, Bool) 1 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_cpl_L_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:BUTTON_FCP_cpl_SEQ1, Bool) !</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_cpl_R_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:BUTTON_FCP_cpl_SEQ1, Bool)</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_HDG_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:WTAP_Lateral_Active_Mode, number) 4 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_NAV_SEQ2</NODE_ID>
+				<LAMP_CODE>
+					(L:WTAP_Lateral_Active_Mode, number) sp0
+					(L:WTAP_Lateral_Armed_Mode, number) sp1
+					l0 3 == l0 5 == or l0 6 == or l0 9 == or
+					l1 3 == or l1 5 == or l1 6 == or l1 9 == or
+					(L:INI_FCP_APPR_LAMP, Bool) ! and
+				</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_APPR_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:INI_FCP_APPR_LAMP, Bool)</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_BC_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:WTAP_Lateral_Active_Mode, number) 7 == (L:WTAP_Lateral_Armed_Mode, number) 7 == or</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_BANK_SEQ2</NODE_ID>
+				<LAMP_CODE>(A:AUTOPILOT MAX BANK ID, number) 1 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_VS_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:WTAP_Vertical_Active_Mode, number) 2 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_FLC_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:WTAP_Vertical_Active_Mode, number) 3 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_ALT_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:WTAP_Vertical_Active_Mode, number) 4 ==</LAMP_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_FCP_LAMP">
+				<NODE_ID>BUTTON_FCP_VNAV_SEQ2</NODE_ID>
+				<LAMP_CODE>(L:XMLVAR_VNAVButtonValue, Bool)</LAMP_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_EDM">
+			<UseTemplate Name="INI_2STATE_SWITCH_GUARDED_EMISSIVE_H_EVENT">
+				<NODE_ID>BUTTON_FCP_EDM</NODE_ID>
+				<NODE_ID_GUARD>BUTTON_FCP_EDM_GUARD</NODE_ID_GUARD>
+				<HELD>True</HELD>
+				<H_EVENT>BUTTON_FCP_EDM</H_EVENT>
+				<HOLD_SIMVAR>L:BUTTON_FCP_EDM</HOLD_SIMVAR>
+				<WWISE_EVENT_1>front_ap_plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>front_ap_plastic_push_button_backward</WWISE_EVENT_2>
+				<GUARD_WWISE_EVENT_1>fe_slat_lock_small_cover_button_up</GUARD_WWISE_EVENT_1>
+				<GUARD_WWISE_EVENT_2>fe_slat_lock_small_cover_button_down</GUARD_WWISE_EVENT_2>
+			</UseTemplate>
+			<Component ID="BUTTON_FCP_EDM_SEQ1" Node="BUTTON_FCP_EDM_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<EMISSIVE_CODE>(L:BUTTON_FCP_EDM_SEQ1)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="FCP_HDG_KNOB">
+			<UseTemplate Name="ASOBO_AUTOPILOT_Knob_Heading_Template">
+				<NODE_ID>ROTARY_FCP_HDG_SEL</NODE_ID>
+				<ANIM_NAME>ROTARY_FCP_HDG_SEL</ANIM_NAME>
+				<ANIM_NAME_KNOB>ROTARY_FCP_HDG_SEL</ANIM_NAME_KNOB>
+				<ANIM_NAME_PUSH>PUSH_FCP_HDG_SYNC</ANIM_NAME_PUSH>
+				<TYPE>INI_TRACK_SYNC</TYPE>
+				<ADDITIONAL_EVENT_TYPE>PUSH</ADDITIONAL_EVENT_TYPE>
+				<BTN_ID_EXTERNAL>Heading_Sync</BTN_ID_EXTERNAL>
+				<BTN_SET_STATE_EXTERNAL>(A:PLANE HEADING DEGREES MAGNETIC, degrees) near dnor (&gt;K:HEADING_BUG_SET)</BTN_SET_STATE_EXTERNAL>
+				<TT_DESCRIPTION_ID_BTN>@TT_Package.AUTOPILOT_KNOB_HEADING_ACTION_SET_PUSH</TT_DESCRIPTION_ID_BTN>
+				<OVERRIDE_PUSH_ANIM_CODE>(O:_PushAnimVar) 0 &gt; if{ 100 (&gt;O:_IniPushAnim) } els{ (O:_IniPushAnim) 12 - 0 max (&gt;O:_IniPushAnim) } (O:_IniPushAnim)</OVERRIDE_PUSH_ANIM_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_ALT_KNOB">
+			<UseTemplate Name="ASOBO_AUTOPILOT_Knob_Altitude_Template">
+				<NODE_ID>ROTARY_FCP_ALT_SEL</NODE_ID>
+				<ANIM_NAME>ROTARY_FCP_ALT_SEL</ANIM_NAME>
+				<ANIM_NAME_KNOB>ROTARY_FCP_ALT_SEL</ANIM_NAME_KNOB>
+				<ANIM_NAME_PUSH>PUSH_FCP_ALT_SYNC</ANIM_NAME_PUSH>
+				<PUSH/>
+				<ALT_PUSH_TYPE>ALT_FINE_TUNE</ALT_PUSH_TYPE>
+				<PUSH_ANIM_HANDLED_SEPARATELY/>
+				<OVERRIDE_PUSH_ANIM_CODE>(L:XMLVAR_Autopilot_Altitude_Increment) 100 == 100 *</OVERRIDE_PUSH_ANIM_CODE>
+				<DYN_INCREMENT_INIT>1000</DYN_INCREMENT_INIT>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>PUSH_FCP_ALT_SYNC</ANIM_NAME>
+				<ANIM_CODE>(L:XMLVAR_Autopilot_Altitude_Increment) 100 == 100 *</ANIM_CODE>
+				<ANIM_LAG>800</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>2</FREQUENCY>
+				<UPDATE_CODE>
+					(O:_FcpAltIncInit) ! (E:SIMULATION TIME, seconds) 2 &gt; and if{
+						1000 (&gt;L:XMLVAR_Autopilot_Altitude_Increment)
+						1 (&gt;O:_FcpAltIncInit)
+					}
+				</UPDATE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_X_STATES_KNOB">
+				<NODE_ID>ROTARY_FCP_ALT_MODE</NODE_ID>
+				<ANIM_NAME>ROTARY_FCP_ALT_MODE</ANIM_NAME>
+				<KNOB_VAR>INI_ALT_KNOB_MODE</KNOB_VAR>
+				<NUM_STATES>2</NUM_STATES>
+				<SET_STATE_0>0 (&gt;L:INI_ALT_KNOB_MODE)</SET_STATE_0>
+				<SET_STATE_1>1 (&gt;L:INI_ALT_KNOB_MODE)</SET_STATE_1>
+				<STR_STATE_0>0</STR_STATE_0>
+				<STR_STATE_1>1</STR_STATE_1>
+				<TT_VALUE>
+					(L:INI_ALT_KNOB_MODE) sp0
+					l0 0 == if{ (R:1:GLOBAL.TOOLTIPS.ROTARY_FCP_ALT_MODE.ACTION.0) quit }
+					l0 1 == if{ (R:1:GLOBAL.TOOLTIPS.ROTARY_FCP_ALT_MODE.ACTION.1) quit }
+				</TT_VALUE>
+				<WWISE_EVENT_1>fcp_alt_mode_med_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>fcp_alt_mode_med_knob</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_SPEED_KNOB">
+			<UseTemplate Name="ASOBO_AUTOPILOT_Knob_SpeedMach_Template">
+				<NODE_ID>ROTARY_FCP_SPEED_SEL</NODE_ID>
+				<PART_ID>AUTOPILOT_Knob_Speed</PART_ID>
+				<ANIM_NAME>ROTARY_FCP_SPEED_SEL</ANIM_NAME>
+				<ANIM_NAME_KNOB>ROTARY_FCP_SPEED_SEL</ANIM_NAME_KNOB>
+				<ANIM_NAME_PUSH>PUSH_FCP_SPEED_SEL</ANIM_NAME_PUSH>
+				<WWISE_EVENT>autopilot_speed_knob</WWISE_EVENT>
+				<COUNT>36</COUNT>
+				<WWISE_EVENT_1>autopilot_knob_push_button_on</WWISE_EVENT_1>
+				<WWISE_EVENT_2>autopilot_knob_push_button_off</WWISE_EVENT_2>
+				<THRESHOLD_X_INPUT>0.05</THRESHOLD_X_INPUT>
+				<THRESHOLD_X_MOUSE>0.005</THRESHOLD_X_MOUSE>
+				<TYPE>PUSH</TYPE>
+				<SPEED_SET_CONDITION>(L:XMLVAR_SpeedIsManuallySet) ! if{ (L:INI_FCP_MAN_SPD_KNOB_STEPS) 1 -1 p0 0 &gt; ? + (&gt;L:INI_FCP_MAN_SPD_KNOB_STEPS) } (L:XMLVAR_SpeedIsManuallySet)</SPEED_SET_CONDITION>
+				<ON_SPEED_PUSH>(A:AUTOPILOT MANAGED SPEED IN MACH, Bool) (&gt;L:XMLVAR_AirSpeedIsInMach)</ON_SPEED_PUSH>
+				<OVERRIDE_PUSH_ANIM_CODE>(O:_PushAnimVar) 0 &gt; if{ 100 (&gt;O:_IniPushAnim) } els{ (O:_IniPushAnim) 12 - 0 max (&gt;O:_IniPushAnim) } (O:_IniPushAnim)</OVERRIDE_PUSH_ANIM_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_AUTOPILOT_Base_Template">
+				<IE_NAME>Speed_Mode</IE_NAME>
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<KNOB_TYPE>X_STATES</KNOB_TYPE>
+				<NUM_STATES>2</NUM_STATES>
+				<ANIM_NAME>ROTARY_FCP_SPEED_MODE</ANIM_NAME>
+				<NODE_ID>ROTARY_FCP_SPEED_MODE</NODE_ID>
+				<ANIM_LAG>300</ANIM_LAG>
+				<WWISE_EVENT_1>fcp_speed_med_knob</WWISE_EVENT_1>
+				<WWISE_EVENT_2>fcp_speed_med_knob</WWISE_EVENT_2>
+				<WWISE_EVENT>fcp_speed_med_knob</WWISE_EVENT>
+				<LOCAL_VAR_TO_WATCH_0>XMLVAR_SpeedIsManuallySet</LOCAL_VAR_TO_WATCH_0>
+				<STR_STATE_ON>Manual</STR_STATE_ON>
+				<STR_STATE_OFF>FMS</STR_STATE_OFF>
+				<SET_STATE_ON>1 (&gt;L:XMLVAR_SpeedIsManuallySet)</SET_STATE_ON>
+				<SET_STATE_OFF>0 (&gt;L:XMLVAR_SpeedIsManuallySet)</SET_STATE_OFF>
+				<TT_VALUE_ON>(R:1:@TT_Package.GT_STATE_MANUAL)</TT_VALUE_ON>
+				<TT_VALUE_OFF>(R:1:@TT_Package.GT_STATE_FMS)</TT_VALUE_OFF>
+				<GET_STATE_EXTERNAL>(L:XMLVAR_SpeedIsManuallySet) sp0</GET_STATE_EXTERNAL>
+				<TOOLTIP_TITLE>@TT_Package.AUTOPILOT_PUSH_SPEEDMODE_TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION_ID>@TT_Package.AUTOPILOT_PUSH_SPEEDMODE_ACTION_SET</TT_DESCRIPTION_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_VS_WHEEL" Node="ROTARY_FCP_VS">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>ROTARY_FCP_VS</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_FCP_VS.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>(L:WTAP_Vertical_Active_Mode, number) 2 == if{ (A:AUTOPILOT VERTICAL HOLD VAR:1, feet per minute) &apos;%.0f FPM&apos; @sprintf } els{ (L:WT_AP_FPA_Target:1, degrees) &apos;%.1f°&apos; @sprintf }</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Infinite">
+				<ANIM_NAME>ROTARY_FCP_VS</ANIM_NAME>
+				<INVERT_ANIM>True</INVERT_ANIM>
+				<ROTATION_SPEED>-10</ROTATION_SPEED>
+				<SWITCH_DIRECTION>Vertical</SWITCH_DIRECTION>
+				<COUNT>36</COUNT>
+				<CLOCKWISE_CODE>
+					(L:WTAP_Vertical_Active_Mode, number) 2 ==
+					if{
+						1
+						(A:AUTOPILOT VERTICAL HOLD VAR:1, feet per minute) 100 +
+						9900 min -9900 max
+						(&gt;K:2:AP_VS_VAR_SET_ENGLISH)
+					} els{
+						(L:WTAP_Vertical_Active_Mode, number) 4 ==
+						if{
+							(L:INI_FCP_FPA_PRESELECT, bool) if{ (L:WT_AP_FPA_Target:1, degrees) } els{ 0 }
+							0.1 + 10 * near 10 /
+							9.9 min -9.9 max
+							(&gt;L:WT_AP_FPA_Target:1, degrees)
+							1 (&gt;L:INI_FCP_FPA_PRESELECT, bool)
+						} els{
+							(L:WT_AP_FPA_Target:1, degrees) 0.1 + 10 * near 10 /
+							9.9 min -9.9 max
+							(&gt;L:WT_AP_FPA_Target:1, degrees)
+						}
+					}
+				</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>
+					(L:WTAP_Vertical_Active_Mode, number) 2 ==
+					if{
+						1
+						(A:AUTOPILOT VERTICAL HOLD VAR:1, feet per minute) 100 -
+						9900 min -9900 max
+						(&gt;K:2:AP_VS_VAR_SET_ENGLISH)
+					} els{
+						(L:WTAP_Vertical_Active_Mode, number) 4 ==
+						if{
+							(L:INI_FCP_FPA_PRESELECT, bool) if{ (L:WT_AP_FPA_Target:1, degrees) } els{ 0 }
+							0.1 - 10 * near 10 /
+							9.9 min -9.9 max
+							(&gt;L:WT_AP_FPA_Target:1, degrees)
+							1 (&gt;L:INI_FCP_FPA_PRESELECT, bool)
+						} els{
+							(L:WT_AP_FPA_Target:1, degrees) 0.1 - 10 * near 10 /
+							9.9 min -9.9 max
+							(&gt;L:WT_AP_FPA_Target:1, degrees)
+						}
+					}
+				</ANTICLOCKWISE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_FCP_VS.TITLE</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_ROTARY_FCP_VS_TT</TOOLTIP_ENTRY_0>
+				<WWISE_EVENT>fcp_vs_wheel_knob</WWISE_EVENT>
+			</UseTemplate>
+		</Component>
+		<Component ID="FCP_BRT" Node="ROTARY_FCP_BRT">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_ID>ROTARY_FCP_BRT</TT_IE_ID>
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.ROTARY_FCP_BRT.ACTION</TT_DESCRIPTION>
+				<TT_VALUE>(A:LIGHT POTENTIOMETER:5, Percent) &apos;%.0f%%&apos; @sprintf</TT_VALUE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Finite_Code">
+				<ANIM_NAME>ROTARY_FCP_BRT</ANIM_NAME>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<ANIM_CODE>(A:LIGHT POTENTIOMETER:5, Percent)</ANIM_CODE>
+				<CLOCKWISE_CODE>
+					(A:LIGHT POTENTIOMETER:5, Percent)
+					5 +
+					100 min
+					5 (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+				</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>
+					(A:LIGHT POTENTIOMETER:5, Percent)
+					5 -
+					0 max
+					5 (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+				</ANTICLOCKWISE_CODE>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.ROTARY_FCP_BRT.TITLE</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_ROTARY_FCP_BRT_TT</TOOLTIP_ENTRY_0>
+				<WWISE_EVENT>ap_tiny_knob</WWISE_EVENT>
+				<COUNT>20</COUNT>
+				<THRESHOLD_MOUSE>0.01</THRESHOLD_MOUSE>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

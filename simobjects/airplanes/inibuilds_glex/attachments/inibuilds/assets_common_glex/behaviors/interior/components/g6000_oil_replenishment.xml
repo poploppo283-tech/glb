@@ -1,0 +1,59 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_OIL_REPLENISHMENT_PUSH">
+		<UseTemplate Name="G6000_INI_PUSH_HELD">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<HOLD_SIMVAR>L:#NODE_ID#</HOLD_SIMVAR>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<LEFT_SINGLE_CODE>1 (&gt;L:#NODE_ID#) (&gt;H:#NODE_ID#)</LEFT_SINGLE_CODE>
+			<LEFT_LEAVE_CODE>0 (&gt;L:#NODE_ID#)</LEFT_LEAVE_CODE>
+		</UseTemplate>
+		<Component ID="#NODE_ID#_SEQ1" Node="#NODE_ID#_SEQ1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>
+					(L:SWITCH_LIGHTS_TEST, bool) 1 == if{ 1 } els{ #SEQ1_EMISSIVE_CODE# } (L:INI_SH_LAMP_BAT_BUS) *
+				</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="#NODE_ID#_SEQ2" Node="#NODE_ID#_SEQ2">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>
+					(L:SWITCH_LIGHTS_TEST, bool) 1 == if{ 1 } els{ #SEQ2_EMISSIVE_CODE# } (L:INI_SH_LAMP_BAT_BUS) *
+				</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_OIL_REPLENISHMENT">
+		<Component ID="OIL_REPLENISHMENT_PANEL">
+			<UseTemplate Name="INI_SWITCH">
+				<NODE_ID>SWITCH_OIL_SYSTEM</NODE_ID>
+				<SEQ1_EMISSIVE_CODE>(L:INI_OIL_REPL_SYSTEM_ON, bool)</SEQ1_EMISSIVE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_OIL_REPLENISHMENT_PUSH">
+				<NODE_ID>SWITCH_OIL_RES</NODE_ID>
+				<SEQ1_EMISSIVE_CODE>(L:INI_OIL_REPL_TANK_LO, bool)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:INI_OIL_REPL_PUMP_ON, bool)</SEQ2_EMISSIVE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_OIL_REPLENISHMENT_PUSH">
+				<NODE_ID>SWITCH_OIL_ENG_L</NODE_ID>
+				<SEQ1_EMISSIVE_CODE>(L:INI_OIL_REPL_LO_OIL_ENG_L, bool)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:INI_OIL_REPL_VLV_OPEN_ENG_L, bool)</SEQ2_EMISSIVE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_OIL_REPLENISHMENT_PUSH">
+				<NODE_ID>SWITCH_OIL_APU</NODE_ID>
+				<SEQ1_EMISSIVE_CODE>(L:INI_OIL_REPL_LO_OIL_APU, bool)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:INI_OIL_REPL_VLV_OPEN_APU, bool)</SEQ2_EMISSIVE_CODE>
+			</UseTemplate>
+			<UseTemplate Name="G6000_OIL_REPLENISHMENT_PUSH">
+				<NODE_ID>SWITCH_OIL_ENG_R</NODE_ID>
+				<SEQ1_EMISSIVE_CODE>(L:INI_OIL_REPL_LO_OIL_ENG_R, bool)</SEQ1_EMISSIVE_CODE>
+				<SEQ2_EMISSIVE_CODE>(L:INI_OIL_REPL_VLV_OPEN_ENG_R, bool)</SEQ2_EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+</ModelBehaviors>
+

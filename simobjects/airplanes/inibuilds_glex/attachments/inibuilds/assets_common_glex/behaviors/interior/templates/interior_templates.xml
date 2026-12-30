@@ -1,0 +1,1406 @@
+<ModelBehaviors>
+	<Macro Name="LT_BRT">(L:TOGGLE_LX_PB, Bool) if{ 2 } els{ 10 }</Macro>
+	<Macro Name="LT_BRT_FE">10</Macro>
+	<Macro Name="UseIdlePosSnapAssistance">False</Macro>
+	<Template Name="G6000_SHARED_LIGHT_VALUES">
+		<Component ID="G6000_SHARED_LIGHT_VALUES">
+			<Update>
+                (A:ELECTRICAL BUS VOLTAGE:&apos;BAT_BUS&apos;_n, volts) if{ @LT_BRT } els{ 0 } (&gt;L:INI_SH_LAMP_BAT_BUS)
+                (A:ELECTRICAL BUS VOLTAGE:&apos;INF_BAT_BUS&apos;_n, volts) if{ @LT_BRT } els{ 0 } (&gt;L:INI_SH_LAMP_INF_BAT_BUS)
+                (A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) 0.15 - 0.85 / 0 max 1 min (&gt;L:INI_SH_CAB_DAYNIGHT)
+            </Update>
+		</Component>
+	</Template>
+	<Template Name="INI_Push_Toggle_Template">
+		<Parameters Type="Default">
+			<PART_ID>#ID#</PART_ID>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<ANIM_CODE>(#SIMVAR#, bool) 100 *</ANIM_CODE>
+			<EMISSIVE_NODE_ID/>
+			<EMISSIVE_SIMVAR>#SIMVAR#</EMISSIVE_SIMVAR>
+		</Parameters>
+		<Component ID="#ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_Switch_Code">
+				<TOOLTIP_TITLE>@TT_Package.#ID#</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>#ID#</TOOLTIP_ENTRY_0>
+				<PART_ID>#PART_ID#</PART_ID>
+				<LEFT_SINGLE_CODE>(#SIMVAR#) ! (&gt;#SIMVAR#)</LEFT_SINGLE_CODE>
+			</UseTemplate>
+			<Condition>
+				<Test>
+					<And>
+						<Arg NotEmpty="EMISSIVE_NODE_ID"/>
+						<Arg NotEmpty="EMISSIVE_SIMVAR"/>
+					</And>
+				</Test>
+				<True>
+					<Component ID="#NODE_ID#_EMISSIVE" Node="#EMISSIVE_NODE_ID#">
+						<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+							<NODE_ID>#EMISSIVE_NODE_ID#</NODE_ID>
+							<Condition Valid="EMISSIVE_INVERT_BOOL">
+								<True>
+									<EMISSIVE_CODE>(#EMISSIVE_SIMVAR#, bool) 0 ==</EMISSIVE_CODE>
+								</True>
+								<False>
+									<EMISSIVE_CODE>(#EMISSIVE_SIMVAR#, bool)</EMISSIVE_CODE>
+								</False>
+							</Condition>
+						</UseTemplate>
+					</Component>
+				</True>
+			</Condition>
+		</Component>
+	</Template>
+	<Template Name="INI_KNOB_INTEG_LEGEND">
+		<Parameters Type="Default">
+			<INTEG_POT>9</INTEG_POT>
+			<LIT_CONDITION>1</LIT_CONDITION>
+		</Parameters>
+		<Component ID="#NODE_ID#_SEQ1" Node="#NODE_ID#_SEQ1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>#NODE_ID#_SEQ1</NODE_ID>
+				<EMISSIVE_CODE>#LIT_CONDITION# 0 != (L:INI_INTEG_LIGHTS_ON) * (L:INI_INTEG_BRT_#INTEG_POT#) * 10 *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="INI_ACP_KNOB">
+		<Parameters Type="Default">
+			<KNOB_VAR/>
+			<KNOB_UNITS/>
+			<ANIM_NAME_PUSHPULL/>
+			<ADDITIONAL_EVENT_TYPE>PULL</ADDITIONAL_EVENT_TYPE>
+			<UNIT>COM1</UNIT>
+			<ID>1</ID>
+			<LIGHT_TEST>SWITCH_LIGHTS_TEST</LIGHT_TEST>
+			<ELEC_BUS>DC_STBY_BUS</ELEC_BUS>
+			<SEQ0_EMISSIVE_CODE/>
+			<EMISSIVE_FACTOR>1</EMISSIVE_FACTOR>
+			<LT_BRT>@LT_BRT</LT_BRT>
+			<INTEG_POT>9</INTEG_POT>
+			<TT_ID>#NODE_ID#</TT_ID>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<PART_ID>#NODE_ID#</PART_ID>
+		</Parameters>
+		<Component ID="#NODE_ID#_BASE" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Pull_Event_Base_Template">
+				<INTERACTION_TYPE>Switch</INTERACTION_TYPE>
+				<TT_INTERACTION>PRIMARY_DOWN+SECONDARY_DOWN</TT_INTERACTION>
+				<TT_INTERACTION_LOCKABLE>Y_AXIS_DOWN</TT_INTERACTION_LOCKABLE>
+				<IE_NAME>#NODE_ID#_Button</IE_NAME>
+				<ANIM>EXTERNAL</ANIM>
+				<ANIM_NAME>#ANIM_NAME_PUSHPULL#</ANIM_NAME>
+				<Switch Param="TYPE">
+					<Case Value="COM">
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#BUTTON_VAR#) (L:#BUTTON_VAR#, number) (&gt;K:COM#ID#_RECEIVE_SELECT)</SET_STATE_EXTERNAL>
+					</Case>
+					<Case Value="VOR">
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#BUTTON_VAR#) (L:#BUTTON_VAR#, number) (&gt;K:RADIO_VOR#ID#_IDENT_TOGGLE)</SET_STATE_EXTERNAL>
+					</Case>
+					<Case Value="MARKER">
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#BUTTON_VAR#) (L:#BUTTON_VAR#, number) (&gt;K:MARKER_SOUND_TOGGLE)</SET_STATE_EXTERNAL>
+					</Case>
+					<Case Value="LVAR">
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#BUTTON_VAR#)</SET_STATE_EXTERNAL>
+					</Case>
+					<Default>
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#BUTTON_VAR#) (L:#BUTTON_VAR#, number) (&gt;K:RADIO_#UNIT#_IDENT_SET)</SET_STATE_EXTERNAL>
+					</Default>
+				</Switch>
+				<GET_STATE_EXTERNAL>(L:#BUTTON_VAR#) sp0</GET_STATE_EXTERNAL>
+				<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#BUTTON_VAR#</LOCAL_VAR_TO_WATCH_0>
+				<WWISE_EVENT_1>radio_ptt_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>radio_ptt_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<CREATE_COMPONENT>False</CREATE_COMPONENT>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<ANIM_NAME_KNOB>#NODE_ID#</ANIM_NAME_KNOB>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IS_INFINITE>False</IS_INFINITE>
+				<ANIMREF_ID>1</ANIMREF_ID>
+				<ANIMCURSOR_MIN>0</ANIMCURSOR_MIN>
+				<ANIMCURSOR_MAX>1</ANIMCURSOR_MAX>
+				<TEMPLATE_VARIANT>Switch</TEMPLATE_VARIANT>
+				<IE_ID_EXTERNAL_0>#NODE_ID#_Button</IE_ID_EXTERNAL_0>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#TT_ID#.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#TT_ID#.ACTION</TT_DESCRIPTION>
+				<ANIM_NAME_SWITCH>#ANIM_NAME_PUSHPULL#</ANIM_NAME_SWITCH>
+				<ANIM_CODE_SWITCH>(L:#BUTTON_VAR#) 100 *</ANIM_CODE_SWITCH>
+				<KNOB_ANIM_CODE>(L:#KNOB_VAR#)</KNOB_ANIM_CODE>
+				<USE_SIMVAR_FOR_BUTTON_ANIM>False</USE_SIMVAR_FOR_BUTTON_ANIM>
+				<USE_SIMVAR_FOR_KNOB_ANIM>False</USE_SIMVAR_FOR_KNOB_ANIM>
+				<COUNT>20</COUNT>
+				<INC_PARAM_0>5 p0 *</INC_PARAM_0>
+				<INC_PARAM_0_IS_DYNAMIC>True</INC_PARAM_0_IS_DYNAMIC>
+				<DEC_PARAM_0>5 p0 *</DEC_PARAM_0>
+				<DEC_PARAM_0_IS_DYNAMIC>True</DEC_PARAM_0_IS_DYNAMIC>
+				<Switch Param="TYPE">
+					<Case Value="LVAR">
+						<SET_STATE_EXTERNAL>(&gt;L:#KNOB_VAR#)</SET_STATE_EXTERNAL>
+					</Case>
+					<Default>
+						<SET_STATE_EXTERNAL>(&gt;L:#KNOB_VAR#) l0 (&gt;K:#UNIT#_VOLUME_SET)</SET_STATE_EXTERNAL>
+					</Default>
+				</Switch>
+				<GET_STATE_EXTERNAL>(L:#KNOB_VAR#)</GET_STATE_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#KNOB_VAR#</LOCAL_VAR_TO_WATCH_0>
+				<WWISE_EVENT>radio_small_knob</WWISE_EVENT>
+			</UseTemplate>
+			<Update Frequency="10">
+                (B:AIRLINER_#NODE_ID#) (&gt;L:#KNOB_VAR#)
+            </Update>
+			<Condition Valid="POTENTIOMETER">
+				<UseTemplate Name="INI_PANEL_LIGHT"/>
+			</Condition>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<LIT_CONDITION>(L:#BUTTON_VAR#, number)</LIT_CONDITION>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="INI_POTENTIOMETER_BOUNCE">
+		<Parameters Type="Default">
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<BOUNCE_POTENTIOMETER_PERCENT>10</BOUNCE_POTENTIOMETER_PERCENT>
+			<BOUNCE_CODE>1</BOUNCE_CODE>
+		</Parameters>
+		<Component ID="#NODE_ID#_BOUNCE">
+			<Update Frequency="20">
+                #BOUNCE_POTENTIOMETER_PERCENT# #BOUNCE_CODE# * #AMBIENT_LIGHT_POTENTIOMETER# (&gt;K:2:LIGHT_POTENTIOMETER_SET)
+            </Update>
+		</Component>
+	</Template>
+	<Template Name="G6000_THROTTLE_DETENT">
+		<Parameters Type="Default">
+			<ID>#INDEX#</ID>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<HIGHLIGHT_NODE_ID>#NODE_ID#</HIGHLIGHT_NODE_ID>
+			<IDLE_ANIM>35</IDLE_ANIM>
+			<MAX_REV_LEVER_PCT>-15</MAX_REV_LEVER_PCT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.THROTTLE_ENG.TITLE</TOOLTIP_TITLE>
+		</Parameters>
+		<UseTemplate Name="ASOBO_ENGINE_Lever_Throttle_Template">
+			<ID>#ID#</ID>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+			<PART_ID>#PART_ID#</PART_ID>
+			<HIGHLIGHT_NODE_ID>#HIGHLIGHT_NODE_ID#</HIGHLIGHT_NODE_ID>
+			<TOOLTIP_THROTTLE_TITLE>#TOOLTIP_TITLE#</TOOLTIP_THROTTLE_TITLE>
+			<OVERRIDE_ANIM_CODE>
+                (L:INI_AT_VISIBLE_LEVER_POS_#ID#, number) 100 * sp0
+                #MAX_REV_LEVER_PCT# sp1
+                l0 0 &gt;= if{
+                    #IDLE_ANIM# l0 100 #IDLE_ANIM# - * 100 / +
+                } els{
+                    l1 0 == if{
+                        #IDLE_ANIM#
+                    } els{
+                        0
+                        l0 l1 - 0 l1 - / #IDLE_ANIM# *
+                        +
+                    }
+                }
+            </OVERRIDE_ANIM_CODE>
+		</UseTemplate>
+		<Condition Check="ANIM_NAME_REVERSE_LOCK">
+			<Component ID="#ANIM_NAME_REVERSE_LOCK#_VIS" Node="#ANIM_NAME_REVERSE_LOCK#">
+				<UseTemplate Name="ASOBO_GT_Anim_Code">
+					<ANIM_NAME>#ANIM_NAME_REVERSE_LOCK#</ANIM_NAME>
+					<ANIM_CODE>
+                        (L:REV_THRUST_#ID#)
+                        (A:GENERAL ENG REVERSE THRUST ENGAGED:#ID#, bool) or
+                        (L:INI_AT_VISIBLE_LEVER_POS_#ID#, number) 0 &lt; or
+                        100 *
+                    </ANIM_CODE>
+				</UseTemplate>
+			</Component>
+		</Condition>
+	</Template>
+	<Template Name="G6000_REVERSE_LIFT">
+		<Parameters Type="Default">
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.REV_THRUST.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.REV_THRUST.ACTION</TT_DESCRIPTION>
+			<TT_VALUE>(L:REV_THRUST_#INDEX#) if{ (R:1:GLOBAL.TOOLTIPS.STATE.LIFTED) } els{ (R:1:GLOBAL.TOOLTIPS.STATE.LOCKED) }</TT_VALUE>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE"/>
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<LEFT_SINGLE_CODE>
+                    (L:REV_THRUST_#INDEX#) ! (&gt;L:REV_THRUST_#INDEX#)
+                    (&gt;H:REV_THRUST_#INDEX#)
+                </LEFT_SINGLE_CODE>
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_TT_IE">
+		<Parameters Type="Default">
+			<TT_IE_ID>#NODE_ID#</TT_IE_ID>
+			<TT_IE_KNOB>False</TT_IE_KNOB>
+			<TT_VALUE/>
+		</Parameters>
+		<Condition Valid="TT_IE_KNOB">
+			<True>
+				<Condition NotEmpty="TT_VALUE">
+					<True>
+						<UseInputEvent ID="INSTRUMENT">
+							<KNOB_ID>#TT_IE_ID#_TT</KNOB_ID>
+							<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+							<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+							<TT_VALUE>#TT_VALUE#</TT_VALUE>
+							<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+						</UseInputEvent>
+					</True>
+					<False>
+						<UseInputEvent ID="INSTRUMENT">
+							<KNOB_ID>#TT_IE_ID#_TT</KNOB_ID>
+							<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+							<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+						</UseInputEvent>
+					</False>
+				</Condition>
+			</True>
+			<False>
+				<Condition NotEmpty="TT_VALUE">
+					<True>
+						<UseInputEvent ID="INSTRUMENT">
+							<BTN_ID>#TT_IE_ID#_TT</BTN_ID>
+							<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+							<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+							<TT_VALUE>#TT_VALUE#</TT_VALUE>
+							<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+						</UseInputEvent>
+					</True>
+					<False>
+						<UseInputEvent ID="INSTRUMENT">
+							<BTN_ID>#TT_IE_ID#_TT</BTN_ID>
+							<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+							<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+						</UseInputEvent>
+					</False>
+				</Condition>
+			</False>
+		</Condition>
+	</Template>
+	<Template Name="G6000_X_STATES_KNOB_H_EVENT">
+		<Parameters Type="Default">
+			<NUM_STATES>2</NUM_STATES>
+			<TT_VALUE_IS_PERCENT>FALSE</TT_VALUE_IS_PERCENT>
+			<KNOB_VAR>#NODE_ID#</KNOB_VAR>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+			<ARROW_TYPE>Curved</ARROW_TYPE>
+		</Parameters>
+		<Parameters Type="Default">
+			<Condition Check="IS_LOOPING">
+				<True>
+					<ANIM_LAG>0</ANIM_LAG>
+					<OVERRIDE_ANIM_CODE>
+                        (L:#KNOB_VAR#) 100 * sp0
+                        #NUM_STATES# 100 * sp3
+                        (E:SIMULATION TIME, seconds) sp8
+                        (O:XMLVAR_#NODE_ID#_LoopInit) ! if{
+                            l0 (&gt;O:XMLVAR_#NODE_ID#_LoopTarget)
+                            l0 (&gt;O:XMLVAR_#NODE_ID#_LoopPos)
+                            l8 (&gt;O:XMLVAR_#NODE_ID#_LoopTime)
+                            1 (&gt;O:XMLVAR_#NODE_ID#_LoopInit)
+                        }
+                        l8 (O:XMLVAR_#NODE_ID#_LoopTime) - sp6
+                        l8 (&gt;O:XMLVAR_#NODE_ID#_LoopTime)
+                        (O:XMLVAR_#NODE_ID#_LoopTarget) sp1
+                        l1 l1 l3 / flr l3 * - sp4
+                        l0 l4 - sp2
+                        l2 l3 2 / &gt; if{ l2 l3 - sp2 }
+                        l2 0 l3 2 / - &lt; if{ l2 l3 + sp2 }
+                        l1 l2 + sp1
+                        l1 (&gt;O:XMLVAR_#NODE_ID#_LoopTarget)
+                        (O:XMLVAR_#NODE_ID#_LoopPos) sp5
+                        l6 0 &gt; l6 0.5 &lt; and if{ l6 400 * sp6 } els{ 100000 sp6 }
+                        l1 l5 - sp7
+                        l7 abs l6 &lt;= if{ l1 sp5 } els{ l7 0 &gt; if{ l5 l6 + sp5 } els{ l5 l6 - sp5 } }
+                        l5 (&gt;O:XMLVAR_#NODE_ID#_LoopPos)
+                        l5 l5 l3 / flr l3 * -
+                    </OVERRIDE_ANIM_CODE>
+				</True>
+			</Condition>
+		</Parameters>
+		<Parameters Type="Default">
+			<Condition Check="NUM_STATES" Match="2">
+				<True>
+					<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+					<TT_VALUE>(B:AIRLINER_#NODE_ID#, Bool) if{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.1) } els{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.0) }</TT_VALUE>
+					<LEFT_SINGLE_CODE>(L:#KNOB_VAR#) ! (&gt;L:#KNOB_VAR#)</LEFT_SINGLE_CODE>
+				</True>
+				<False>
+					<Loop>
+						<Setup>
+							<Param>I</Param>
+							<From>0</From>
+							<INC>1</INC>
+							<While>
+								<Lower>
+									<Value>I</Value>
+									<Value>NUM_STATES</Value>
+								</Lower>
+							</While>
+						</Setup>
+						<Do>
+							<STR_STATE_#I#>#I#</STR_STATE_#I#>
+							<Condition Valid="TT_VALUE_IS_PERCENT">
+								<True>
+									<TT_VALUE_#I#_IS_DYNAMIC>True</TT_VALUE_#I#_IS_DYNAMIC>
+									<TT_VALUE_#I#>#I# #NUM_STATES# 1 - / 100 * &apos;%3.0f%%&apos; (F:Format)</TT_VALUE_#I#>
+								</True>
+								<False>
+									<TT_VALUE_#I#>GLOBAL.TOOLTIPS.#NODE_ID#.#I#</TT_VALUE_#I#>
+								</False>
+							</Condition>
+							<SET_STATE_#I#>
+                                #I# (&gt;L:#KNOB_VAR#)
+                                1 (&gt;H:#KNOB_VAR#_#I#)
+                            </SET_STATE_#I#>
+						</Do>
+					</Loop>
+				</False>
+			</Condition>
+		</Parameters>
+		<Component ID="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<KNOB_TYPE>X_STATES</KNOB_TYPE>
+				<SWITCH_DIRECTION>#SWITCH_DIRECTION#</SWITCH_DIRECTION>
+				<ARROW_TYPE>#ARROW_TYPE#</ARROW_TYPE>
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<GET_STATE_EXTERNAL>(L:#KNOB_VAR#) sp0</GET_STATE_EXTERNAL>
+				<ENUM_VAL_TO_POS_EXTERNAL>l0</ENUM_VAL_TO_POS_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#KNOB_VAR#</LOCAL_VAR_TO_WATCH_0>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="INI_2STATE_SWITCH_GUARDED_EMISSIVE_H_EVENT">
+		<Parameters Type="Default">
+			<HELD>False</HELD>
+			<ELEC_BUS>BAT_BUS</ELEC_BUS>
+			<LIGHT_TEST>SWITCH_LIGHTS_TEST</LIGHT_TEST>
+			<TT_STATE_ON>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_ON>
+			<TT_STATE_OFF>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_OFF>
+		</Parameters>
+		<Parameters Type="Default">
+			<Condition Valid="HELD">
+				<H_EVENT>#NODE_ID#</H_EVENT>
+				<HOLD_SIMVAR>L:#NODE_ID#</HOLD_SIMVAR>
+				<GUARD_WWISE_EVENT_1>generic_button_press</GUARD_WWISE_EVENT_1>
+				<GUARD_WWISE_EVENT_2>generic_button_release</GUARD_WWISE_EVENT_2>
+			</Condition>
+		</Parameters>
+		<Parameters Type="Override">
+			<Condition Valid="HELD">
+				<SWITCH_POSITION_TYPE>L</SWITCH_POSITION_TYPE>
+				<SWITCH_POSITION_VAR>INI_#NODE_ID#_GUARDED_ANIM</SWITCH_POSITION_VAR>
+			</Condition>
+		</Parameters>
+		<Condition Check="SEQ1_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ1" Node="#NODE_ID#_SEQ1">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 == if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            } els{
+                                #SEQ1_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Condition Check="SEQ2_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ2" Node="#NODE_ID#_SEQ2">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 == if{
+                                 1 (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            } els{
+                                #SEQ2_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<Component ID="GUARD">
+				<Parameters Type="Default">
+					<ANIM_NAME>#NODE_ID_GUARD#</ANIM_NAME>
+					<NODE_ID_GUARD>#NODE_ID_GUARD#</NODE_ID_GUARD>
+					<PART_ID>#NODE_ID_GUARD#</PART_ID>
+					<H_EVENT>#NODE_ID#</H_EVENT>
+					<WWISE_EVENT>generic_button_press</WWISE_EVENT>
+					<WWISE_EVENT_1>generic_button_press</WWISE_EVENT_1>
+					<WWISE_EVENT_2>generic_button_release</WWISE_EVENT_2>
+					<ANIM_SIMVAR>L:#NODE_ID_GUARD#</ANIM_SIMVAR>
+					<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID_GUARD#.TITLE</TOOLTIP_TITLE>
+					<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID_GUARD#.ACTION</TT_DESCRIPTION>
+					<TT_VALUE>
+                        (L:#NODE_ID_GUARD#) 1 ==
+                            if{ (R:1:GLOBAL.TOOLTIPS.GUARD.ON) } 
+                            els{ (R:1:GLOBAL.TOOLTIPS.GUARD.OFF) }
+                    </TT_VALUE>
+				</Parameters>
+				<Parameters Type="Override">
+					<Condition Valid="HELD">
+						<ANIM_NAME>#NODE_ID_GUARD#</ANIM_NAME>
+						<PART_ID>#NODE_ID_GUARD#</PART_ID>
+						<ANIM_SIMVAR>L:#NODE_ID_GUARD#</ANIM_SIMVAR>
+						<WWISE_EVENT_1>#GUARD_WWISE_EVENT_1#</WWISE_EVENT_1>
+						<WWISE_EVENT_2>#GUARD_WWISE_EVENT_2#</WWISE_EVENT_2>
+					</Condition>
+					<BTN_ID>#NODE_ID_GUARD#_IE_ID</BTN_ID>
+					<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+					<NUM_STATES>2</NUM_STATES>
+				</Parameters>
+				<Component ID="#NODE_ID_GUARD#" Node="#NODE_ID_GUARD#">
+					<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+						<SET_STATE_ON>1 (&gt;#ANIM_SIMVAR#)</SET_STATE_ON>
+						<Condition Valid="HELD">
+							<True>
+								<SET_STATE_OFF>0 (&gt;#ANIM_SIMVAR#) 0 (&gt;#HOLD_SIMVAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#_IsDown)</SET_STATE_OFF>
+							</True>
+							<False>
+								<SET_STATE_OFF>0 (&gt;#ANIM_SIMVAR#)</SET_STATE_OFF>
+							</False>
+						</Condition>
+						<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+						<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+					</UseInputEvent>
+					<UseTemplate Name="ASOBO_GT_Anim_Code">
+						<ANIM_CODE>(#ANIM_SIMVAR#) 100 *</ANIM_CODE>
+						<ANIM_LAG>400</ANIM_LAG>
+					</UseTemplate>
+					<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+					<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+						<Condition Valid="HELD">
+							<True>
+								<TT_VALUE>
+                                    (L:#NODE_ID_GUARD#) 1 ==
+                                        if{ (R:1:GLOBAL.TOOLTIPS.GUARD.ON) } 
+                                        els{ (R:1:GLOBAL.TOOLTIPS.GUARD.OFF) }
+                                </TT_VALUE>
+							</True>
+							<False>
+								<TT_VALUE>
+                                    (L:#NODE_ID#) 1 ==
+                                        if{ (R:1:GLOBAL.TOOLTIPS.GUARD.ON) } 
+                                        els{ (R:1:GLOBAL.TOOLTIPS.GUARD.OFF) }
+                                </TT_VALUE>
+							</False>
+						</Condition>
+						<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+						<Condition Valid="HELD">
+							<True>
+								<LEFT_SINGLE_CODE>
+                                    (#ANIM_SIMVAR#) ! (&gt;#ANIM_SIMVAR#)
+                                    (#ANIM_SIMVAR#) ! if{ 0 (&gt;#HOLD_SIMVAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#_IsDown) }
+                                </LEFT_SINGLE_CODE>
+							</True>
+							<False>
+								<LEFT_SINGLE_CODE>
+                                    (#ANIM_SIMVAR#) ! (&gt;#ANIM_SIMVAR#)
+                                </LEFT_SINGLE_CODE>
+							</False>
+						</Condition>
+					</UseTemplate>
+				</Component>
+			</Component>
+			<Condition Valid="HELD">
+				<True>
+					<UseTemplate Name="G6000_INI_PUSH_HELD">
+						<LEFT_SINGLE_CODE>
+                            (L:#NODE_ID_GUARD#, Bool) if{ 1 (&gt;#HOLD_SIMVAR#) }
+                            els{ 0 (&gt;#HOLD_SIMVAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#) 0 (&gt;#SWITCH_POSITION_TYPE#:#SWITCH_POSITION_VAR#_IsDown) 0 (&gt;O:AnimGoingForward) }
+                        </LEFT_SINGLE_CODE>
+						<LEFT_LEAVE_CODE>
+                            (#HOLD_SIMVAR#) (L:#NODE_ID_GUARD#, Bool) and if{
+                                (O:#NODE_ID#) 10 &lt;
+                                    if{ (&gt;H:#H_EVENT#) }
+                                    els{ (&gt;H:#H_EVENT#Long) }
+                            }
+                            0 (&gt;#HOLD_SIMVAR#)
+                        </LEFT_LEAVE_CODE>
+					</UseTemplate>
+				</True>
+				<False>
+					<Component ID="SWITCH">
+						<Parameters Type="Default">
+							<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+							<NODE_ID>#NODE_ID#</NODE_ID>
+							<PART_ID>#NODE_ID#</PART_ID>
+							<WWISE_EVENT>generic_button_press</WWISE_EVENT>
+							<WWISE_EVENT_1>generic_button_press</WWISE_EVENT_1>
+							<WWISE_EVENT_2>generic_button_release</WWISE_EVENT_2>
+							<ANIM_SIMVAR>L:#NODE_ID#</ANIM_SIMVAR>
+							<H_EVENT>#NODE_ID#</H_EVENT>
+							<BUTTON_ACTION/>
+							<SWITCH_TT_VALUE>
+                                (L:#NODE_ID#) 1 ==
+                                    if{ (R:1:#TT_STATE_ON#) }
+                                    els{ (R:1:#TT_STATE_OFF#) }
+                            </SWITCH_TT_VALUE>
+							<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+							<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+						</Parameters>
+						<Parameters Type="Default">
+							<TT_VALUE>#SWITCH_TT_VALUE#</TT_VALUE>
+							<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+						</Parameters>
+						<Parameters Type="Override">
+							<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+							<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+							<NUM_STATES>2</NUM_STATES>
+						</Parameters>
+						<Component ID="#NODE_ID#" Node="#NODE_ID#">
+							<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+								<SET_STATE_ON>1 (&gt;#ANIM_SIMVAR#)</SET_STATE_ON>
+								<SET_STATE_OFF>0 (&gt;#ANIM_SIMVAR#)</SET_STATE_OFF>
+								<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+								<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+							</UseInputEvent>
+							<UseTemplate Name="ASOBO_GT_Anim_Code">
+								<ANIM_CODE>(#ANIM_SIMVAR#) 100 *</ANIM_CODE>
+								<ANIM_LAG>400</ANIM_LAG>
+							</UseTemplate>
+							<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+							<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+								<TT_VALUE>#SWITCH_TT_VALUE#</TT_VALUE>
+								<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+								<LEFT_SINGLE_CODE>
+                                    (#ANIM_SIMVAR#) ! (&gt;#ANIM_SIMVAR#)
+        							(&gt;H:#H_EVENT#)
+                                    #BUTTON_ACTION#
+                                </LEFT_SINGLE_CODE>
+							</UseTemplate>
+						</Component>
+					</Component>
+				</False>
+			</Condition>
+		</Component>
+	</Template>
+	<Template Name="INI_2STATE_SWITCH_EMISSIVE_H_EVENT">
+		<Parameters Type="Default">
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<LEFT_SINGLE_CODE/>
+			<ANIM_SIMVAR>L:#NODE_ID#</ANIM_SIMVAR>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<TT_STATE_ON>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_ON>
+			<TT_STATE_OFF>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_OFF>
+			<LIGHT_TEST>SWITCH_LIGHTS_TEST</LIGHT_TEST>
+			<ELEC_BUS>BAT_BUS</ELEC_BUS>
+			<LT_BRT>@LT_BRT</LT_BRT>
+			<INVERT_ANIM>False</INVERT_ANIM>
+		</Parameters>
+		<Parameters Type="Default">
+			<TT_VALUE>
+                (#ANIM_SIMVAR#) 1 ==
+                    if{ (R:1:#TT_STATE_ON#) }
+                    els{ (R:1:#TT_STATE_OFF#) }
+            </TT_VALUE>
+		</Parameters>
+		<Parameters Type="Override">
+			<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+			<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+			<NUM_STATES>2</NUM_STATES>
+		</Parameters>
+		<Condition Check="NO_ANIM">
+			<False>
+				<Component ID="#NODE_ID#" Node="#NODE_ID#">
+					<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+						<SET_STATE_ON>1 (&gt;#ANIM_SIMVAR#)</SET_STATE_ON>
+						<SET_STATE_OFF>0 (&gt;#ANIM_SIMVAR#)</SET_STATE_OFF>
+						<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+						<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+					</UseInputEvent>
+					<UseTemplate Name="ASOBO_GT_Anim_Code">
+						<Condition Check="CB_LINE">
+							<True>
+								<ANIM_CODE>(A:LINE BREAKER PULLED:#CB_LINE#, bool) 100 *</ANIM_CODE>
+							</True>
+							<False>
+								<Condition Valid="INVERT_ANIM">
+									<True>
+										<ANIM_CODE>(#ANIM_SIMVAR#) ! 100 *</ANIM_CODE>
+									</True>
+									<False>
+										<ANIM_CODE>(#ANIM_SIMVAR#) 100 *</ANIM_CODE>
+									</False>
+								</Condition>
+							</False>
+						</Condition>
+						<ANIM_LAG>400</ANIM_LAG>
+					</UseTemplate>
+					<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+					<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+						<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+						<Condition Check="ON_ONLY">
+							<False>
+								<LEFT_SINGLE_CODE>
+                                    #LEFT_SINGLE_CODE#
+                                    (#ANIM_SIMVAR#) ! (&gt;#ANIM_SIMVAR#)
+                                    (&gt;H:#H_EVENT#)
+                                    (#ANIM_SIMVAR#) 0 ==
+                                        if{
+                                            (&gt;H:#H_EVENT#_0)
+                                        }
+
+                                        (#ANIM_SIMVAR#) 1 == 
+                                        if{ 
+                                            (&gt;H:#H_EVENT#_1)
+                                        } 
+                                </LEFT_SINGLE_CODE>
+							</False>
+							<True>
+								<LEFT_SINGLE_CODE>
+                                    #LEFT_SINGLE_CODE#
+                                    1 (&gt;#ANIM_SIMVAR#)
+                                    (&gt;H:#H_EVENT#)
+                                    (#ANIM_SIMVAR#) 0 ==
+                                        if{
+                                            (&gt;H:#H_EVENT#_0)
+                                        }
+
+                                        (#ANIM_SIMVAR#) 1 == 
+                                        if{ 
+                                            (&gt;H:#H_EVENT#_1)
+                                        } 
+                                </LEFT_SINGLE_CODE>
+							</True>
+						</Condition>
+					</UseTemplate>
+				</Component>
+			</False>
+		</Condition>
+		<Condition Check="CB_LINE">
+			<True>
+				<Update Frequency="50">
+                    (#ANIM_SIMVAR#) (&gt;A:LINE BREAKER PULLED:#CB_LINE#, bool)
+                </Update>
+			</True>
+		</Condition>
+		<Condition Check="SEQ0_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ0" Node="#NODE_ID#">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 ==
+                            if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                            els{
+                                (L:#NODE_ID#) (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Condition Check="SEQ1_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ1" Node="#NODE_ID#_SEQ1">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 ==
+                            if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                            els{
+                                #SEQ1_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) * 
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Condition Check="SEQ2_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ2" Node="#NODE_ID#_SEQ2">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 ==
+                            if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                            els{
+                                #SEQ2_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+	</Template>
+	<Template Name="INI_2STATE_SWITCH_H_EVENT">
+		<Parameters Type="Default">
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<WWISE_EVENT>generic_button_press</WWISE_EVENT>
+			<WWISE_EVENT_1>generic_button_press</WWISE_EVENT_1>
+			<WWISE_EVENT_2>generic_button_release</WWISE_EVENT_2>
+			<ANIM_SIMVAR>L:#NODE_ID#</ANIM_SIMVAR>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<TT_STATE_ON>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_ON>
+			<TT_STATE_OFF>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_OFF>
+			<ANIM_LAG>400</ANIM_LAG>
+			<ANIM_CODE>(L:#NODE_ID#) 100 *</ANIM_CODE>
+			<LEFT_SINGLE_CODE/>
+		</Parameters>
+		<Parameters Type="Default">
+			<TT_VALUE>
+                (#ANIM_SIMVAR#) 1 ==
+                    if{ (R:1:#TT_STATE_ON#) }
+                    els{ (R:1:#TT_STATE_OFF#) }
+            </TT_VALUE>
+		</Parameters>
+		<Parameters Type="Override">
+			<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+			<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+			<NUM_STATES>2</NUM_STATES>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+				<SET_STATE_ON>1 (&gt;#ANIM_SIMVAR#)</SET_STATE_ON>
+				<SET_STATE_OFF>0 (&gt;#ANIM_SIMVAR#)</SET_STATE_OFF>
+				<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+				<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+			</UseInputEvent>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_CODE>#ANIM_CODE#</ANIM_CODE>
+				<ANIM_LAG>#ANIM_LAG#</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+				<LEFT_SINGLE_CODE>
+                    (#ANIM_SIMVAR#) ! (&gt;#ANIM_SIMVAR#)
+
+                    (&gt;H:#H_EVENT#)
+                    (#ANIM_SIMVAR#) 0 ==
+                    if{
+                        (&gt;H:#H_EVENT#_0)
+                    }
+
+                    (#ANIM_SIMVAR#) 1 ==
+                    if{
+                        (&gt;H:#H_EVENT#_1)
+                    }
+
+                    #LEFT_SINGLE_CODE#
+                </LEFT_SINGLE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="INI_3STATE_SWITCH_H_EVENT">
+		<Parameters Type="Default">
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<WWISE_PREFIX>#NODE_ID#</WWISE_PREFIX>
+			<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+			<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<ANIM_SIMVAR>L:#NODE_ID#</ANIM_SIMVAR>
+			<SWITCH_POSITION_VAR>#NODE_ID#</SWITCH_POSITION_VAR>
+			<SWITCH_POSITION_TYPE>L</SWITCH_POSITION_TYPE>
+			<SWITCH_DIRECTION>Vertical</SWITCH_DIRECTION>
+		</Parameters>
+		<Parameters Type="Override">
+			<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+			<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+			<NUM_STATES>3</NUM_STATES>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+				<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+				<ENUM_VAL_TO_POS_EXTERNAL>l0</ENUM_VAL_TO_POS_EXTERNAL>
+			</UseInputEvent>
+			<UseTemplate Name="ASOBO_GT_Switch_3States">
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+				<SWITCH_DIRECTION>#SWITCH_DIRECTION#</SWITCH_DIRECTION>
+				<CODE_POS_0>(&gt;H:#H_EVENT#)</CODE_POS_0>
+				<CODE_POS_1>(&gt;H:#H_EVENT#)</CODE_POS_1>
+				<CODE_POS_2>(&gt;H:#H_EVENT#)</CODE_POS_2>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_SoundEvents_Same">
+				<COUNT>2</COUNT>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="INI_INFINITE_KNOB_H_EVENT">
+		<Parameters Type="Default">
+			<NODE_ID/>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<WWISE_EVENT>fmc_knob</WWISE_EVENT>
+			<COUNT>36</COUNT>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<CLOCKWISE_CODE>(&gt;H:#NODE_ID#_INC)</CLOCKWISE_CODE>
+			<ANTICLOCKWISE_CODE>(&gt;H:#NODE_ID#_DEC)</ANTICLOCKWISE_CODE>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="G6000_TT_IE">
+				<TT_IE_KNOB>True</TT_IE_KNOB>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Knob_Infinite">
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+				<ANIM_NAME>#ANIM_NAME#</ANIM_NAME>
+				<CLOCKWISE_CODE>#CLOCKWISE_CODE#</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>#ANTICLOCKWISE_CODE#</ANTICLOCKWISE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+
+	
+ --&gt;
+	
+		
+	<Template Name="G6000_INI_PUSH_HELD">
+		<DefaultTemplateParameters>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<CURSOR>Hand</CURSOR>
+			<H_EVENT/>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+		</DefaultTemplateParameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+			<UseTemplate Name="G6000_TT_IE"/>
+			<UseTemplate Name="ASOBO_GT_Push_Button_Held">
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TOOLTIP_ENTRY_0>INSTRUMENT_#NODE_ID#_TT</TOOLTIP_ENTRY_0>
+				<Condition Valid="LEFT_SINGLE_CODE">
+					<True>
+						<Condition Valid="LEFT_LEAVE_CODE">
+							<True>
+								<LEFT_SINGLE_CODE>#LEFT_SINGLE_CODE#</LEFT_SINGLE_CODE>
+								<LEFT_LEAVE_CODE>#LEFT_LEAVE_CODE#</LEFT_LEAVE_CODE>
+							</True>
+							<False>
+								<LEFT_SINGLE_CODE>#LEFT_SINGLE_CODE#</LEFT_SINGLE_CODE>
+								<LEFT_LEAVE_CODE>#LEFT_LEAVE_CODE#</LEFT_LEAVE_CODE>
+							</False>
+						</Condition>
+					</True>
+					<False>
+						<Condition Valid="LEFT_LEAVE_CODE">
+							<True>
+								<LEFT_SINGLE_CODE/>
+								<LEFT_LEAVE_CODE>#LEFT_LEAVE_CODE#</LEFT_LEAVE_CODE>
+							</True>
+							<False>
+								<LEFT_SINGLE_CODE>1 (&gt;#HOLD_SIMVAR#)</LEFT_SINGLE_CODE>
+								<LEFT_LEAVE_CODE>
+									(O:#NODE_ID#) 10 &lt;
+										if{ (&gt;H:#H_EVENT#) }
+										els{ (&gt;H:#H_EVENT#Long) }
+									0 (&gt;#HOLD_SIMVAR#)
+								</LEFT_LEAVE_CODE>
+							</False>
+						</Condition>
+					</False>
+				</Condition>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>10</FREQUENCY>
+				<UPDATE_CODE>
+				
+					(#HOLD_SIMVAR#) 1 ==
+						if{ 
+							(O:#NODE_ID#) 1 + (&gt;O:#NODE_ID#)
+						}
+						els{ 
+							0 (&gt;O:#NODE_ID#)
+							0 (&gt;L:#NODE_ID#_COUNTER_O)
+							0 (&gt;O:#NODE_ID#_FLAG)
+							}
+					
+					(O:#NODE_ID#) 10 &gt; (O:#NODE_ID#_FLAG) 0 == and
+						if{ 
+							(&gt;H:#H_EVENT#Long) 
+							1 (&gt;O:#NODE_ID#_FLAG)
+							}
+					
+
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_X_STATES_KNOB">
+		<Parameters Type="Default">
+			<NUM_STATES>2</NUM_STATES>
+			<TT_VALUE_IS_PERCENT>FALSE</TT_VALUE_IS_PERCENT>
+			<KNOB_VAR>#NODE_ID#</KNOB_VAR>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<SWITCH_DIRECTION>Horizontal</SWITCH_DIRECTION>
+			<ARROW_TYPE>Curved</ARROW_TYPE>
+		</Parameters>
+		<Parameters Type="Default">
+			<Condition Check="IS_LOOPING">
+				<True>
+					<ANIM_LAG>0</ANIM_LAG>
+					<OVERRIDE_ANIM_CODE>
+                        (L:#KNOB_VAR#) 100 * sp0
+                        #NUM_STATES# 100 * sp3
+                        (E:SIMULATION TIME, seconds) sp8
+                        (O:XMLVAR_#NODE_ID#_LoopInit) ! if{
+                            l0 (&gt;O:XMLVAR_#NODE_ID#_LoopTarget)
+                            l0 (&gt;O:XMLVAR_#NODE_ID#_LoopPos)
+                            l8 (&gt;O:XMLVAR_#NODE_ID#_LoopTime)
+                            1 (&gt;O:XMLVAR_#NODE_ID#_LoopInit)
+                        }
+                        l8 (O:XMLVAR_#NODE_ID#_LoopTime) - sp6
+                        l8 (&gt;O:XMLVAR_#NODE_ID#_LoopTime)
+                        (O:XMLVAR_#NODE_ID#_LoopTarget) sp1
+                        l1 l1 l3 / flr l3 * - sp4
+                        l0 l4 - sp2
+                        l2 l3 2 / &gt; if{ l2 l3 - sp2 }
+                        l2 0 l3 2 / - &lt; if{ l2 l3 + sp2 }
+                        l1 l2 + sp1
+                        l1 (&gt;O:XMLVAR_#NODE_ID#_LoopTarget)
+                        (O:XMLVAR_#NODE_ID#_LoopPos) sp5
+                        l6 0 &gt; l6 0.5 &lt; and if{ l6 400 * sp6 } els{ 100000 sp6 }
+                        l1 l5 - sp7
+                        l7 abs l6 &lt;= if{ l1 sp5 } els{ l7 0 &gt; if{ l5 l6 + sp5 } els{ l5 l6 - sp5 } }
+                        l5 (&gt;O:XMLVAR_#NODE_ID#_LoopPos)
+                        l5 l5 l3 / flr l3 * -
+                    </OVERRIDE_ANIM_CODE>
+				</True>
+			</Condition>
+		</Parameters>
+		<Parameters Type="Default">
+			<Condition Check="NUM_STATES" Match="2">
+				<True>
+					<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+					<TT_VALUE>(B:AIRLINER_#NODE_ID#, Bool) if{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.1) } els{ (R:1:GLOBAL.TOOLTIPS.#NODE_ID#.0) }</TT_VALUE>
+					<LEFT_SINGLE_CODE>(L:#KNOB_VAR#) ! (&gt;L:#KNOB_VAR#)</LEFT_SINGLE_CODE>
+				</True>
+				<False>
+					<Loop>
+						<Setup>
+							<Param>I</Param>
+							<From>0</From>
+							<INC>1</INC>
+							<While>
+								<Lower>
+									<Value>I</Value>
+									<Value>NUM_STATES</Value>
+								</Lower>
+							</While>
+						</Setup>
+						<Do>
+							<STR_STATE_#I#>#I#</STR_STATE_#I#>
+							<Condition Valid="TT_VALUE_IS_PERCENT">
+								<True>
+									<TT_VALUE_#I#_IS_DYNAMIC>True</TT_VALUE_#I#_IS_DYNAMIC>
+									<TT_VALUE_#I#>#I# #NUM_STATES# 1 - / 100 * &apos;%3.0f%%&apos; (F:Format)</TT_VALUE_#I#>
+								</True>
+								<False>
+									<TT_VALUE_#I#>GLOBAL.TOOLTIPS.#NODE_ID#.#I#</TT_VALUE_#I#>
+								</False>
+							</Condition>
+							<SET_STATE_#I#>
+                                #I# (&gt;L:#KNOB_VAR#)
+                            </SET_STATE_#I#>
+						</Do>
+					</Loop>
+				</False>
+			</Condition>
+		</Parameters>
+		<Component ID="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<INTERACTION_TYPE>Knob</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<KNOB_TYPE>X_STATES</KNOB_TYPE>
+				<SWITCH_DIRECTION>#SWITCH_DIRECTION#</SWITCH_DIRECTION>
+				<ARROW_TYPE>#ARROW_TYPE#</ARROW_TYPE>
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<GET_STATE_EXTERNAL>(L:#KNOB_VAR#) sp0</GET_STATE_EXTERNAL>
+				<ENUM_VAL_TO_POS_EXTERNAL>l0</ENUM_VAL_TO_POS_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#KNOB_VAR#</LOCAL_VAR_TO_WATCH_0>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_3State_Springloaded_Switch_New">
+		<Parameters Type="Default">
+			<ANIM_NAME>ENGINE_#ID#_BLUR</ANIM_NAME>
+			<NODE_ID>#NODE_ID#</NODE_ID>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+			<TT_DESCRIPTION_IS_DYNAMIC>False</TT_DESCRIPTION_IS_DYNAMIC>
+			<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+			<ANIM_SIMVAR/>
+			<TT_VALUE_0>GLOBAL.TOOLTIPS.#NODE_ID#.0</TT_VALUE_0>
+			<TT_VALUE_1>GLOBAL.TOOLTIPS.#NODE_ID#.1</TT_VALUE_1>
+			<TT_VALUE_2>GLOBAL.TOOLTIPS.#NODE_ID#.2</TT_VALUE_2>
+		</Parameters>
+		<Parameters Type="Override">
+			<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+			<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+			<NUM_STATES>3</NUM_STATES>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+				<GET_STATE_EXTERNAL>(#ANIM_SIMVAR#) sp0</GET_STATE_EXTERNAL>
+				<ENUM_VAL_TO_POS_EXTERNAL>l0</ENUM_VAL_TO_POS_EXTERNAL>
+				<SET_STATE_0>0 (&gt;#ANIM_SIMVAR#)</SET_STATE_0>
+				<SET_STATE_1>1 (&gt;#ANIM_SIMVAR#)</SET_STATE_1>
+				<SET_STATE_2>2 (&gt;#ANIM_SIMVAR#)</SET_STATE_2>
+				<STR_STATE_0>Low</STR_STATE_0>
+				<STR_STATE_1>Medium</STR_STATE_1>
+				<STR_STATE_2>High</STR_STATE_2>
+				<TT_VALUE_0>#TT_VALUE_0#</TT_VALUE_0>
+				<TT_VALUE_1>#TT_VALUE_1#</TT_VALUE_1>
+				<TT_VALUE_2>#TT_VALUE_2#</TT_VALUE_2>
+			</UseInputEvent>
+			<UseTemplate Name="ASOBO_GT_Switch_3States">
+				<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+				<CODE_POS_0>(&gt;B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#_Low) #CODE_POS_0# </CODE_POS_0>
+				<CODE_POS_1>(&gt;B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#_Medium) #CODE_POS_1# </CODE_POS_1>
+				<CODE_POS_2>(&gt;B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#_High) #CODE_POS_2# </CODE_POS_2>
+				<STATE0_TEST>(B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#) 0 ==</STATE0_TEST>
+				<STATE1_TEST>(B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#) 1 ==</STATE1_TEST>
+				<STATE2_TEST>(B:#INPUT_EVENT_ID_SOURCE#_#BTN_ID#) 2 ==</STATE2_TEST>
+				<STATE_MAX_TIMER>0.01</STATE_MAX_TIMER>
+				<STATE0_TIMER>0.01</STATE0_TIMER>
+				<MOMENTARY_REPEAT_FREQUENCY>5</MOMENTARY_REPEAT_FREQUENCY>
+				<MOMENTARY_SWITCH/>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_SoundEvents_Same">
+				<WWISE_EVENT>generic_multistate_switch</WWISE_EVENT>
+				<COUNT>4</COUNT>
+				<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_CIRCUIT_BREAKER">
+		<Parameters Type="Default">
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<PART_ID>#NODE_ID#</PART_ID>
+			<CB_LINE/>
+			<WWISE_EVENT>switch_generic</WWISE_EVENT>
+			<WWISE_EVENT_1>switch_generic</WWISE_EVENT_1>
+			<WWISE_EVENT_2>switch_generic</WWISE_EVENT_2>
+			<ANIM_LAG>400</ANIM_LAG>
+			<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+			<TT_DESCRIPTION>GLOBAL.TOOLTIPS.CB.ACTION</TT_DESCRIPTION>
+		</Parameters>
+		<Parameters Type="Override">
+			<BTN_ID>#NODE_ID#_IE_ID</BTN_ID>
+			<INPUT_EVENT_ID_SOURCE>INSTRUMENT</INPUT_EVENT_ID_SOURCE>
+			<NUM_STATES>2</NUM_STATES>
+			<Condition NotEmpty="CB_LINE">
+				<True>
+					<STATE_CODE>(A:LINE BREAKER PULLED:&apos;#CB_LINE#&apos;_n, Bool)</STATE_CODE>
+					<SET_CODE>l0 (A:LINE BREAKER PULLED:&apos;#CB_LINE#&apos;_n, Bool) != if{ &apos;#CB_LINE#&apos;_n (&gt;K:ELECTRICAL_LINE_BREAKER_TOGGLE) }</SET_CODE>
+				</True>
+				<False>
+					<STATE_CODE>(L:#NODE_ID#)</STATE_CODE>
+					<SET_CODE>l0 (&gt;L:#NODE_ID#)</SET_CODE>
+				</False>
+			</Condition>
+		</Parameters>
+		<Parameters Type="Override">
+			<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+			<TT_VALUE>
+				#STATE_CODE# 1 ==
+					if{ (R:1:GLOBAL.TOOLTIPS.CB.OUT) }
+					els{ (R:1:GLOBAL.TOOLTIPS.CB.IN) }
+			</TT_VALUE>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseInputEvent ID="#INPUT_EVENT_ID_SOURCE#">
+				<SET_STATE_ON>1 sp0 #SET_CODE#</SET_STATE_ON>
+				<SET_STATE_OFF>0 sp0 #SET_CODE#</SET_STATE_OFF>
+				<GET_STATE_EXTERNAL>#STATE_CODE# sp0</GET_STATE_EXTERNAL>
+				<SIM_STATE_IS_ON_EXTERNAL>l0</SIM_STATE_IS_ON_EXTERNAL>
+			</UseInputEvent>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_CODE>#STATE_CODE# 100 *</ANIM_CODE>
+				<ANIM_LAG>#ANIM_LAG#</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_AnimTriggers_2SoundEvents"/>
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<TOOLTIP_TITLE>#TOOLTIP_TITLE#</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>#TT_DESCRIPTION#</TT_DESCRIPTION>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<TT_VALUE>#TT_VALUE#</TT_VALUE>
+				<TOOLTIP_ENTRY_0>#INPUT_EVENT_ID_SOURCE#_#BTN_ID#</TOOLTIP_ENTRY_0>
+				<LEFT_SINGLE_CODE>#STATE_CODE# ! sp0 #SET_CODE#</LEFT_SINGLE_CODE>
+			</UseTemplate>
+			<Condition NotEmpty="CB_LINE">
+				<True>
+					<Update Frequency="10">#STATE_CODE# (&gt;L:#NODE_ID#)</Update>
+				</True>
+			</Condition>
+		</Component>
+	</Template>
+	<Template Name="INI_SWITCH">
+		<Parameters Type="Default">
+			<NUM_STATES>2</NUM_STATES>
+			<SWITCH_VAR>#NODE_ID#</SWITCH_VAR>
+			<H_EVENT>#NODE_ID#</H_EVENT>
+			<ADDITIONAL_SET_STATE/>
+			<SWITCH_DIRECTION>Vertical</SWITCH_DIRECTION>
+			<COVER_NODE_ID>GUARD_#NODE_ID#</COVER_NODE_ID>
+			<ANIM_NAME>#NODE_ID#</ANIM_NAME>
+			<TT_STATE_0>GLOBAL.TOOLTIPS.ACTION.OFF</TT_STATE_0>
+			<TT_STATE_1>GLOBAL.TOOLTIPS.ACTION.ON</TT_STATE_1>
+			<SWITCH_SOUND>generic_button_press</SWITCH_SOUND>
+			<GUARD_SOUND>generic_button_press</GUARD_SOUND>
+			<ELEC_BUS>BAT_BUS</ELEC_BUS>
+			<LIGHT_TEST>SWITCH_LIGHTS_TEST</LIGHT_TEST>
+		</Parameters>
+		<Parameters Type="Default">
+			<COVER_VAR>#COVER_NODE_ID#</COVER_VAR>
+			<SWITCH_SOUND_0>#SWITCH_SOUND#</SWITCH_SOUND_0>
+			<SWITCH_SOUND_1>#SWITCH_SOUND#</SWITCH_SOUND_1>
+		</Parameters>
+		<Component ID="#NODE_ID#" Node="#NODE_ID#">
+			<UseTemplate Name="ASOBO_AIRLINER_Base_Template">
+				<CREATE_COMPONENT>False</CREATE_COMPONENT>
+				<INTERACTION_TYPE>Switch</INTERACTION_TYPE>
+				<IS_AIRLINER>True</IS_AIRLINER>
+				<IE_NAME>#NODE_ID#</IE_NAME>
+				<PART_ID>#NODE_ID#</PART_ID>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.#NODE_ID#.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION</TT_DESCRIPTION>
+				<Condition Check="NUM_STATES" Match="2">
+					<True>
+						<TT_VALUE>(B:AIRLINER_#NODE_ID#, Bool) if{ (R:1:#TT_STATE_1#) } els{ (R:1:#TT_STATE_0#) }</TT_VALUE>
+						<SET_STATE_EXTERNAL>p0 (&gt;L:#SWITCH_VAR#) #ADDITIONAL_SET_STATE# (&gt;H:#H_EVENT#)</SET_STATE_EXTERNAL>
+					</True>
+					<False>
+						<Loop>
+							<Setup>
+								<Param>I</Param>
+								<From>0</From>
+								<INC>1</INC>
+								<While>
+									<Lower>
+										<Value>I</Value>
+										<Value>NUM_STATES</Value>
+									</Lower>
+								</While>
+							</Setup>
+							<Do>
+								<STR_STATE_#I#>#I#</STR_STATE_#I#>
+								<TT_VALUE_#I#>GLOBAL.TOOLTIPS.#NODE_ID#.ACTION.#I#</TT_VALUE_#I#>
+								<Condition Valid="COVER_POSITION_#I#">
+									<True>
+										<SET_STATE_#I#>
+                                            #I# sp0
+                                            (L:#COVER_VAR#) 0 == if{
+                                                (O:PrevPos) l0 == if{
+                                                    #I# #NUM_STATES# 1 - == if{
+                                                        l0 1 - (&gt;B:AIRLINER_#NODE_ID#_Set)
+                                                    } els{
+                                                        l0 1 + (&gt;B:AIRLINER_#NODE_ID#_Set)
+                                                    }
+                                                } els{
+                                                    (O:PrevPos) (&gt;B:AIRLINER_#NODE_ID#_Set)
+                                                }
+                                            } els{
+                                                l0 (&gt;L:#SWITCH_VAR#)
+                                                (&gt;H:#H_EVENT#)
+                                            }
+                                            #ADDITIONAL_SET_STATE#
+                                        </SET_STATE_#I#>
+									</True>
+									<False>
+										<SET_STATE_#I#>#I# sp0 l0 (&gt;L:#SWITCH_VAR#) l0 (&gt;O:PrevPos) #ADDITIONAL_SET_STATE# (&gt;H:#H_EVENT#)</SET_STATE_#I#>
+									</False>
+								</Condition>
+							</Do>
+						</Loop>
+					</False>
+				</Condition>
+				<Condition NotEmpty="MOMENTARY_POS">
+					<True>
+						<CODE_RELEASE>
+                            #MOMENTARY_POS# (&gt;B:AIRLINER_#NODE_ID#_Set)
+                        </CODE_RELEASE>
+					</True>
+				</Condition>
+				<TT_VALUE_IS_DYNAMIC>True</TT_VALUE_IS_DYNAMIC>
+				<OVERRIDE_ANIM_CODE>(B:AIRLINER_#NODE_ID#) 100 *</OVERRIDE_ANIM_CODE>
+				<GET_STATE_EXTERNAL>(L:#SWITCH_VAR#) sp0</GET_STATE_EXTERNAL>
+				<ENUM_VAL_TO_POS_EXTERNAL>l0</ENUM_VAL_TO_POS_EXTERNAL>
+				<LOCAL_VAR_TO_WATCH_0>#SWITCH_VAR#</LOCAL_VAR_TO_WATCH_0>
+			</UseTemplate>
+			<Condition NotEmpty="MOMENTARY_POS">
+				<True>
+					<Update Once="True">
+                        #MOMENTARY_POS# (&gt;B:AIRLINER_#NODE_ID#_Set)
+                    </Update>
+					<Condition>
+						<Test>
+							<And>
+								<Greater>
+									<Value>NUM_STATES</Value>
+									<Value>2</Value>
+								</Greater>
+								<Arg NotEmpty="REPEAT_FREQUENCY"/>
+							</And>
+						</Test>
+						<True>
+							<Update Frequency="#REPEAT_FREQUENCY#">
+                                (B:AIRLINER_#NODE_ID#) sp0
+                                #ADDITIONAL_SET_STATE#
+                            </Update>
+						</True>
+					</Condition>
+				</True>
+			</Condition>
+			<Condition Check="NUM_STATES" Match="2">
+				<True>
+					<AnimationTriggers Animation="#ANIM_NAME#">
+						<EventTrigger Frame="0" Direction="Backward">
+							<SoundEvent WwiseEvent="#SWITCH_SOUND_0#" Action="Play"/>
+						</EventTrigger>
+						<EventTrigger Frame="100" Direction="Forward">
+							<SoundEvent WwiseEvent="#SWITCH_SOUND_1#" Action="Play"/>
+						</EventTrigger>
+					</AnimationTriggers>
+				</True>
+				<False>
+					<AnimationTriggers Animation="#ANIM_NAME#">
+						<EventTrigger Frame="0">
+							<SoundEvent WwiseEvent="#SWITCH_SOUND#" Action="Play"/>
+						</EventTrigger>
+						<EventTrigger Frame="100">
+							<SoundEvent WwiseEvent="#SWITCH_SOUND#" Action="Play"/>
+						</EventTrigger>
+						<EventTrigger Frame="200">
+							<SoundEvent WwiseEvent="#SWITCH_SOUND#" Action="Play"/>
+						</EventTrigger>
+					</AnimationTriggers>
+				</False>
+			</Condition>
+		</Component>
+		<Condition NotEmpty="SEQ1_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ1" Node="#NODE_ID#_SEQ1">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 == if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            } els{
+                                #SEQ1_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Condition NotEmpty="SEQ2_EMISSIVE_CODE">
+			<True>
+				<Component ID="#NODE_ID#_SEQ2" Node="#NODE_ID#_SEQ2">
+					<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+						<EMISSIVE_CODE>
+                            (L:#LIGHT_TEST#, bool) 1 == if{
+                                1 (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            } els{
+                                #SEQ2_EMISSIVE_CODE# (L:INI_SH_LAMP_#ELEC_BUS#) *
+                            }
+                        </EMISSIVE_CODE>
+					</UseTemplate>
+				</Component>
+			</True>
+		</Condition>
+		<Condition Check="COVERED" Match="True">
+			<True>
+				<UseTemplate Name="INI_SWITCH">
+					<NODE_ID>#COVER_NODE_ID#</NODE_ID>
+					<ANIM_NAME>#COVER_NODE_ID#</ANIM_NAME>
+					<NUM_STATES>2</NUM_STATES>
+					<SWITCH_VAR>#COVER_VAR#</SWITCH_VAR>
+					<H_EVENT>#COVER_NODE_ID#</H_EVENT>
+					<TT_STATE_0>GLOBAL.TOOLTIPS.GUARD.OFF</TT_STATE_0>
+					<TT_STATE_1>GLOBAL.TOOLTIPS.GUARD.ON</TT_STATE_1>
+					<SWITCH_SOUND>#GUARD_SOUND#</SWITCH_SOUND>
+					<SWITCH_SOUND_0>#GUARD_SOUND#</SWITCH_SOUND_0>
+					<SWITCH_SOUND_1>#GUARD_SOUND#</SWITCH_SOUND_1>
+					<ADDITIONAL_SET_STATE>(L:#SWITCH_VAR#) (&gt;B:AIRLINER_#NODE_ID#_Set)</ADDITIONAL_SET_STATE>
+					<COVERED>False</COVERED>
+					<MOMENTARY_POS/>
+					<SEQ1_EMISSIVE_CODE/>
+					<SEQ2_EMISSIVE_CODE/>
+				</UseTemplate>
+			</True>
+		</Condition>
+	</Template>
+</ModelBehaviors>
+

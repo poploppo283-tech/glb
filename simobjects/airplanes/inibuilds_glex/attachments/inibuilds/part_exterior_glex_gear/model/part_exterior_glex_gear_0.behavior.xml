@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelBehaviors Compiled="True" Version="2" Revision="1">
+  <Components Count="19">
+    <Component ID="GLEX_EXTERIOR">
+      <Components Count="4"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="CONFIG" OwnerID="0">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_LANDING_GEAR_0" OwnerID="0">
+      <Components Count="10"/>
+      <Animations Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NLG_FWD_DOORS" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NLG_SHORTENING" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_GROUND_TILT_0" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="STEERING" OwnerID="2">
+      <Animations Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_RED_CARPET" Node="RED_CARPET" OwnerID="2">
+      <UpdateCodes Count="1"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NG_LIGHT_L_STEADY_VIS" Node="NG_LIGHT_L" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NG_LIGHT_L_PULSE_VIS" Node="NG_LIGHT_L_PULSE" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NG_LIGHT_R_STEADY_VIS" Node="NG_LIGHT_R" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="NG_LIGHT_R_PULSE_VIS" Node="NG_LIGHT_R_PULSE" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_CHOCK_N" Node="GSE_CHOCK_N" OwnerID="2">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="EXT_INTERACTIONS_GEAR_0" OwnerID="0">
+      <Components Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="GSE_CHOCK_N" Node="GSE_CHOCK_N" OwnerID="13">
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <GSE_CHOCK_N/>
+      </PartIDs>
+    </Component>
+    <Component ID="SKEL_EXT_GEAR_0_WHEELS_TIRES_WEARS" Node="SKEL_EXT_GEAR_0_WHEELS_TIRES_WEARS" OwnerID="13">
+      <UpdateCodes Count="1"/>
+      <InputEvents Count="1"/>
+      <PartIDs Count="1">
+        <SKEL_EXT_GEAR_0_WHEELS_TIRES_WEARS/>
+      </PartIDs>
+    </Component>
+    <Component ID="RUNWAY_DIRT" OwnerID="0">
+      <Components Count="2"/>
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="REGULAR_GEAR_0_REAR_DOOR" Node="REGULAR_GEAR_0_REAR_DOOR" OwnerID="16">
+      <PartIDs Count="0"/>
+    </Component>
+    <Component ID="RUNWAY_GEAR_0_REAR_DOOR" Node="RUNWAY_GEAR_0_REAR_DOOR" OwnerID="16">
+      <PartIDs Count="0"/>
+    </Component>
+  </Components>
+  <Mouserects Count="2">
+    <MouseRect OwnerID="14" Lock="False" HighlightNodeId="GSE_CHOCK_N" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="15687345808665708169"/>
+          <IMDrag StringID="17451946024131819425"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Unlock+Lock+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Unlock+Lock+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <TTTitle StringID="11251911218267721924"/>
+          <TooltipEntries>
+            <TooltipEntry>COMMON_EXT_CHOCK_N</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+    <MouseRect OwnerID="15" Lock="False" HighlightNodeId="SKEL_EXT_GEAR_0_WHEELS_TIRES_WEARS" LockFlagsTemporary="LeftSingle">
+      <Callback Type="CallbackCode">
+        <IMCodeInstances>
+          <IMDefault StringID="4093070483099265290"/>
+          <IMDrag StringID="311277684133177278"/>
+        </IMCodeInstances>
+        <DragData/>
+      </Callback>
+      <IMCursorsInstances>
+        <IMDefault>
+          <Cursor>Hand</Cursor>
+        </IMDefault>
+        <IMDrag>
+          <Cursor>Hand</Cursor>
+        </IMDrag>
+      </IMCursorsInstances>
+      <IMMouseFlagsInstances>
+        <IMDefault>WheelUp+Exit+Unlock+Lock+Enter+WheelDown</IMDefault>
+        <IMDrag>WheelUp+Exit+Unlock+Lock+Enter+WheelDown</IMDrag>
+      </IMMouseFlagsInstances>
+      <IMTooltipsInstances>
+        <IMDefault>
+          <Animated>
+            <AnimCursor Max="0.000000">1.000000</AnimCursor>
+          </Animated>
+        </IMDefault>
+        <IMDrag>
+          <WearAndTearElements>
+            <WearAndTearElement>LANDING_GEAR:'WHEEL_CENTRAL'_n</WearAndTearElement>
+          </WearAndTearElements>
+          <TTTitle>COCKPIT.TOOLTIPSV3.TITLE.NOSE_GEAR</TTTitle>
+          <TooltipEntries>
+            <TooltipEntry>UNKNOWN_EXT_GEAR_0_STEERING</TooltipEntry>
+          </TooltipEntries>
+        </IMDrag>
+      </IMTooltipsInstances>
+    </MouseRect>
+  </Mouserects>
+  <Animations Count="6">
+    <Animation OwnerID="2" Name="GEAR_0_DEPLOY" Guid="{28DC2980-4D00-9C1D-0056-CC8830D2E40C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="3167516100681661237"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="3" Name="GEAR_0_DOOR" Guid="{1D6A6860-2680-743A-00A0-55D400C242DD}" Length="10.000000" Autoplay="True" Type="Sim">
+      <Parameter Lag="20">
+        <Code StringID="10442604323021817689"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="4" Name="GEAR_0_COMPRESSION" Guid="{7B5CDE00-4700-45A1-0047-FBA500F4B446}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="11405397968673001332"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="5" Name="GEAR_0_GROUND" Guid="{EEE09700-D980-6EB4-0051-54A680B9846C}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="3877757022934981029"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="2" Name="GEAR_0_TIRES" Guid="{76667080-D800-92EA-6823-220540838A0A}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="13858261928036400611"/>
+      </Parameter>
+    </Animation>
+    <Animation OwnerID="6" Name="GEAR_0_STEERING" Guid="{7FD0C780-7200-CE5A-0073-B6BD00DE1044}" Length="100.000000" Autoplay="True" Type="Sim">
+      <Parameter>
+        <Code StringID="2649355978171884451"/>
+      </Parameter>
+    </Animation>
+  </Animations>
+  <VisibilityCodes Count="8">
+    <Visibility OwnerID="7">
+      <Parameter>
+        <Code StringID="5095300080272326656"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="8">
+      <Parameter>
+        <Code StringID="17594784832958766483"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="9">
+      <Parameter>
+        <Code StringID="17505374658552813991"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="10">
+      <Parameter>
+        <Code StringID="8696446577726915909"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="11">
+      <Parameter>
+        <Code StringID="2388276047315715509"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="12">
+      <Parameter>
+        <Code StringID="4706339022524872366"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="17">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+    <Visibility OwnerID="18">
+      <Parameter>
+        <Code StringID="559538425760887104"/>
+      </Parameter>
+    </Visibility>
+  </VisibilityCodes>
+  <UpdateCodes Count="2">
+    <Update OwnerID="7" StringID="4159305532332761443" Frequency="5.000000"/>
+    <Update OwnerID="15" StringID="4138596137666214289" Frequency="10.000000"/>
+  </UpdateCodes>
+  <InputEvents>
+    <Instances Count="2">
+      <InputEvent OwnerID="14" ID="COMMON_EXT_CHOCK_N">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.OPEN_CLOSE</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>PUSH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>PUSH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code StringID="8057478004262700125"/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+      <InputEvent OwnerID="15" ID="UNKNOWN_EXT_GEAR_0_STEERING">
+        <Tooltip Inop="False">
+          <TTDescription>COCKPIT.TOOLTIPSV3.ACTION.CHECK</TTDescription>
+          <TTValue/>
+          <Interaction>PRIMARY_DOWN</Interaction>
+          <Icon>WATCH</Icon>
+          <TTInteraction>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteraction>
+          <InteractionLockable>LOCK</InteractionLockable>
+          <IconLockable>WATCH</IconLockable>
+          <TTInteractionLockable>COCKPIT.TOOLTIPSV3.INTERACTION_KEYBIND_HINT_BUTTON_ONLY</TTInteractionLockable>
+        </Tooltip>
+        <Value/>
+        <Inc>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Inc>
+        <Dec>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Dec>
+        <Set>
+          <Code/>
+          <Parameters>
+            <Param StringID="10992749366997106479" Type="Float"/>
+          </Parameters>
+        </Set>
+      </InputEvent>
+    </Instances>
+    <Bindings/>
+  </InputEvents>
+  <Strings Count="22">
+    <5095300080272326656>(L:INI_GSE_RED_CARPET, bool)</5095300080272326656>
+    <4093070483099265290>(M:Event) 'Enter' scmi 0 == if{ 1 (&gt;O:XMLVAR_Observing_Part) g1 } (M:Event) 'Exit' scmi 0 == if{ 0 (&gt;O:XMLVAR_Observing_Part) g1 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Dec) g1 } :1</4093070483099265290>
+    <10992749366997106479>p0</10992749366997106479>
+    <3167516100681661237>(A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min 15 - 70 / 100 * 0 max 100 min</3167516100681661237>
+    <559538425760887104>(A:RUNWAY DIRT PCT, Percent over 100)</559538425760887104>
+    <8696446577726915909>(A:CIRCUIT SWITCH ON:'NOSE_LANDING_LIGHTS_2_PULSE'_n, Bool) !</8696446577726915909>
+    <10442604323021817689>(A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min sp0 l0 100 l0 - min 15 / 10 * 0 max 10 min (L:INI_GEAR_NOSE_DOORS_RELEASED, Number) 10 * max</10442604323021817689>
+    <8057478004262700125>p0 if{ (A:COVER ON:0, Bool) ! 0 (&gt;K:2:COVER_SET) }</8057478004262700125>
+    <4159305532332761443>(L:INI_GSE_RED_CARPET, bool) (A:SIM ON GROUND, bool) ! (A:GROUND VELOCITY, knots) 3 &gt; or and if{ 0 (&gt;L:INI_GSE_RED_CARPET, bool) }</4159305532332761443>
+    <11405397968673001332>(A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min 15 - 70 / 100 * 0 max 100 min sp0 100 l0 - 90 / 1 min 0 max 35 * (A:CONTACT POINT COMPRESSION:0, percent) 0.86 * max 0 max 100 min</11405397968673001332>
+    <15687345808665708169>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Set) g1 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_CHOCK_N_Set) g1 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Inc) g1 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Dec) g1 } :1</15687345808665708169>
+    <4138596137666214289>'WHEEL_CENTRAL'_n (A:1:WEAR AND TEAR CHECK PROGRESSION:35, percent over 100) sp0 (O:XMLVAR_Observing_Part) if{ l0 1 &lt; if{ l0 0.050000 + 1 min d 'WHEEL_CENTRAL'_n r (&gt;A:2:WEAR AND TEAR CHECK PROGRESSION:35, percent over 100) p } } els{ l0 0 &gt; l0 1 &lt; and if{ l0 0.050000 - 0 max d 'WHEEL_CENTRAL'_n r (&gt;A:2:WEAR AND TEAR CHECK PROGRESSION:35, percent over 100) p } }</4138596137666214289>
+    <17594784832958766483>(A:CIRCUIT SWITCH ON:'NOSE_LANDING_LIGHTS_1_PULSE'_n, Bool) !</17594784832958766483>
+    <17451946024131819425>(M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:COMMON_EXT_CHOCK_N_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:COMMON_EXT_CHOCK_N_Dec) g0 } :0</17451946024131819425>
+    <2649355978171884451>(A:GEAR CENTER STEER ANGLE, degrees) 75 / 50 * 50 + 0 max 100 min</2649355978171884451>
+    <3877757022934981029>(A:GEAR ANIMATION POSITION:1, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } } 50 - 2 * 0 max 100 min (A:GEAR ANIMATION POSITION:2, percent) sp0 l0 50 &lt; if{ l0 2 * 15 - 70 / 50 * 0 max 50 min } els{ l0 } sp0 l0 50 &lt;= if{ l0 } els{ l0 100 &gt;= if{ l0 } els{ l0 55.5 &lt;= if{ l0 50 - 1.1169016074 * 50 + } els{ l0 58 &lt;= if{ l0 55.5 - 1.0848551865 * 56.1429588406 + } els{ l0 60.5 &lt;= if{ l0 58 - 1.0644950707 * 58.8550968068 + } els{ l0 66 &lt;= if{ l0 60.5 - 1.0370044679 * 61.5163344835 + } els{ l0 71.5 &lt;= if{ l0 66 - 1.0063974101 * 67.2198590567 + } els{ l0 77 &lt;= if{ l0 71.5 - 0.9825213364 * 72.755044812 + } els{ l0 83 &lt;= if{ l0 77 - 0.963560901 * 78.1589121621 + } els{ l0 91.5 &lt;= if{ l0 83 - 0.9491854495 * 83.9402775678 + } els{ l0 91.5 - 0.9401936601 * 92.0083538889 + } } } } } } } } } } 50 - 2 * 0 max 100 min + 2 / 100 + (A:GEAR ANIMATION POSITION:0, percent) 2 * 0 max 100 min 15 - 70 / 100 * 0 max 100 min sp0 100 l0 - 90 / 1 min 0 max 35 * (A:CONTACT POINT COMPRESSION:0, percent) 0.86 * max 0 max 100 min - 2 / 0 max 100 min</3877757022934981029>
+    <17505374658552813991>(A:CIRCUIT SWITCH ON:'NOSE_LANDING_LIGHTS_1_PULSE'_n, Bool)</17505374658552813991>
+    <4706339022524872366>(A:COVER ON:0, bool)</4706339022524872366>
+    <2388276047315715509>(A:CIRCUIT SWITCH ON:'NOSE_LANDING_LIGHTS_2_PULSE'_n, Bool)</2388276047315715509>
+    <311277684133177278>(M:Event) 'Enter' scmi 0 == if{ 1 (&gt;O:XMLVAR_Observing_Part) g0 } (M:Event) 'Exit' scmi 0 == if{ 0 (&gt;O:XMLVAR_Observing_Part) g0 } (M:Event) 'Lock' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Set) g0 } (M:Event) 'Unlock' scmi 0 == if{ 0 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Set) g0 } (M:Event) 'WheelUp' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Inc) g0 } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;B:UNKNOWN_EXT_GEAR_0_STEERING_Dec) g0 } :0</311277684133177278>
+    <11251911218267721924>'WHEEL CHOCKS'</11251911218267721924>
+    <13858261928036400611>(A:WHEEL ROTATION ANGLE:0, Degrees) dnor 360 / 100 *</13858261928036400611>
+  </Strings>
+</ModelBehaviors>

@@ -1,0 +1,78 @@
+<ModelBehaviors>
+	<Include ModelBehaviorFile="Asobo\Common.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\NavComSystem.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo\NAVCOM\AS92.xml"/>
+	<Include ModelBehaviorFile="Asobo\Exterior.xml"/>
+	<Include ModelBehaviorFile="Asobo/Generic/Complex/Switch.xml"/>
+	<Include ModelBehaviorFile="Asobo/Common/Autopilot.xml"/>
+	<Include ModelBehaviorFile="Asobo\GlassCockpit\AS3000.xml"/>
+	<Include ModelBehaviorFile="Asobo\Airliner\AirlinerCommon.xml"/>
+	<Template Name="G6000_EMS_KEYS">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+			<KEY>STAT</KEY>
+		</DefaultTemplateParameters>
+		<Component ID="EMS_#KEY#_#ID#">
+			<UseTemplate Name="G6000_INI_PUSH_HELD">
+				<NODE_ID>BUTTON_EMS_#KEY#_#ID#</NODE_ID>
+				<H_EVENT>Global_EMS_#ID#_#KEY#</H_EVENT>
+				<HOLD_SIMVAR>L:EMS_#KEY#_#ID#</HOLD_SIMVAR>
+				<TOOLTIP_TITLE>GLOBAL.TOOLTIPS.BUTTON_EMS.TITLE</TOOLTIP_TITLE>
+				<TT_DESCRIPTION>GLOBAL.TOOLTIPS.BUTTON_EMS_#KEY#.ACTION</TT_DESCRIPTION>
+				<LEFT_SINGLE_CODE>1 (&gt;L:EMS_#KEY#_#ID#) (&gt;H:Global_EMS_#ID#_#KEY#)</LEFT_SINGLE_CODE>
+				<LEFT_LEAVE_CODE>0 (&gt;L:EMS_#KEY#_#ID#)</LEFT_LEAVE_CODE>
+				<WWISE_EVENT_1>plastic_push_button_forward</WWISE_EVENT_1>
+				<WWISE_EVENT_2>plastic_push_button_backward</WWISE_EVENT_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="BUTTON_EMS_#KEY#_#ID#_SEQ1" Node="BUTTON_EMS_#KEY#_#ID#_SEQ1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>BUTTON_EMS_#KEY#_#ID#_SEQ1</NODE_ID>
+				<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) #ID# 1 == if{ (L:INI_INTEG_BRT_8) } els{ (L:INI_INTEG_BRT_10) } * 10 *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+	</Template>
+	<Template Name="G6000_EMS">
+		<DefaultTemplateParameters>
+			<ID>1</ID>
+		</DefaultTemplateParameters>
+		<Loop>
+			<Setup>
+				<Value>KEY</Value>
+				<Parameters>
+					<1>STAT</1>
+					<2>SYS</2>
+					<3>BUS</3>
+					<4>CNTL</4>
+					<5>TEST</5>
+					<6>EMER</6>
+					<7>PREV_PG</7>
+					<8>NEXT_PG</8>
+					<9>BRT_UP</9>
+					<10>BRT_DWN</10>
+					<11>LSK1</11>
+					<12>LSK2</12>
+					<13>LSK3</13>
+					<14>LSK4</14>
+					<15>LSK5</15>
+					<16>LSK6</16>
+					<17>RSK1</17>
+					<18>RSK2</18>
+					<19>RSK3</19>
+					<20>RSK4</20>
+					<21>RSK5</21>
+					<22>RSK6</22>
+				</Parameters>
+			</Setup>
+			<Do>
+				<UseTemplate Name="G6000_EMS_KEYS">
+					<ID>#ID#</ID>
+					<KEY>#KEY#</KEY>
+				</UseTemplate>
+			</Do>
+		</Loop>
+	</Template>
+</ModelBehaviors>
+

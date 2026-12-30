@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo>
+	<LODS>
+		<LOD minSize="1" ModelFile="glex_Collision_Base.gltf"/>
+		<LOD minSize="0" ModelFile="glex_Collision_Base.gltf"/>
+	</LODS>
+</ModelInfo>
+

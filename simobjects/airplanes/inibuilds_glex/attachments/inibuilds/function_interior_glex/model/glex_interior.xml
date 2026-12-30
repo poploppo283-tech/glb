@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo>
+	<LODS>
+		<LOD minSize="6" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD00.gltf"/>
+		<LOD minSize="5" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD01.gltf"/>
+		<LOD minSize="4" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD02.gltf"/>
+		<LOD minSize="3" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD03.gltf"/>
+		<LOD minSize="2" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD04.gltf"/>
+		<LOD minSize="1" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD05.gltf"/>
+		<LOD minSize="0.5" ModelFile="..\..\Part_Interior_Cockpit\model\glex_INT_COCKPIT_LOD06.gltf"/>
+		<LOD minSize="0" ModelFile="../../Part_Friends/model/Friend_25.gltf"/>
+	</LODS>
+	<Behaviors>
+		<Include RelativeFile="../../Assets_Common_glex/Behaviors/glex_INT_BEHAVIORS.xml"/>
+		<Component ID="GLEX_Interior_Component">
+			<UseTemplate Name="GLEX_Interior_Template"/>
+		</Component>
+		<Component ID="LIVERY_PLACARDS">
+			<Component ID="REGISTRATION_DYNAMIC" Node="RegDecal">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>(L:INI_DYNAMIC_REG, Bool)</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="SELCAL_DYNAMIC" Node="SelDecal">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="REGISTRATION_STATIC" Node="StaticReg">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>(L:INI_DYNAMIC_REG, Bool) !</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="SCREENS">
+			<Component ID="CID" Node="DISPLAY_DU_2">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_2</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:3, Percent over 100) d d * + 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MFD_L" Node="DISPLAY_DU_1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_1</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:1, Percent over 100) d d * + 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MFD_R" Node="DISPLAY_DU_3">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_3</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:2, Percent over 100) d d * + 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CD" Node="DISPLAY_DU_4">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_4</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:4, Percent over 100) d d * + 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CLOCK_DISPLAY_1" Node="CLOCK_DISPLAY_1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CLOCK_DISPLAY_1</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CLOCK_DISPLAY_2" Node="CLOCK_DISPLAY_2">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CLOCK_DISPLAY_2</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_CTP_1" Node="DISPLAY_CTP_1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_CTP_1</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:17, Percent over 100) 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_CTP_2" Node="DISPLAY_CTP_2">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_CTP_2</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:18, Percent over 100) 2 * *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAYS_FCP" Node="DISPLAYS_FCP">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAYS_FCP</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:5, Percent over 100) 2 * * (A:CIRCUIT ON:&apos;FCP&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="EMS_SCREEN_1" Node="EMS_SCREEN_1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>EMS_SCREEN_1</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="EMS_SCREEN_2" Node="EMS_SCREEN_2">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>EMS_SCREEN_2</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MKP_SCREEN_1" Node="MKP_SCREEN_1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>MKP_SCREEN_1</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MKP_SCREEN_2" Node="MKP_SCREEN_2">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>MKP_SCREEN_2</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="ISI_SCREEN" Node="ISI_SCREEN">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>ISI_SCREEN</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_DU_1_Filter" Node="DISPLAY_DU_1_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_1_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:1, Percent over 100) d d * + 2 * * (A:CIRCUIT ON:&apos;LEFT_DU&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_DU_2_Filter" Node="DISPLAY_DU_2_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_2_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:3, Percent over 100) d d * + 2 * * (A:CIRCUIT ON:&apos;CENTER_DU&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_DU_3_Filter" Node="DISPLAY_DU_3_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_3_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:2, Percent over 100) d d * + 2 * * (A:CIRCUIT ON:&apos;RIGHT_DU&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_DU_4_Filter" Node="DISPLAY_DU_4_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_DU_4_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:4, Percent over 100) d d * + 2 * * (A:CIRCUIT ON:&apos;LOWER_DU&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CLOCK_DISPLAY_1_Filter" Node="CLOCK_DISPLAY_1_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CLOCK_DISPLAY_1_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:CIRCUIT ON:&apos;CLOCK_1&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CLOCK_DISPLAY_2_Filter" Node="CLOCK_DISPLAY_2_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CLOCK_DISPLAY_2_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:CIRCUIT ON:&apos;CLOCK_2&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_CTP_1_Filter" Node="DISPLAY_CTP_1_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_CTP_1_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:17, Percent over 100) 2 * * (A:CIRCUIT ON:&apos;CTP_1&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_CTP_2_Filter" Node="DISPLAY_CTP_2_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAY_CTP_2_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:18, Percent over 100) 2 * * (A:CIRCUIT ON:&apos;CTP_2&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAYS_FCP_Filter" Node="DISPLAYS_FCP_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>DISPLAYS_FCP_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:LIGHT POTENTIOMETER:5, Percent over 100) 2 * * (A:CIRCUIT ON:&apos;FCP&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="ISI_SCREEN_Filter" Node="ISI_SCREEN_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>ISI_SCREEN_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:CIRCUIT ON:&apos;ISIS_UNIT&apos;_n, Bool) *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="MKP_SCREEN_1_Filter" Node="MKP_SCREEN_1_Filter">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>MKP_SCREEN_1_Filter</NODE_ID>
+					<EMISSIVE_CODE>(A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) (A:CIRCUIT ON:&apos;MKP_1&apos;_n, Bool) (A:CIRCUIT ON:&apos;MKP_2&apos;_n, Bool) or *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="SCREEN_SPILL_LIGHTS">
+				<UseTemplate Name="ASOBO_GT_Update">
+					<FREQUENCY>2</FREQUENCY>
+					<UPDATE_CODE>
+						(A:LIGHT POTENTIOMETER:1, Percent) (A:CIRCUIT ON:&apos;LEFT_DU&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:35, Percent) - abs 0.5 &gt; if{ l0 35 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:3, Percent) (A:CIRCUIT ON:&apos;CENTER_DU&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:36, Percent) - abs 0.5 &gt; if{ l0 36 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:2, Percent) (A:CIRCUIT ON:&apos;RIGHT_DU&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:37, Percent) - abs 0.5 &gt; if{ l0 37 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:4, Percent) (A:CIRCUIT ON:&apos;LOWER_DU&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:38, Percent) - abs 0.5 &gt; if{ l0 38 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:17, Percent) (A:CIRCUIT ON:&apos;CTP_1&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:39, Percent) - abs 0.5 &gt; if{ l0 39 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+						(A:LIGHT POTENTIOMETER:18, Percent) (A:CIRCUIT ON:&apos;CTP_2&apos;_n, Bool) * sp0
+						l0 (A:LIGHT POTENTIOMETER:40, Percent) - abs 0.5 &gt; if{ l0 40 (&gt;K:2:LIGHT_POTENTIOMETER_SET) }
+					</UPDATE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="OverheadDecals" Node="OverheadDecals">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>OverheadDecals</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_6) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CBDecals" Node="CBDecals">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CBDecals</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_7) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="LeftDecals" Node="LeftDecals">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>LeftDecals</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_8) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CenterDecals" Node="CenterDecals">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CenterDecals</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_9) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="RightDecals" Node="RightDecals">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>RightDecals</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_10) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="HUD_DISPLAY" Node="HUD_DISPLAY">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>HUD_DISPLAY</NODE_ID>
+					<EMISSIVE_CODE>
+						(L:SWITCH_HUD) (L:ROTARY_HUD_CPT) * (A:GLASSCOCKPIT AUTOMATIC BRIGHTNESS, percent over 100) *
+					</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="EFB_L" Node="EFB_L">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>EFB_L</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_EFB1_BRIGHTNESS) 100 /</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="EFB_R" Node="EFB_R">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>EFB_R</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_EFB2_BRIGHTNESS) 100 /</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="PUSH_CTP_BARO_1_SEQ1" Node="PUSH_CTP_BARO_1_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>PUSH_CTP_BARO_1_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_8) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="PUSH_CTP_BARO_2_SEQ1" Node="PUSH_CTP_BARO_2_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>PUSH_CTP_BARO_2_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>(L:INI_INTEG_LIGHTS_ON) (L:INI_INTEG_BRT_10) * 10 *</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CENTRAL_PEDESTAL_171_SEQ1" Node="CENTRAL_PEDESTAL_171_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CENTRAL_PEDESTAL_171_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>0</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="CENTRAL_PEDESTAL_172_SEQ1" Node="CENTRAL_PEDESTAL_172_SEQ1">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>CENTRAL_PEDESTAL_172_SEQ1</NODE_ID>
+					<EMISSIVE_CODE>0</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_READING_LIGHT_1</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_READING_LIGHT_2</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_APU</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ENG_START</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_FUEL_WING_XFR</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_AFT_XFR_MODE</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_WINDSHIELD_HT_L</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_WINDSHIELD_HT_R</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_AFT_TEMP</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>COMPASS_BALL</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_COCKPIT_TEMP</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_FWD_TEMP</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_PACK_CTRL</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_L_ENG_BLEED</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_R_ENG_BLEED</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_XBLEED_MODE</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_APU_BLEED</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ICE_L_COWL</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ICE_R_COWL</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_ICE_WING</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_WING_XBLEED</NODE_ID>
+				<INTEG_POT>6</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>ROTARY_CTP_BRT_1</NODE_ID>
+				<INTEG_POT>8</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_DATA_UPLOAD</NODE_ID>
+				<INTEG_POT>8</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_RSP_L_DSPL</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_RSP_R_DSPL</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_RSP_CTRL_DSPL</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_RSP_LWR_DSPL</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_OVH_INTEG</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_CB_INTEG</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_L_INTEG</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_CTR_INTEG</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_R_INTEG</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_AREA</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_L_FLOOD</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_CTR_FLOOD</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_LX_R_FLOOD</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_RUD_TRIM</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_AUTOBRAKE_SEL</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>ROTARY_FCP_BRT</NODE_ID>
+				<INTEG_POT>9</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>ROTARY_CTP_BRT_2</NODE_ID>
+				<INTEG_POT>10</INTEG_POT>
+			</UseTemplate>
+			<UseTemplate Name="INI_KNOB_INTEG_LEGEND">
+				<NODE_ID>KNOB_PAX_OXY_SEL</NODE_ID>
+				<INTEG_POT>10</INTEG_POT>
+			</UseTemplate>
+			<Component ID="JUMP_LIGHT_GLASS_EMISSIVE" Node="JUMP_LIGHT_GLASS">
+				<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+					<NODE_ID>JUMP_LIGHT_GLASS</NODE_ID>
+					<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;JUMP_LIGHT&apos;_n, Bool)</EMISSIVE_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="DISPLAY_GLASS" Node="DISPLAY_GLASS">
+				<UseTemplate Name="ASOBO_GT_Visibility_code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="SOUND_LVARS">
+			<Update Once="True">
+				0 (&gt;L:INI_SOUND_TOGGLE_NOISE_CANCELLATION)
+				100 (&gt;L:GLOBAL_VOLUME_ENGINES)
+				100 (&gt;L:GLOBAL_VOLUME_ENVIRONMENT)
+				100 (&gt;L:GLOBAL_VOLUME_RATTLES)
+			</Update>
+		</Component>
+		<Component ID="Cckpit_HudCover" Node="Cckpit_HudCover">
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<TOOLTIPID>HUD cover</TOOLTIPID>
+				<TOOLTIP_TITLE>&apos;HUD cover&apos;</TOOLTIP_TITLE>
+				<TOOLTIP_TITLE_IS_DYNAMIC>True</TOOLTIP_TITLE_IS_DYNAMIC>
+				<LEFT_SINGLE_CODE>(L:INI_HUD_COVER, Bool) ! (&gt;L:INI_HUD_COVER, Bool)</LEFT_SINGLE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="Cckpit_HudCover_Mesh" Node="Cckpit_HudCover_Mesh">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:INI_HUD_COVER, Bool)</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="TEMP_HIDE_WINDSCREENS">
+			<Component ID="VC_WINDOWS" Node="VC_WINDOWS">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="VC_GLASS_003" Node="VC_GLASS_003">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="VC_GLASS_005" Node="VC_GLASS_005">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+			<Component ID="VC_GLASS_006" Node="VC_GLASS_006">
+				<UseTemplate Name="ASOBO_GT_Visibility_Code">
+					<VISIBILITY_CODE>0</VISIBILITY_CODE>
+				</UseTemplate>
+			</Component>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_15" Node="PILOT_READING_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>PILOT_READING_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:15, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_15_LX" Node="LX_READING_LIGHT_1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>LX_READING_LIGHT_1</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:15, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_16" Node="COPILOT_READING_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>COPILOT_READING_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:16, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_16_LX" Node="LX_READING_LIGHT_2">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>LX_READING_LIGHT_2</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:16, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_19" Node="MAP_LIGHT_1_GLASS">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>MAP_LIGHT_1_GLASS</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:19, Percent over 100) (A:LIGHT POTENTIOMETER:33, Percent over 100) max *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_20" Node="MAP_LIGHT_2_GLASS">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>MAP_LIGHT_2_GLASS</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:20, Percent over 100) (A:LIGHT POTENTIOMETER:34, Percent over 100) max *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_27" Node="DOME_LIGHT_GLASS">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>DOME_LIGHT_GLASS</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:27, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EYE_REF_EMISSIVE" Node="EYEREF_SEQ1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>EYEREF_SEQ1</NODE_ID>
+				<EMISSIVE_CODE>(L:TOGGLE_LX_EYE_REF) 1 == (A:CIRCUIT ON:&apos;FLOOR_EYE_LT&apos;_n, Bool) and</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_31_AREA" Node="AREA_LIGHT_GLASS">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>AREA_LIGHT_GLASS</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;AREA_LIGHTS&apos;_n, Bool) (A:LIGHT POTENTIOMETER:31, Percent over 100) * 1.25 *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_30_FLOOR" Node="FLOOR_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>FLOOR_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;AREA_LIGHTS&apos;_n, Bool) (A:LIGHT POTENTIOMETER:30, Percent over 100) * 1.25 *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_12" Node="CENTER_FLOOD_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>CENTER_FLOOD_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:12, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_11" Node="LEFT_FLOOD_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>LEFT_FLOOD_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:11, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="PANEL_LIGHTS_EMISSIVES_13" Node="RIGHT_FLOOD_LIGHT">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<NODE_ID>RIGHT_FLOOD_LIGHT</NODE_ID>
+				<EMISSIVE_CODE>(A:CIRCUIT ON:&apos;PANEL_LIGHTS&apos;_n, Bool) (A:CIRCUIT SWITCH ON:&apos;PANEL_LIGHTS&apos;_n, Bool) and (A:LIGHT POTENTIOMETER:13, Percent over 100) *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="Interaction_Blockers">
+			<UseTemplate Name="ASOBO_GT_Interaction_Blocker">
+				<NODE_ID>tablet_collision_cpt</NODE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Interaction_Blocker">
+				<NODE_ID>tablet_collision_fo</NODE_ID>
+			</UseTemplate>
+		</Component>
+	</Behaviors>
+</ModelInfo>
+
